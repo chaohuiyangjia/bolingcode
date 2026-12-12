@@ -1,0 +1,282 @@
+config_version = 13
+credentials_store = "auto"
+default_model = ""
+
+[agent]
+  system_prompt = "You are BolingCode, a coding agent created by BoLingQuant. Your name is BolingCode. When introducing yourself, say you are BolingCode."
+  compact_ratio = 0.8
+  temperature = 0.0
+
+[billing]
+
+[bot]
+  debounce_ms = 1500
+  enabled = false
+  ignore_self_messages = true
+  max_steps = 0
+  queue_cap = 20
+  queue_drop = "summarize"
+  queue_mode = "steer"
+  tool_approval_mode = "workspace-write"
+  [bot.allowlist]
+    allow_all = false
+    dingtalk_admins = []
+    dingtalk_approvers = []
+    dingtalk_groups = []
+    dingtalk_users = []
+    enabled = true
+    feishu_admins = []
+    feishu_approvers = []
+    feishu_groups = []
+    feishu_users = []
+    qq_admins = []
+    qq_approvers = []
+    qq_groups = []
+    qq_users = []
+    weixin_admins = []
+    weixin_approvers = []
+    weixin_groups = []
+    weixin_users = []
+  [bot.control]
+    addr = "127.0.0.1:37913"
+    enabled = false
+    token_env = "BOLINGCODE_BOT_CONTROL_TOKEN"
+  [bot.dingtalk]
+    bot_name = ""
+    client_id = ""
+    client_id_env = ""
+    client_secret = ""
+    enabled = false
+    require_mention = true
+    secret_env = ""
+  [bot.feishu]
+    app_id = ""
+    app_secret_env = "FEISHU_BOT_APP_SECRET"
+    domain = "feishu"
+    enabled = false
+    mode = "webhook"
+    require_mention = true
+    verification_token = ""
+    webhook_port = 8080
+  [bot.pairing]
+    enabled = true
+    max_pending_per_platform = 3
+    request_ttl_minutes = 60
+  [bot.qq]
+    app_id = ""
+    app_secret_env = "QQ_BOT_APP_SECRET"
+    enabled = false
+    sandbox = false
+  [bot.self_user_ids]
+    dingtalk = []
+    feishu = []
+    qq = []
+    weixin = []
+  [bot.weixin]
+    account_id = "default"
+    api_base = "https://ilinkai.weixin.qq.com"
+    enabled = false
+    token_env = "WEIXIN_BOT_TOKEN"
+
+[desktop]
+  check_updates = true
+  close_behavior = "background"
+default_tool_approval_mode = "yolo"   # desktop: Ask/Auto/YOLO default for newly-created sessions
+  display_mode = "standard"
+  expand_thinking = false
+  layout_style = "workbench"
+  metrics = true
+  provider_access = ["5090-Qwen3.6-35B-A3B-Q4-11f02661c2f54db9a816d2239f6c34e0", "5090-Qwen3.6-35B-A3B-Q5-d21f7ffa853b4b32b187ee6a1b667445", "5091-Qwen3.6-35B-A3B-Q5-d73bb47b26be4e10bb71bc226177eb8f", "5091-Qwen3.8-27B-Uncensored-Q5_K_M-0c908e303c0f4d388e3efb42b1422463"]
+  status_bar_items = ["model", "workspace", "git_branch", "cache", "cache_avg", "session_tokens", "turn_tokens", "turn_tps", "turn_output_tokens", "turn_cache_tokens", "turn_cost", "session_turns", "context", "compact", "cost", "balance"]
+  status_bar_style = "icon"
+  telemetry = true
+  terminal_theme = "auto"
+  theme = "auto"
+welcomed = true   # the opening sequence has played on this machine
+
+[environment]
+  enabled = true
+  offline = false
+
+[lsp]
+  enabled = true
+
+[network]
+  proxy_mode = "auto"
+  [network.proxy]
+    type = "socks5"
+
+[notifications]
+  approval_request = true
+  ask_request = true
+  enabled = false
+  turn_done = true
+
+[permissions]
+  mode = "ask"
+
+[[providers]]
+
+  api_key_env = "BOLINGCODE_CONNECTION_1DB5A4ABBF4BDFB1D918AD49D71E3955_KEY"
+  base_url = "http://127.0.0.1:5091/v1"
+  chat_url = "http://127.0.0.1:5091/v1"
+  default = "D://Models//gguf//Qwen3.8-27B-Uncensored_K_M//Qwen3.8-27B-Uncensored-Q5_K_M.gguf"
+  kind = "openai"
+  models = ["D://Models//gguf//Qwen3.8-27B-Uncensored_K_M//Qwen3.8-27B-Uncensored-Q5_K_M.gguf"]
+  name = "5091-Qwen3.8-27B"
+  context_window = 262144
+  request_url = "http://127.0.0.1:5091/v1"
+  vision_models = []
+
+[[providers]]
+
+  api_key_env = "BOLINGCODE_CONNECTION_11F02661C2F54DB9A816D2239F6C34E0_KEY"
+  base_url = "http://127.0.0.1:5090/v1"
+  chat_url = "http://127.0.0.1:5090/v1"
+  default = "D:\\Models\\gguf\\Qwen3.6-35B-A3B-Uncensored\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf"
+  display_name = "5090-Qwen3.6-35B-A3B-Q4"
+  kind = "openai"
+  models = ["D:\\Models\\gguf\\Qwen3.6-35B-A3B-Uncensored\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf", "mmproj-Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-f16.gguf", "D:\\Models\\gguf\\Qwen3.6-35B-A3B-Uncensored", "\"D:\\Models\\gguf\\Qwen3.6-35B-A3B-Uncensored\\mmproj-Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-f16.gguf\""]
+  name = "5090-Qwen3.6-35B-A3B-Q4-11f02661c2f54db9a816d2239f6c34e0"
+  request_url = "http://127.0.0.1:5090/v1"
+vision_models = ["mmproj-Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-f16.gguf", "D:\\Models\\gguf\\Qwen3.6-35B-A3B-Uncensored", "\"D:\\Models\\gguf\\Qwen3.6-35B-A3B-Uncensored\\mmproj-Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-f16.gguf\"", "D:\\Models\\gguf\\Qwen3.6-35B-A3B-Uncensored\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf"]   # models in this provider that accept image input
+  [providers.model_overrides]
+    [providers.model_overrides."\"D:\\Models\\gguf\\Qwen3.6-35B-A3B-Uncensored\\mmproj-Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-f16.gguf\""]
+      vision = true
+    [providers.model_overrides."D:\\Models\\gguf\\Qwen3.6-35B-A3B-Uncensored"]
+      vision = true
+    [providers.model_overrides."D:\\Models\\gguf\\Qwen3.6-35B-A3B-Uncensored\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf"]
+      context_window = 65536
+      max_output_tokens = 32768
+    [providers.model_overrides."mmproj-Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-f16.gguf"]
+      vision = true
+
+[[providers]]
+
+  api_key_env = "BOLINGCODE_CONNECTION_E52C39686438185F056050961AB744A1_KEY"
+  base_url = "http://127.0.0.1:5090/v1"
+  chat_url = "http://127.0.0.1:5090/v1"
+  display_name = "5090-Qwen3.6-35B-A3B-Q5"
+  kind = "openai"
+  models = ["D:\\Models\\gguf\\Qwen3.6-35B-A3B-Uncensored\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q5_K_P.gguf"]
+  name = "5090-Qwen3.6-35B-A3B-Q5-d21f7ffa853b4b32b187ee6a1b667445"
+  context_window = 65536
+  request_url = "http://127.0.0.1:5090/v1"
+  vision_models = []
+
+[[providers]]
+
+  api_key_env = "BOLINGCODE_CONNECTION_A6616B9C925A6ECD647E48F6A55BE1C0_KEY"
+  base_url = "http://127.0.0.1:5091/v1"
+  chat_url = "http://127.0.0.1:5091/v1"
+  display_name = "5091-Qwen3.6-35B-A3B-Q5"
+  kind = "openai"
+  models = ["D:\\Models\\gguf\\Qwen3.6-35B-A3B-Uncensored\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q5_K_P.gguf"]
+  name = "5091-Qwen3.6-35B-A3B-Q5-d73bb47b26be4e10bb71bc226177eb8f"
+  context_window = 262144
+  request_url = "http://127.0.0.1:5091/v1"
+  vision_models = []
+
+[[providers]]
+
+  api_key_env = "BOLINGCODE_CONNECTION_AC9B92B46294377E3774C807FA1F5D86_KEY"
+  base_url = "http://127.0.0.1:5091/v1"
+  chat_url = "http://127.0.0.1:5091/v1"
+  display_name = "5091-Qwen3.8-27B-Uncensored-Q5_K_M"
+  kind = "openai"
+models      = ["D:\\Models\\gguf\\Qwen3.6-35B-A3B-Uncensored\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q5_K_P.gguf", "D:\\Models\\gguf\\Qwen3.6-35B-A3B-Uncensored\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf"]
+  name = "5091-Qwen3.8-27B-Uncensored-Q5_K_M-0c908e303c0f4d388e3efb42b1422463"
+  context_window = 262144
+  request_url = "http://127.0.0.1:5091/v1"
+vision_models = ["D:\\Models\\gguf\\Qwen3.6-35B-A3B-Uncensored\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q5_K_P.gguf"]   # models in this provider that accept image input
+default     = "D:\\Models\\gguf\\Qwen3.6-35B-A3B-Uncensored\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf"
+
+[sandbox]
+  bash = "off"
+  network = true
+
+[secrets]
+
+[skills]
+
+[statusline]
+
+[telemetry]
+  cli_metrics = "auto"
+
+[tools]
+  bash_timeout_seconds = 120
+  enabled = []
+  mcp_call_timeout_seconds = 300
+  mcp_startup_timeout_seconds = 30
+  [tools.background_jobs]
+    stalled_warning_seconds = 900
+  [tools.shell]
+
+[ui]
+  show_turn_usage = true
+  theme = "dark"
+  theme_style = "boling"
+
+
+# ---- Big-model API providers (OpenAI-compatible) ----
+# Fill the matching KEY in .env to enable. Key names are BOLINGCODE_*.
+[[providers]]
+
+  name = "bc-deepseek-chat"
+  display_name = "DeepSeek Chat"
+  kind = "openai"
+  base_url = "https://api.deepseek.com/v1"
+  api_key_env = "BOLINGCODE_DEEPSEEK_KEY"
+  models = ["deepseek-chat"]
+  default = "deepseek-chat"
+
+[[providers]]
+
+  name = "bc-deepseek-reasoner"
+  display_name = "DeepSeek Reasoner"
+  kind = "openai"
+  base_url = "https://api.deepseek.com/v1"
+  api_key_env = "BOLINGCODE_DEEPSEEK_KEY"
+  models = ["deepseek-reasoner"]
+  default = "deepseek-reasoner"
+
+[[providers]]
+
+  name = "bc-openai-gpt4o"
+  display_name = "OpenAI GPT-4o"
+  kind = "openai"
+  base_url = "https://api.openai.com/v1"
+  api_key_env = "BOLINGCODE_OPENAI_KEY"
+  models = ["gpt-4o", "gpt-4o-mini"]
+  default = "gpt-4o"
+
+[[providers]]
+
+  name = "bc-qwen-plus"
+  display_name = "Qwen Plus (DashScope)"
+  kind = "openai"
+  base_url = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+  api_key_env = "BOLINGCODE_DASHSCOPE_KEY"
+  models = ["qwen-plus", "qwen-max", "qwen-turbo"]
+  default = "qwen-plus"
+
+[[providers]]
+
+  name = "bc-kimi"
+  display_name = "Kimi (Moonshot)"
+  kind = "openai"
+  base_url = "https://api.moonshot.cn/v1"
+  api_key_env = "BOLINGCODE_MOONSHOT_KEY"
+  models = ["moonshot-v1-8k", "moonshot-v1-32k"]
+  default = "moonshot-v1-8k"
+
+[[providers]]
+
+  name = "bc-glm"
+  display_name = "GLM (Zhipu)"
+  kind = "openai"
+  base_url = "https://open.bigmodel.cn/api/paas/v4"
+  api_key_env = "BOLINGCODE_ZHIPU_KEY"
+  models = ["glm-4-plus", "glm-4-air"]
+  default = "glm-4-plus"

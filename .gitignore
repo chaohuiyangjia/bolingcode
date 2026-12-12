@@ -1,0 +1,20 @@
+# ===== 密钥：绝不上传 =====
+home/.env
+
+# ===== 运行时生成的数据（非必要文件） =====
+home/cache/
+home/logs/
+home/projects/
+home/stats/
+home/cli-crash-fatal/
+home/cli-telemetry-pending/
+home/cli-telemetry-install-id
+home/.model_menu.txt
+home/.model_menu_display.txt
+home/.detected_models.txt
+home/.model_count.txt
+
+# ===== 系统文件 =====
+Thumbs.db
+Desktop.ini
+.DS_Store

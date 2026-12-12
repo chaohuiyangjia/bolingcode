@@ -1,0 +1,11 @@
+# My Agent Terminal - project config
+# Scoped to this workspace. Overrides ~/.bolingcode config for keys below.
+
+[permissions]
+  mode = "ask"
+
+[sandbox]
+  network = true
+  # Writes confined to this workspace by default.
+  # Add your own project paths below, one per line, if the agent must edit them.
+  allow_write = ["."]

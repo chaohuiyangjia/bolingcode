@@ -1,0 +1,15 @@
+# Model display names shown in the launch menu, TUI banner and footer MODEL field.
+# Format: PORT=NAME (local llama.cpp endpoint) or PROVIDER=NAME (cloud API).
+# Requests still use the real model id; these labels are display-only.
+# Edit this file to rename any model without touching scripts or config.
+
+# --- local ports: real model name + version + quantisation ---
+5090=Qwen4 35B A3B Q4_K_M
+5091=Qwen3.6 35B A3B Aggressive Q4_K_M
+
+# --- cloud providers: show the real model id / version ---
+bc-deepseek-chat=DeepSeek Chat - deepseek-chat
+bc-openai-gpt4o=OpenAI GPT-4o - gpt-4o
+bc-qwen-plus=Qwen Plus - qwen-plus
+bc-kimi=Kimi - moonshot-v1-8k
+bc-glm=GLM - glm-4-plus

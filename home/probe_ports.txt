@@ -1,0 +1,7 @@
+# Extra local model ports to scan (one port or URL per line).
+# The launcher already scans common ports automatically:
+#   8080 8000 8001 5000 5001 11434 1234 1233 8081 8083 5090 5091
+#   9000 9001 7860 8010 8020 3000 1337
+# Add your own below if your model server uses a different port, e.g.:
+#   7007
+#   http://127.0.0.1:9999/v1
