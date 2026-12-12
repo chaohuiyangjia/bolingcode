@@ -3,7 +3,7 @@ package session
 import (
 	"reflect"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func detachMessages(messages []provider.Message) []provider.Message {

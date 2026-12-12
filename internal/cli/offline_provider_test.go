@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 // pinProviderOffline points the isolated home at a provider that can never be

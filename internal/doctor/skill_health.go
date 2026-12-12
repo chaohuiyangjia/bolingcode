@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/skill"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
-	_ "github.com/wodeshijieya/bolingcode/internal/tool/builtin" // Initialize compile-time tool identities.
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
+	_ "github.com/chaohuiyangjia/bolingcode/internal/tool/builtin" // Initialize compile-time tool identities.
 )
 
 // SkillHealthOptions configures skill/MCP capability diagnostics for doctor.

@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension/protocol"
-	"github.com/wodeshijieya/bolingcode/internal/extension/providerext"
-	"github.com/wodeshijieya/bolingcode/internal/extension/sidecar"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/protocol"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/providerext"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/sidecar"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 type baseResolver struct{}

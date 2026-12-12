@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // readState groups the run-scoped read registry with its generation.

@@ -11,9 +11,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 func TestDAGConcurrentAppendersKeepBothHeads(t *testing.T) {

@@ -3,7 +3,7 @@ package cli
 import (
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 // cliSessionServices is the process host registry shared by chat, run, serve,

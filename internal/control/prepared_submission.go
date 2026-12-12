@@ -7,8 +7,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/imageinput"
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/imageinput"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 // PreparedSubmission is a host-only immutable admission candidate. Its fields

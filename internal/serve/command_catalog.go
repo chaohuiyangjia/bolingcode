@@ -3,9 +3,9 @@ package serve
 import (
 	"net/http"
 
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/i18n"
-	"github.com/wodeshijieya/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/i18n"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
 )
 
 type commandCatalogEntry struct {

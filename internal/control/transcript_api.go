@@ -4,11 +4,11 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/transcript"
-	"github.com/wodeshijieya/bolingcode/internal/turnevent"
+	"github.com/chaohuiyangjia/bolingcode/internal/transcript"
+	"github.com/chaohuiyangjia/bolingcode/internal/turnevent"
 )
 
 var ErrTranscriptProjectionUnavailable = errors.New("transcript projection is unavailable")

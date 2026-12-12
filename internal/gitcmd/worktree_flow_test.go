@@ -21,7 +21,7 @@ func TestNoCheckoutThenResetSeesConditionalInclude(t *testing.T) {
 			return []string{"worktree", "add", "--no-checkout", "--detach", dst, "HEAD"}
 		}},
 		{"onbranch -b", "onbranch:bolingcode/**", func(dst string) []string {
-			return []string{"worktree", "add", "--no-checkout", "-b", "github.com/wodeshijieya/bolingcode/delivery-x", dst, "HEAD"}
+			return []string{"worktree", "add", "--no-checkout", "-b", "github.com/chaohuiyangjia/bolingcode/delivery-x", dst, "HEAD"}
 		}},
 		{"worktree-scope include", "gitdir:**/worktrees/**", nil},
 	} {

@@ -12,8 +12,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/filelock"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/filelock"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // owner grants host authority for an exact instance. Tests use it wherever a

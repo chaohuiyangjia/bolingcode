@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/outputstyle"
+	"github.com/chaohuiyangjia/bolingcode/internal/outputstyle"
 )
 
 func renderOutputStyles(width int, styles []outputstyle.OutputStyle, active string) string {

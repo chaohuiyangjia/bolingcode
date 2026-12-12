@@ -1,6 +1,6 @@
 package eventwire
 
-import "github.com/wodeshijieya/bolingcode/internal/event"
+import "github.com/chaohuiyangjia/bolingcode/internal/event"
 
 // ReadStatus is the JSON form of event.ReadStatusPayload.
 type ReadStatus struct {

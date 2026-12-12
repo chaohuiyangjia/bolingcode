@@ -3,8 +3,8 @@ package control
 import (
 	"errors"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // turnOutcome maps a finished run's typed pause onto the TurnDone outcome

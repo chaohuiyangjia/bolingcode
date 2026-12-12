@@ -8,8 +8,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/netclient"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/netclient"
 )
 
 func TestProbeProviderConnectionUsesRequestLocalCredentialAndNoTools(t *testing.T) {

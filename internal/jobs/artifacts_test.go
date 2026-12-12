@@ -13,8 +13,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
 )
 
 func TestCompletedJobPersistsOutputAndReleasesMemory(t *testing.T) {

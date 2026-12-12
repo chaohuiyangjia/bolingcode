@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // The approved-plan execution turn runs in the planning turn's context, which

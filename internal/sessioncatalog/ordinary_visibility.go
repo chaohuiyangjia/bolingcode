@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
 )
 
 // TopicFolded consults only an already-proved catalog relationship. It cannot

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/plancontract"
+	"github.com/chaohuiyangjia/bolingcode/internal/plancontract"
 )
 
 func submitPlan(t *testing.T, ctx context.Context, args string) (string, error) {

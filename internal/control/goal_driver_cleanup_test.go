@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 func goalRuntimeRetired(c *Controller, service *session.Service, runtime *session.Runtime, settled bool) bool {

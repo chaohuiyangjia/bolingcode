@@ -3,7 +3,7 @@ package attachment
 import (
 	"encoding/json"
 
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontent"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontent"
 )
 
 // CollectJSONRefs extracts attachment objects from any JSON value that may

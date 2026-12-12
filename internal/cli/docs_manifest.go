@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/productdocs"
+	"github.com/chaohuiyangjia/bolingcode/internal/productdocs"
 )
 
 // docsManifestCommand is an intentionally undocumented release/diagnostic

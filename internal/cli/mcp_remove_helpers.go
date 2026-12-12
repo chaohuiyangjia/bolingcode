@@ -1,9 +1,9 @@
 package cli
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/mcpdiag"
-	"github.com/wodeshijieya/bolingcode/internal/plugin"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/mcpdiag"
+	"github.com/chaohuiyangjia/bolingcode/internal/plugin"
 )
 
 func reconcileRemovedMCPOAuth(workspace, name string) error {

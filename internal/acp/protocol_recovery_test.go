@@ -6,7 +6,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 func TestProtocolRecoveryACPRejectsMissingAndUnsupportedToken(t *testing.T) {

@@ -5,7 +5,7 @@ import (
 	"path"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // ToolReferenceOptions separates known identities from a session snapshot.

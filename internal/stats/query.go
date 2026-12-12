@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/usagecatalog"
+	"github.com/chaohuiyangjia/bolingcode/internal/usagecatalog"
 )
 
 // DailyTokens is one day's token usage and turn count in a trend series.

@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // Keepalives prevent quiet turns from being closed by common 30–60 s proxies.

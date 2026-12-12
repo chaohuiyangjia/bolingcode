@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 func TestAskRejectsMoreThanThreeQuestions(t *testing.T) {

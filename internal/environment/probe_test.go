@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/secrets"
+	"github.com/chaohuiyangjia/bolingcode/internal/secrets"
 )
 
 func TestFormatSectionSortsAndRedacts(t *testing.T) {

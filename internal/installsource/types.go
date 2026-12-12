@@ -3,8 +3,8 @@ package installsource
 import (
 	"encoding/json"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/pluginpkg"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/pluginpkg"
 )
 
 // request mirrors the public schema. Fields stay exported because Execute

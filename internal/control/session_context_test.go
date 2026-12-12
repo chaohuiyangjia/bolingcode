@@ -8,13 +8,13 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/memory"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontext"
-	"github.com/wodeshijieya/bolingcode/internal/skill"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/memory"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontext"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 func TestTurnContextUsesLiveSkillCatalogAcrossAddEditDelete(t *testing.T) {

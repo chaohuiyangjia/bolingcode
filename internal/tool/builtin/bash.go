@@ -15,14 +15,14 @@ import (
 
 	"mvdan.cc/sh/v3/syntax"
 
-	"github.com/wodeshijieya/bolingcode/internal/persistentshell"
-	"github.com/wodeshijieya/bolingcode/internal/proc"
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
-	"github.com/wodeshijieya/bolingcode/internal/secrets"
-	"github.com/wodeshijieya/bolingcode/internal/sessiontemp"
-	"github.com/wodeshijieya/bolingcode/internal/shellparse"
-	"github.com/wodeshijieya/bolingcode/internal/shellrun"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/persistentshell"
+	"github.com/chaohuiyangjia/bolingcode/internal/proc"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/secrets"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessiontemp"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellparse"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellrun"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 const (

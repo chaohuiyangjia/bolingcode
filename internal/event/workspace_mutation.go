@@ -1,6 +1,6 @@
 package event
 
-import "github.com/wodeshijieya/bolingcode/internal/nilutil"
+import "github.com/chaohuiyangjia/bolingcode/internal/nilutil"
 
 // WorkspaceMutation is a host-only resource invalidation produced immediately
 // after one concrete writer finishes. It is separate from ToolResult ordering

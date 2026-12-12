@@ -10,7 +10,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // Turn describes one expected Stream call: the text, optional reasoning,

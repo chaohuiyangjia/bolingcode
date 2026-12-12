@@ -6,9 +6,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/pathidentity"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/pathidentity"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // resolveSessionPath validates a client-supplied transcript against the

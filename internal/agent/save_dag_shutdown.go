@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // AppendForShutdownWithoutLock persists the unsaved tail of a schema-2

@@ -7,8 +7,8 @@ import (
 	"io"
 	"sort"
 
-	"github.com/wodeshijieya/bolingcode/internal/secrets"
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/secrets"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 // WriteColdSessionDiagnostics serializes the durable evidence of a fixed

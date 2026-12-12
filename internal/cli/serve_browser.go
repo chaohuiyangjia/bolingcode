@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/remote/bootstrap"
-	"github.com/wodeshijieya/bolingcode/internal/serve"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote/bootstrap"
+	"github.com/chaohuiyangjia/bolingcode/internal/serve"
 )
 
 // serveBrowserBrokerFromEnv builds the desktop browser broker client from the

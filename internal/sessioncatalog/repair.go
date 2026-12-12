@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
 )
 
 const repairWakeKey = "session-catalog-repair-wake"

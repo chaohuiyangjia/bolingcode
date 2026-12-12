@@ -6,9 +6,9 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/jobs"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/jobs"
 )
 
 const modelApplicationCapability = "model-application-v1"

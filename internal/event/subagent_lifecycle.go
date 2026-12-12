@@ -1,6 +1,6 @@
 package event
 
-import "github.com/wodeshijieya/bolingcode/internal/nilutil"
+import "github.com/chaohuiyangjia/bolingcode/internal/nilutil"
 
 // SubagentLifecycleInfo is content-free host telemetry for one child
 // transition. It intentionally excludes prompts, reasoning, tool output, and

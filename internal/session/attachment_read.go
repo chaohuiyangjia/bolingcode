@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/attachment"
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontent"
+	"github.com/chaohuiyangjia/bolingcode/internal/attachment"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontent"
 )
 
 const sessionAttachmentReadLimit = 1 << 20

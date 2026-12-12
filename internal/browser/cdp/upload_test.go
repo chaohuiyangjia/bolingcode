@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/browser"
+	"github.com/chaohuiyangjia/bolingcode/internal/browser"
 )
 
 func uploadRequest(tab browser.Tab, token, op string, files ...string) browser.ActRequest {

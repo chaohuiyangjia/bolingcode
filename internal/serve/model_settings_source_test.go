@@ -9,9 +9,9 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/boot"
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/boot"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
 )
 
 // The injected build is the deterministic interleaving boundary: a second save

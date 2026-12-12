@@ -3,7 +3,7 @@ package imageinput
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func clone(v *provider.VisionSummary) *provider.VisionSummary {

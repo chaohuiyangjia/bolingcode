@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"log/slog"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 func (c *Controller) terminalSessionEvents(e event.Event, projection session.Projection) ([]session.Event, error) {

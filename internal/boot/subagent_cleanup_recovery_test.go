@@ -5,8 +5,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 func prepareRunningSubagent(t *testing.T, sessionDir string) string {

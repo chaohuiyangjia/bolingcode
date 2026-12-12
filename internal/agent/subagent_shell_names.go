@@ -1,6 +1,6 @@
 package agent
 
-import "github.com/wodeshijieya/bolingcode/internal/tool"
+import "github.com/chaohuiyangjia/bolingcode/internal/tool"
 
 // normalizeSubagentShellNames keeps legacy skill/profile allowlists working
 // when Windows exposes only the canonical pwsh tool. The parent registry is

@@ -5,17 +5,17 @@ import (
 	"os"
 	"runtime/debug"
 
-	"github.com/wodeshijieya/bolingcode/internal/cli"
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/crashreport"
-	"github.com/wodeshijieya/bolingcode/internal/plugin"
-	"github.com/wodeshijieya/bolingcode/internal/skill/skillwatch"
+	"github.com/chaohuiyangjia/bolingcode/internal/cli"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/crashreport"
+	"github.com/chaohuiyangjia/bolingcode/internal/plugin"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill/skillwatch"
 
 	// Blank imports wire compile-time built-ins into their registries.
-	_ "github.com/wodeshijieya/bolingcode/internal/provider/anthropic"
-	_ "github.com/wodeshijieya/bolingcode/internal/provider/openai"
-	_ "github.com/wodeshijieya/bolingcode/internal/provider/responses"
-	_ "github.com/wodeshijieya/bolingcode/internal/tool/builtin"
+	_ "github.com/chaohuiyangjia/bolingcode/internal/provider/anthropic"
+	_ "github.com/chaohuiyangjia/bolingcode/internal/provider/openai"
+	_ "github.com/chaohuiyangjia/bolingcode/internal/provider/responses"
+	_ "github.com/chaohuiyangjia/bolingcode/internal/tool/builtin"
 )
 
 // Build identity injected via -ldflags (see Makefile). version remains the

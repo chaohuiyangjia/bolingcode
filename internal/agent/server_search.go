@@ -1,9 +1,9 @@
 package agent
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/i18n"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/i18n"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 type searchTurn struct {

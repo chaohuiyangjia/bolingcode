@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
 )
 
 // approvalBlockingController is a botController whose RunTurn blocks the way a

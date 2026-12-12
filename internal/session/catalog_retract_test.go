@@ -5,7 +5,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func TestCatalogReducerRetractionRestoreAndAuthoredPreview(t *testing.T) {

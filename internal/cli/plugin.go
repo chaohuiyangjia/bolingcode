@@ -9,11 +9,11 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/hook"
-	"github.com/wodeshijieya/bolingcode/internal/installsource"
-	"github.com/wodeshijieya/bolingcode/internal/pluginpkg"
-	"github.com/wodeshijieya/bolingcode/internal/secrets"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/hook"
+	"github.com/chaohuiyangjia/bolingcode/internal/installsource"
+	"github.com/chaohuiyangjia/bolingcode/internal/pluginpkg"
+	"github.com/chaohuiyangjia/bolingcode/internal/secrets"
 )
 
 func pluginCommand(args []string) int {

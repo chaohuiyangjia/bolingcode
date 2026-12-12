@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
 )
 
 // The criterion these guards enforce. It is repeated in every failure message

@@ -3,7 +3,7 @@ package bot
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
 )
 
 // schemaOneTempDir pins a test to the schema-1 session writer: it exercises

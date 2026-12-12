@@ -2,7 +2,7 @@ package boot
 
 import (
 	"errors"
-	"github.com/wodeshijieya/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
 )
 
 func (opts *Options) inheritSessionBinding(old *control.Controller) {

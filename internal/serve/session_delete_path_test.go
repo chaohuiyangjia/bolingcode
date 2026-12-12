@@ -10,8 +10,8 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
 )
 
 func TestDeleteSessionValidatesLocalBasenameBeforeCleanup(t *testing.T) {

@@ -6,7 +6,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 type authenticationTestRunner struct {

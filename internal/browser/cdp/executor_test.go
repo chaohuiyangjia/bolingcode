@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/browser"
+	"github.com/chaohuiyangjia/bolingcode/internal/browser"
 )
 
 // openTab opens one tab and returns it with a fresh snapshot's token.

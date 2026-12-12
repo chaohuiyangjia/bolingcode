@@ -3,7 +3,7 @@ package control
 import (
 	"context"
 
-	"github.com/wodeshijieya/bolingcode/internal/attachment"
+	"github.com/chaohuiyangjia/bolingcode/internal/attachment"
 )
 
 func (c *Controller) RebindDraftImage(ctx context.Context, id string) (attachment.DraftCredential, error) {

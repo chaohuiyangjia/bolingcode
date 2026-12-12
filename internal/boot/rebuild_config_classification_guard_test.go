@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 func TestConfigClassificationRejectsInvalidLedger(t *testing.T) {

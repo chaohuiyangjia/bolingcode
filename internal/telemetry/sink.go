@@ -10,10 +10,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/netclient"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/recovery"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/netclient"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/recovery"
 )
 
 type Options struct {

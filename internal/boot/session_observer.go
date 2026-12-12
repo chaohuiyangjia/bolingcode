@@ -1,8 +1,8 @@
 package boot
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/history"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/history"
 )
 
 func newObservedSession(systemPrompt string) *agent.Session {

@@ -7,10 +7,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/projectiondb"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/projectiondb"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 func writeSchemaTwoSession(t *testing.T, path string) (*agent.Session, *agent.Session) {

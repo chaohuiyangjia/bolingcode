@@ -8,9 +8,9 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // Rebuild authored previews, retracted input/turn metadata, title sequencing,

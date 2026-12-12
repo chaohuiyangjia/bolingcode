@@ -3,8 +3,8 @@ package serve
 import (
 	"fmt"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
 )
 
 // SetSessionLeases hands the server the session-lease keeper that guards its

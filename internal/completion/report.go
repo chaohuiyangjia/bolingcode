@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
 )
 
 // Verdict is the report's headline. Partial is terminal: the work is proven

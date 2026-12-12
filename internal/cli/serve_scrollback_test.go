@@ -9,11 +9,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/boot"
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
-	"github.com/wodeshijieya/bolingcode/internal/serve"
+	"github.com/chaohuiyangjia/bolingcode/internal/boot"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/serve"
 )
 
 // The line serve prints goes into a tmux pane, and a sandboxed command (network

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/pluginpkg"
+	"github.com/chaohuiyangjia/bolingcode/internal/pluginpkg"
 )
 
 // installV2RuntimePlugin writes a Manifest v2 package with a runtime into

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension"
 )
 
 // FormatRuntimeStatus renders a doctor-facing explanation of component

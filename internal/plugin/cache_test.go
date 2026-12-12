@@ -9,9 +9,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/mcplaunch"
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/mcplaunch"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // redirectCache points config.CacheDir() at a fresh temp dir for the duration

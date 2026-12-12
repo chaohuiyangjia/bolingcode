@@ -4,7 +4,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/taskcontract"
+	"github.com/chaohuiyangjia/bolingcode/internal/taskcontract"
 )
 
 func TestSetQualityFloorNormalizesVocabulary(t *testing.T) {

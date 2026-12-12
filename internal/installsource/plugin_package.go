@@ -13,9 +13,9 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/gitcmd"
-	"github.com/wodeshijieya/bolingcode/internal/pluginpkg"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/gitcmd"
+	"github.com/chaohuiyangjia/bolingcode/internal/pluginpkg"
 )
 
 const (

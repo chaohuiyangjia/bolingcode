@@ -16,9 +16,9 @@ import (
 
 	"mvdan.cc/sh/v3/syntax"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/shellparse"
-	"github.com/wodeshijieya/bolingcode/internal/shellsafe"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellparse"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellsafe"
 )
 
 // TodoItem mirrors the todo_write item shape the host needs for step matching.

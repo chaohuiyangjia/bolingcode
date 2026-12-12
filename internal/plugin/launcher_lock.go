@@ -14,10 +14,10 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/gitcmd"
-	"github.com/wodeshijieya/bolingcode/internal/mcplaunch"
-	"github.com/wodeshijieya/bolingcode/internal/proc"
-	"github.com/wodeshijieya/bolingcode/internal/secrets"
+	"github.com/chaohuiyangjia/bolingcode/internal/gitcmd"
+	"github.com/chaohuiyangjia/bolingcode/internal/mcplaunch"
+	"github.com/chaohuiyangjia/bolingcode/internal/proc"
+	"github.com/chaohuiyangjia/bolingcode/internal/secrets"
 )
 
 type launcherLocator struct {

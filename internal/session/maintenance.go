@@ -7,8 +7,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
-	filelock "github.com/wodeshijieya/bolingcode/internal/identitylock"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
+	filelock "github.com/chaohuiyangjia/bolingcode/internal/identitylock"
 )
 
 // PurgeWithTombstone keeps directory ownership across writer-lock release and

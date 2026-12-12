@@ -3,7 +3,7 @@ package agent
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/runtimepolicy"
+	"github.com/chaohuiyangjia/bolingcode/internal/runtimepolicy"
 )
 
 // applyExecutionPreflight classifies the resolved call and applies the

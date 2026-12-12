@@ -9,7 +9,7 @@ import (
 
 	mcpjsonrpc "github.com/modelcontextprotocol/go-sdk/jsonrpc"
 	mcpsdk "github.com/modelcontextprotocol/go-sdk/mcp"
-	"github.com/wodeshijieya/bolingcode/internal/mcpinteraction"
+	"github.com/chaohuiyangjia/bolingcode/internal/mcpinteraction"
 )
 
 // scriptedBroker answers every elicitation with a canned result.

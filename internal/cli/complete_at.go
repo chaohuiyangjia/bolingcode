@@ -7,8 +7,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/fileref"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileref"
 )
 
 // activeAtToken finds the @-reference token under the cursor. cursor is a byte

@@ -9,8 +9,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // captureSink records every event the manager emits so tests can assert that

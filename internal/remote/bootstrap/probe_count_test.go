@@ -7,7 +7,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/remote"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote"
 )
 
 // probeCounts tallies EnsureServe's remote exec traffic by category. The

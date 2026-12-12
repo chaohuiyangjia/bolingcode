@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/plugin"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/plugin"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // resolveRegistryTool binds a registry tool by name for use_capability call.

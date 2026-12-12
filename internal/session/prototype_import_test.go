@@ -11,10 +11,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/filelock"
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/filelock"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func writePrototypeStore(t *testing.T, dir string, events []Event, torn string) {

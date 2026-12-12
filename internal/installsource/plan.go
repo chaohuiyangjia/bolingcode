@@ -11,7 +11,7 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/wodeshijieya/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
 )
 
 var githubAPIBaseURL = "https://api.github.com"

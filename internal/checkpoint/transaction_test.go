@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/diff"
+	"github.com/chaohuiyangjia/bolingcode/internal/diff"
 )
 
 type recordingConversationApplier struct {

@@ -3,8 +3,8 @@ package cli
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/i18n"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/i18n"
 )
 
 // commitTurnPauseNotice renders a controlled-pause TurnDone outcome as one

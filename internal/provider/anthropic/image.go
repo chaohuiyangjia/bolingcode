@@ -1,6 +1,6 @@
 package anthropic
 
-import "github.com/wodeshijieya/bolingcode/internal/provider"
+import "github.com/chaohuiyangjia/bolingcode/internal/provider"
 
 func imageSourceFromRef(ref string) *imageSource {
 	switch provider.ClassifyImage(ref) {

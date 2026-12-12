@@ -8,8 +8,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/projectiondb"
-	"github.com/wodeshijieya/bolingcode/internal/sessioncatalog"
+	"github.com/chaohuiyangjia/bolingcode/internal/projectiondb"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncatalog"
 )
 
 type catalogInspection struct {

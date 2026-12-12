@@ -15,11 +15,11 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/pluginpkg"
-	"github.com/wodeshijieya/bolingcode/internal/skill"
-	"github.com/wodeshijieya/bolingcode/internal/testenv"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/pluginpkg"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/testenv"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 func TestMain(m *testing.M) {

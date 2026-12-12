@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/extensioncontract"
+	"github.com/chaohuiyangjia/bolingcode/internal/extensioncontract"
 )
 
 // BenchmarkExtensionKernelStartup measures the immutable snapshot assembly

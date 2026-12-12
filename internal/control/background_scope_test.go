@@ -5,8 +5,8 @@ import (
 	"io"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/jobs"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/jobs"
 )
 
 func TestModelReplacementFencesCandidateAndRetiredCallbacks(t *testing.T) {

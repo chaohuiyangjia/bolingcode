@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/pluginpkg"
+	"github.com/chaohuiyangjia/bolingcode/internal/pluginpkg"
 )
 
 // TestNthRequiredFailureClosesEarlierSuccesses: Nth required fail → nil manager.

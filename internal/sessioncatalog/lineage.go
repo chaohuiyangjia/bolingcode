@@ -5,7 +5,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
 )
 
 // classifyRecoveryLineage assigns recovery_group_id, recovery_role, and

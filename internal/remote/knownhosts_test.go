@@ -19,7 +19,7 @@ import (
 	"golang.org/x/crypto/ssh"
 	"golang.org/x/crypto/ssh/knownhosts"
 
-	"github.com/wodeshijieya/bolingcode/internal/remote/sshtest"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote/sshtest"
 )
 
 func TestNewSSHClientPrefersRecordedHostKeyAlgorithm(t *testing.T) {

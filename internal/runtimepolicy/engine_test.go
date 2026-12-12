@@ -5,7 +5,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
 )
 
 func TestMergeDecisionsIsMonotonic(t *testing.T) {

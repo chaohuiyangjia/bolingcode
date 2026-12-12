@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // ExportSessionSchemaOne writes the selected head of a schema-2 session as a

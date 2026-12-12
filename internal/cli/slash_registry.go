@@ -4,8 +4,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/i18n"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/i18n"
 )
 
 // builtinSlashSpec is the single source of truth for a built-in command's

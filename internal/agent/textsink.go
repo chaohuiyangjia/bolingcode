@@ -6,10 +6,10 @@ import (
 	"io"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/billing"
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/billing"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // TextSink renders a turn's event stream to ANSI text on an io.Writer. It is

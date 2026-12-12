@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/goal"
+	"github.com/chaohuiyangjia/bolingcode/internal/goal"
 )
 
 type lifecycleOwnerStub struct{}

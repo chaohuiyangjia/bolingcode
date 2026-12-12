@@ -8,7 +8,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 func openTool(exec Executor) tool.Tool {

@@ -10,8 +10,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/filelock"
-	"github.com/wodeshijieya/bolingcode/internal/pathidentity"
+	"github.com/chaohuiyangjia/bolingcode/internal/filelock"
+	"github.com/chaohuiyangjia/bolingcode/internal/pathidentity"
 )
 
 // All workspaces share a fixed set of hashed path-lock files. Hash collisions

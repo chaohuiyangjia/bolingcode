@@ -5,7 +5,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 // Round-count semantics must not depend on hundreds of host fsync latencies.

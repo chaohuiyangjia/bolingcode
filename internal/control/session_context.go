@@ -3,9 +3,9 @@ package control
 import (
 	"context"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontext"
-	"github.com/wodeshijieya/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontext"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
 )
 
 // withTurnContext attaches current role-specific snapshots to a host turn.

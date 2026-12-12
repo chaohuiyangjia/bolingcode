@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 // CheckMCPRequirements keeps dependency readiness separate from tool identity.

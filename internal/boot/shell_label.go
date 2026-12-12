@@ -4,7 +4,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
 )
 
 // resolvedShellLabel preserves the cache-stable kind label when the user did

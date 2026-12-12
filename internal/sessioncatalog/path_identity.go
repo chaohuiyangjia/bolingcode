@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/pathidentity"
+	"github.com/chaohuiyangjia/bolingcode/internal/pathidentity"
 )
 
 // PathIdentityKey returns the stable comparison key for a catalog path while

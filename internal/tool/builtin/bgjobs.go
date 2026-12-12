@@ -8,10 +8,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
-	"github.com/wodeshijieya/bolingcode/internal/jobs"
-	"github.com/wodeshijieya/bolingcode/internal/planmode"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/jobs"
+	"github.com/chaohuiyangjia/bolingcode/internal/planmode"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // job_output / job_kill operate background jobs registered by shell and task

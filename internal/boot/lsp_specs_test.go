@@ -3,7 +3,7 @@ package boot
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 func TestLSPSpecsExplicitCommandDoesNotInheritDefaultFallbacks(t *testing.T) {

@@ -16,7 +16,7 @@ package memory
 import (
 	"path/filepath"
 
-	"github.com/wodeshijieya/bolingcode/internal/instruction"
+	"github.com/chaohuiyangjia/bolingcode/internal/instruction"
 )
 
 // Scope labels where a doc source was discovered, so the assembled block can

@@ -5,8 +5,8 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/wodeshijieya/bolingcode/internal/plancontract"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/plancontract"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // SubmitPlanTool is the planner's structured exit: it hands the host a plan as

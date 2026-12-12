@@ -14,7 +14,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/proc"
+	"github.com/chaohuiyangjia/bolingcode/internal/proc"
 )
 
 // TmuxRunner is the narrow command surface used by Adapter. Implementations

@@ -13,14 +13,14 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/extension"
-	"github.com/wodeshijieya/bolingcode/internal/extension/protocol"
-	"github.com/wodeshijieya/bolingcode/internal/extension/providerext"
-	"github.com/wodeshijieya/bolingcode/internal/extension/sidecar"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/protocol"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/providerext"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/sidecar"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // First-boot coverage for extension-hosted providers (stage 7 follow-up):

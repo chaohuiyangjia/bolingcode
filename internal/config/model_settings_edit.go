@@ -7,7 +7,7 @@ import (
 	"reflect"
 
 	"github.com/BurntSushi/toml"
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 // ModelSettingsBaseline must be captured before editing under the config lock.

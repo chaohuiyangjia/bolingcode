@@ -4,7 +4,7 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
 )
 
 func loadedGoalDraftMode(goal string) bool {

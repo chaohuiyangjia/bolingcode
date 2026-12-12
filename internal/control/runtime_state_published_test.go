@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 func TestPublishedRuntimeStateDoesNotWaitForSamplingLocks(t *testing.T) {

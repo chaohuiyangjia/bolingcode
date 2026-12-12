@@ -3,8 +3,8 @@ package transcript
 import (
 	"slices"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/eventwire"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/eventwire"
 )
 
 func (p *Projection) PersistenceFailed() {

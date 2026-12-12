@@ -8,7 +8,7 @@ import (
 	"os/exec"
 	"path/filepath"
 
-	"github.com/wodeshijieya/bolingcode/internal/proc"
+	"github.com/chaohuiyangjia/bolingcode/internal/proc"
 )
 
 // .NET maps named pipes to these Unix sockets. This also permits exercising

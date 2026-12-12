@@ -3,7 +3,7 @@ package hook
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/shellparse"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellparse"
 )
 
 // NormalizeCommand repairs narrow classes of copied JSON-escaped hook commands.

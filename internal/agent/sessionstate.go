@@ -4,7 +4,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
 )
 
 // sessionRuntime is the host state one conversation owns. Its lifetime sits

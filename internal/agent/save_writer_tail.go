@@ -4,8 +4,8 @@ import (
 	"crypto/sha256"
 	"os"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // classifySnapshotWrite decides the write shape for a save. Writer-bound

@@ -9,10 +9,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/jobs"
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/jobs"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 func TestShellTimeoutClampsBeforeDurationConversion(t *testing.T) {

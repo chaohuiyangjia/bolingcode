@@ -6,7 +6,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
 )
 
 // writeJSONAtomic marshals v and publishes it via AtomicWriteFileStrict.

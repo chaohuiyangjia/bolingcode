@@ -14,13 +14,13 @@ import (
 
 	"github.com/BurntSushi/toml"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension/protocol"
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
-	"github.com/wodeshijieya/bolingcode/internal/mcpdiag"
-	"github.com/wodeshijieya/bolingcode/internal/netclient"
-	"github.com/wodeshijieya/bolingcode/internal/permission"
-	"github.com/wodeshijieya/bolingcode/internal/permissionpreset"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/protocol"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/mcpdiag"
+	"github.com/chaohuiyangjia/bolingcode/internal/netclient"
+	"github.com/chaohuiyangjia/bolingcode/internal/permission"
+	"github.com/chaohuiyangjia/bolingcode/internal/permissionpreset"
 )
 
 var validDesktopExternalOpenerID = regexp.MustCompile(`^[a-z0-9][a-z0-9._-]{0,63}$`)

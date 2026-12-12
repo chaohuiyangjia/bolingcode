@@ -5,7 +5,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/shellsafe"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellsafe"
 )
 
 // OutcomeSample decomposes one tool round's receipts by outcome: information

@@ -8,8 +8,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/fileops"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileops"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // Full/range reads may capture a bounded source for version-safe paging. A

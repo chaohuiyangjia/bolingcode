@@ -6,7 +6,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // ErrNoModel means no image understanding model can be chosen for a model that

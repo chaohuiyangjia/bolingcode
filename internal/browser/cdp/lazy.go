@@ -4,7 +4,7 @@ import (
 	"context"
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/browser"
+	"github.com/chaohuiyangjia/bolingcode/internal/browser"
 )
 
 // Lazy is the executor a session is configured with but has not paid for yet.

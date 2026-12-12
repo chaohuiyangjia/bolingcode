@@ -13,8 +13,8 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/wodeshijieya/bolingcode/internal/diff"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/diff"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // Tool is a capability the model can invoke.

@@ -10,13 +10,13 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/attachment"
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/extension"
-	"github.com/wodeshijieya/bolingcode/internal/extension/protocol"
-	"github.com/wodeshijieya/bolingcode/internal/i18n"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/attachment"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/protocol"
+	"github.com/chaohuiyangjia/bolingcode/internal/i18n"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 func TestCompactionFinishPreservesUnrelatedErrors(t *testing.T) {

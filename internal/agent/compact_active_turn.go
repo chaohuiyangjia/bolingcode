@@ -3,7 +3,7 @@ package agent
 import (
 	"slices"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // activeTurnKeepRounds is how many of the active turn's newest assistant

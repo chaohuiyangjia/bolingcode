@@ -1,6 +1,6 @@
 package config
 
-import "github.com/wodeshijieya/bolingcode/internal/provider"
+import "github.com/chaohuiyangjia/bolingcode/internal/provider"
 
 var (
 	opencodeGoAnthropicModels       = provider.OpenCodeGoModelIDs(provider.OpenCodeGoRouteAnthropic)

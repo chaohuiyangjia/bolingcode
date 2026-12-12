@@ -2,7 +2,7 @@ package control
 
 import (
 	"fmt"
-	"github.com/wodeshijieya/bolingcode/internal/jobs"
+	"github.com/chaohuiyangjia/bolingcode/internal/jobs"
 )
 
 // ReserveBackgroundReplacement supports hosts with their own candidate factory.

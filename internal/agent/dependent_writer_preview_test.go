@@ -9,10 +9,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
-	"github.com/wodeshijieya/bolingcode/internal/tool/builtin"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool/builtin"
 )
 
 type mutateThenFailTool struct{ path string }

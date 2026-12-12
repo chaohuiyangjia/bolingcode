@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/i18n"
-	"github.com/wodeshijieya/bolingcode/internal/productdocs"
+	"github.com/chaohuiyangjia/bolingcode/internal/i18n"
+	"github.com/chaohuiyangjia/bolingcode/internal/productdocs"
 )
 
 // DocsCommandOverview returns local help and build identity for the embedded

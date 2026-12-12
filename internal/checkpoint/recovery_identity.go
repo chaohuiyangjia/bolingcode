@@ -1,6 +1,6 @@
 package checkpoint
 
-import "github.com/wodeshijieya/bolingcode/internal/provider"
+import "github.com/chaohuiyangjia/bolingcode/internal/provider"
 
 // RecoveryIdentity correlates the first writer's preimages with its durable
 // action record. It does not claim that the external effect committed.

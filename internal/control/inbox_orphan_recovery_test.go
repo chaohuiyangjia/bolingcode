@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/filelock"
-	"github.com/wodeshijieya/bolingcode/internal/sessioninbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/filelock"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioninbox"
 )
 
 func TestInboxSnapshotRecoversUnownedInFlightItem(t *testing.T) {

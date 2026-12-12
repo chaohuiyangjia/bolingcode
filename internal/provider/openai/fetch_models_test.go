@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/netclient"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/netclient"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func TestFetchModels(t *testing.T) {

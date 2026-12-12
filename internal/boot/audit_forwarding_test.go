@@ -5,12 +5,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/notify"
-	"github.com/wodeshijieya/bolingcode/internal/stats"
-	"github.com/wodeshijieya/bolingcode/internal/trajectory"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/notify"
+	"github.com/chaohuiyangjia/bolingcode/internal/stats"
+	"github.com/chaohuiyangjia/bolingcode/internal/trajectory"
 )
 
 // The shared forwarder is why a new capability no longer has to be repeated at

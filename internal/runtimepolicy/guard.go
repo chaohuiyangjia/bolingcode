@@ -3,7 +3,7 @@ package runtimepolicy
 import (
 	"encoding/json"
 
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
 )
 
 // GuardAction is one monotonic preflight verdict.

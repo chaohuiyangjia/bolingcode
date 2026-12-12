@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // TestWorkspaceRootForDir covers the --dir plumbing: no --dir yields no override

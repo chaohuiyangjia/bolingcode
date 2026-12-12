@@ -5,10 +5,10 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	_ "github.com/wodeshijieya/bolingcode/internal/provider/anthropic"
-	"github.com/wodeshijieya/bolingcode/internal/provider/openai"
-	_ "github.com/wodeshijieya/bolingcode/internal/provider/responses"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	_ "github.com/chaohuiyangjia/bolingcode/internal/provider/anthropic"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider/openai"
+	_ "github.com/chaohuiyangjia/bolingcode/internal/provider/responses"
 )
 
 const (

@@ -6,7 +6,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/wodeshijieya/bolingcode/internal/historywork"
+	"github.com/chaohuiyangjia/bolingcode/internal/historywork"
 )
 
 // Native writers put identifying fields first. Legacy writers may reorder JSON

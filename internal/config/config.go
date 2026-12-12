@@ -18,10 +18,10 @@ import (
 	"slices"
 	"strings"
 
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
-	"github.com/wodeshijieya/bolingcode/internal/netclient"
-	"github.com/wodeshijieya/bolingcode/internal/permissionpreset"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/netclient"
+	"github.com/chaohuiyangjia/bolingcode/internal/permissionpreset"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 var validSkillName = regexp.MustCompile(`^[a-zA-Z0-9][a-zA-Z0-9._-]{0,63}$`)

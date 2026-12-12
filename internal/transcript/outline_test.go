@@ -9,9 +9,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/eventwire"
-	"github.com/wodeshijieya/bolingcode/internal/turnevent"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/eventwire"
+	"github.com/chaohuiyangjia/bolingcode/internal/turnevent"
 )
 
 func outlineProjection(t *testing.T, baseline []Message) *Projection {

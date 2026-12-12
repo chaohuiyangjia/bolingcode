@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // TestTextSinkSkipsPartialDispatch probes the headless sink against the early

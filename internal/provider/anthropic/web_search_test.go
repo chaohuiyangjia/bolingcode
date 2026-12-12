@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // TestBuildRequestWebSearchServerTool covers the tools-array shape when the

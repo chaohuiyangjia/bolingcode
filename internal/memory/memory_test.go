@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 // TestComposeEmptyIsIdentity is the cache-first invariant: with no memory at

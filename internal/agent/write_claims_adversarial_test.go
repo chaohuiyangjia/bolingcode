@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // boundWriterFixture builds a workspace with an in-claim directory and an

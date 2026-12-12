@@ -10,7 +10,7 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/wodeshijieya/bolingcode/internal/retrieval"
+	"github.com/chaohuiyangjia/bolingcode/internal/retrieval"
 )
 
 const (

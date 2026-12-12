@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 func TestFailedSessionRebindReleasesPreviousWriter(t *testing.T) {

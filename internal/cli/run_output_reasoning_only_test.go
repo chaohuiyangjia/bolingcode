@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // The shape a reasoning-only turn takes on the Message event: Reasoning holds

@@ -6,8 +6,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 func migratePinnedContextSidecar(oldPath, newPath, newID string) error {

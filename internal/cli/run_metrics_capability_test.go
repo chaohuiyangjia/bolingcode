@@ -3,7 +3,7 @@ package cli
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/capability"
+	"github.com/chaohuiyangjia/bolingcode/internal/capability"
 )
 
 func TestMergeCapabilityAuditCopiesNestedCounters(t *testing.T) {

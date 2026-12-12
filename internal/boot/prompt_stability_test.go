@@ -7,10 +7,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent/testutil"
-	"github.com/wodeshijieya/bolingcode/internal/memory"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontext"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent/testutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/memory"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontext"
 )
 
 func sessionContextMessage(msgs []provider.Message) string {

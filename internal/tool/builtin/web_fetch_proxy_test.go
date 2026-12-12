@@ -14,7 +14,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/netclient"
+	"github.com/chaohuiyangjia/bolingcode/internal/netclient"
 )
 
 func startCONNECTProxy(t *testing.T) string {

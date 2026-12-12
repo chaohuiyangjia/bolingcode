@@ -5,7 +5,7 @@ import (
 	"io"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // streamScanEndError classifies why the SSE scanner stopped. A clean close

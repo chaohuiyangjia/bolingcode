@@ -11,8 +11,8 @@ import (
 	tea "charm.land/bubbletea/v2"
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/wodeshijieya/bolingcode/internal/boot"
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/boot"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 type connectionSetup struct {

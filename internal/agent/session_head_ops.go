@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // ErrSessionHeadUnknown reports a head id that the log does not contain.

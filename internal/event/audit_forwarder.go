@@ -1,8 +1,8 @@
 package event
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
-	"github.com/wodeshijieya/bolingcode/internal/nilutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/nilutil"
 )
 
 // AuditForwarder forwards every optional sink capability to Inner. Embed it in

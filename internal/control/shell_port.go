@@ -1,6 +1,6 @@
 package control
 
-import "github.com/wodeshijieya/bolingcode/internal/sandbox"
+import "github.com/chaohuiyangjia/bolingcode/internal/sandbox"
 
 // BoundShell reports the interpreter this controller generation resolved at
 // build time — the same shell the bash tool and "!" commands run under. Hosts

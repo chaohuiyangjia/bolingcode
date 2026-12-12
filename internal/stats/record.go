@@ -26,8 +26,8 @@ import (
 	"strings"
 	"time"
 
-	filelock "github.com/wodeshijieya/bolingcode/internal/identitylock"
-	"github.com/wodeshijieya/bolingcode/internal/usagecatalog"
+	filelock "github.com/chaohuiyangjia/bolingcode/internal/identitylock"
+	"github.com/chaohuiyangjia/bolingcode/internal/usagecatalog"
 )
 
 // dayLayout names one stats file per UTC-free local day, e.g. 2026-08-02.jsonl.

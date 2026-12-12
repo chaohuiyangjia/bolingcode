@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
-	"github.com/wodeshijieya/bolingcode/internal/secrets"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/secrets"
 )
 
 func TestStdioShellPATHProbeFiltersEnvWhenEnabled(t *testing.T) {

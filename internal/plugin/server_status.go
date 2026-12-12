@@ -1,6 +1,6 @@
 package plugin
 
-import "github.com/wodeshijieya/bolingcode/internal/tool"
+import "github.com/chaohuiyangjia/bolingcode/internal/tool"
 
 // ToolInfo is the human-facing metadata returned by MCP tools/list for one tool.
 type ToolInfo struct {

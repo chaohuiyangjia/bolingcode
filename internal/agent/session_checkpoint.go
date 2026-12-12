@@ -5,8 +5,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/wodeshijieya/bolingcode/internal/i18n"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/i18n"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // SessionCheckpointBoundary identifies a semantic durability barrier. A

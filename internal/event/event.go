@@ -14,10 +14,10 @@ package event
 import (
 	"encoding/json"
 
-	"github.com/wodeshijieya/bolingcode/internal/billing"
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
-	"github.com/wodeshijieya/bolingcode/internal/nilutil"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/billing"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/nilutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // Kind tags an Event. Read the field(s) documented for that kind.

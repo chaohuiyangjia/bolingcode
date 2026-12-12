@@ -6,7 +6,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/diff"
+	"github.com/chaohuiyangjia/bolingcode/internal/diff"
 )
 
 type fakeWriter struct {

@@ -10,8 +10,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/permission"
-	"github.com/wodeshijieya/bolingcode/internal/permissionpreset"
+	"github.com/chaohuiyangjia/bolingcode/internal/permission"
+	"github.com/chaohuiyangjia/bolingcode/internal/permissionpreset"
 )
 
 // heldScope is what the user granted, held across the project merge. A

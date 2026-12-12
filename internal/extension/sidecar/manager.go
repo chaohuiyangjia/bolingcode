@@ -8,10 +8,10 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension"
-	"github.com/wodeshijieya/bolingcode/internal/extension/protocol"
-	"github.com/wodeshijieya/bolingcode/internal/pluginpkg"
-	"github.com/wodeshijieya/bolingcode/internal/secrets"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/protocol"
+	"github.com/chaohuiyangjia/bolingcode/internal/pluginpkg"
+	"github.com/chaohuiyangjia/bolingcode/internal/secrets"
 )
 
 const (

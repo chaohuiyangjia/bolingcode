@@ -9,8 +9,8 @@ import (
 	"strconv"
 	"strings"
 
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 const (

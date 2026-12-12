@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/attachment"
-	"github.com/wodeshijieya/bolingcode/internal/sessioninbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/attachment"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioninbox"
 )
 
 // RunInboxTurn synchronously claims and executes one durable item. Bot and ACP

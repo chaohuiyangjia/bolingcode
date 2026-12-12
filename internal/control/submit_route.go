@@ -3,7 +3,7 @@ package control
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
 )
 
 var managementNoticeCommands = map[string]struct{}{

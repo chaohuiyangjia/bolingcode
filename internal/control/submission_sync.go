@@ -5,10 +5,10 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/jobs"
-	"github.com/wodeshijieya/bolingcode/internal/skill"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/jobs"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // RunTurn executes one foreground turn synchronously through the same lifecycle

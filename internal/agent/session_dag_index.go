@@ -7,10 +7,10 @@ import (
 	"os"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // SessionHeadIndex is the schema-2 shape of <id>.event-index.json: a snapshot

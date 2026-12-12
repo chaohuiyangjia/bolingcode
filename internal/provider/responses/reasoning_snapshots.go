@@ -3,7 +3,7 @@ package responses
 import (
 	"context"
 	"encoding/json"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 type responseReasoningSnapshots struct{ items []json.RawMessage }

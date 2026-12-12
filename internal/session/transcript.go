@@ -5,9 +5,9 @@ import (
 	"encoding/json"
 	"slices"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/transcript"
-	"github.com/wodeshijieya/bolingcode/internal/turnevent"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/transcript"
+	"github.com/chaohuiyangjia/bolingcode/internal/turnevent"
 )
 
 // Transcript is owned by the runtime, not a replaceable controller. The

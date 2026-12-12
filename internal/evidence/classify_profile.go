@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/shellsafe"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellsafe"
 )
 
 // ClassifyEffect returns the concrete effect profile for one invocation.

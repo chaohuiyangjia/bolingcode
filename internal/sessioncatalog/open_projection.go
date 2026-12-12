@@ -2,7 +2,7 @@ package sessioncatalog
 
 import (
 	"context"
-	"github.com/wodeshijieya/bolingcode/internal/projectiondb"
+	"github.com/chaohuiyangjia/bolingcode/internal/projectiondb"
 )
 
 func openCatalogProjection(ctx context.Context, opts Options) (*projectiondb.Handle, error) {

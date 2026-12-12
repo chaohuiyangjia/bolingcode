@@ -9,7 +9,7 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 const sampleSSHConfig = `

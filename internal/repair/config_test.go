@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 func TestInspectInvalidProjectConfigIsReadOnlyByDefault(t *testing.T) {

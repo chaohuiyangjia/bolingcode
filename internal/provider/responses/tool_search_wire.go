@@ -3,7 +3,7 @@ package responses
 import (
 	"encoding/json"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func encodeResponsesTools(c *client, req provider.Request) []map[string]any {

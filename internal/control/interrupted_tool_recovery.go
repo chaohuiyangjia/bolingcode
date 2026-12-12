@@ -1,6 +1,6 @@
 package control
 
-import "github.com/wodeshijieya/bolingcode/internal/provider"
+import "github.com/chaohuiyangjia/bolingcode/internal/provider"
 
 type interruptedTailEvidence struct {
 	turnID string

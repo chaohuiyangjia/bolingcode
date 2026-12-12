@@ -4,9 +4,9 @@ import (
 	"context"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/ablation"
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/ablation"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // withoutMessageIDs strips the per-session local ids so two independent runs

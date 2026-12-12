@@ -15,10 +15,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/eventwire"
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/eventwire"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 const (

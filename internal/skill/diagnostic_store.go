@@ -3,7 +3,7 @@ package skill
 import (
 	"io"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 // DiagnosticStore applies the same discovery policy in both doctor entrypoints.

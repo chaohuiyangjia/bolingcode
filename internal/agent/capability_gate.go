@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/capability"
-	"github.com/wodeshijieya/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/capability"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
 )
 
 // capabilityGateState is one user turn's gate memory, scoped to the same turn

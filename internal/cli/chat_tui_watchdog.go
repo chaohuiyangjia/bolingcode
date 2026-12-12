@@ -3,7 +3,7 @@ package cli
 import (
 	"fmt"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 func (m *chatTUI) noteWatchdogRunning() {

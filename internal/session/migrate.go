@@ -16,11 +16,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
-	filelock "github.com/wodeshijieya/bolingcode/internal/identitylock"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
+	filelock "github.com/chaohuiyangjia/bolingcode/internal/identitylock"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 type MigrationMapping struct {

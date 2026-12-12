@@ -23,7 +23,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // DefaultStartupBudget is the per-plugin latency budget used by boot when

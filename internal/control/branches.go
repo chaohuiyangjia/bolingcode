@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
 )
 
 // ParseBranchTarget parses the arguments after "/branch". A leading positive

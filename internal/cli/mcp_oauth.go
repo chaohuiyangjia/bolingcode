@@ -7,11 +7,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/boot"
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/mcpdiag"
-	"github.com/wodeshijieya/bolingcode/internal/netclient"
-	"github.com/wodeshijieya/bolingcode/internal/plugin"
+	"github.com/chaohuiyangjia/bolingcode/internal/boot"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/mcpdiag"
+	"github.com/chaohuiyangjia/bolingcode/internal/netclient"
+	"github.com/chaohuiyangjia/bolingcode/internal/plugin"
 )
 
 var mcpAuthorizeForCLI = plugin.AuthorizeHTTPMCP

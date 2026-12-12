@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
 )
 
 // TestWrapConfinedCommandFailsClosedWhenBackendUnavailable pins the fail-closed

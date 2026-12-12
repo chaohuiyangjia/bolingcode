@@ -3,9 +3,9 @@ package boot
 import (
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/browser"
-	"github.com/wodeshijieya/bolingcode/internal/browser/cdp"
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/browser"
+	"github.com/chaohuiyangjia/bolingcode/internal/browser/cdp"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 // browserLaunchTimeout bounds the first attach: a browser that has not shown a

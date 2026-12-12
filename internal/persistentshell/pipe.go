@@ -5,7 +5,7 @@ import (
 	"os/exec"
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/proc"
+	"github.com/chaohuiyangjia/bolingcode/internal/proc"
 )
 
 type pipeProcess struct {

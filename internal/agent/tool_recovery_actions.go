@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 var errToolRecoveryRetired = fmt.Errorf("tool_recovery_retired: historical execution facts are read-only; invoke tools normally after checking external state")

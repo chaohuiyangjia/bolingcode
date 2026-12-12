@@ -3,8 +3,8 @@ package agent
 import (
 	"context"
 
-	"github.com/wodeshijieya/bolingcode/internal/persistentshell"
-	"github.com/wodeshijieya/bolingcode/internal/sessiontemp"
+	"github.com/chaohuiyangjia/bolingcode/internal/persistentshell"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessiontemp"
 )
 
 // withSubagentSessionTemp installs a private temporary directory and persistent

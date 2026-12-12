@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/remote"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote"
 )
 
 // StatePaths are the absolute remote-side paths for one workspace's serve

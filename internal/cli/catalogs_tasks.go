@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/taskcatalog"
+	"github.com/chaohuiyangjia/bolingcode/internal/taskcatalog"
 )
 
 func init() {

@@ -3,7 +3,7 @@ package control
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
 )
 
 type legacyGoalRestore struct {

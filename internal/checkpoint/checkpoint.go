@@ -25,9 +25,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/diff"
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
-	fileenc "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/diff"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
+	fileenc "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 // FileSnap is one file's state at the moment it was first touched in a turn.

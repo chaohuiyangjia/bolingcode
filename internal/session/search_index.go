@@ -11,9 +11,9 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/wodeshijieya/bolingcode/internal/projectiondb"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontent"
+	"github.com/chaohuiyangjia/bolingcode/internal/projectiondb"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontent"
 )
 
 const searchIndexVersion = 4

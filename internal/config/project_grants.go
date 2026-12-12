@@ -11,10 +11,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/filelock"
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
-	"github.com/wodeshijieya/bolingcode/internal/permission"
-	"github.com/wodeshijieya/bolingcode/internal/workspaceid"
+	"github.com/chaohuiyangjia/bolingcode/internal/filelock"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/permission"
+	"github.com/chaohuiyangjia/bolingcode/internal/workspaceid"
 )
 
 // ProjectGrant is what the user granted one workspace folder: allow rules

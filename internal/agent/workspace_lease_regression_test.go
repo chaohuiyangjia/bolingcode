@@ -11,11 +11,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/jobs"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/tool/builtin"
-	"github.com/wodeshijieya/bolingcode/internal/workspacelease"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/jobs"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool/builtin"
+	"github.com/chaohuiyangjia/bolingcode/internal/workspacelease"
 )
 
 type workspaceWritingHooks struct {

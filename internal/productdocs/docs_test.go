@@ -10,9 +10,9 @@ import (
 	"testing"
 	"testing/fstest"
 
-	productcontent "github.com/wodeshijieya/bolingcode/docs"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	releasenotes "github.com/wodeshijieya/bolingcode/release-notes"
+	productcontent "github.com/chaohuiyangjia/bolingcode/docs"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	releasenotes "github.com/chaohuiyangjia/bolingcode/release-notes"
 )
 
 func TestEmbeddedCatalogLoadsDeterministically(t *testing.T) {

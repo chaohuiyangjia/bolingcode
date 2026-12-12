@@ -53,7 +53,7 @@ func TestUserConfigDisplayPathCollapsesHome(t *testing.T) {
 	if !strings.HasPrefix(got, "~/") {
 		t.Fatalf("display path = %q, want ~/ prefix", got)
 	}
-	if !strings.HasSuffix(got, "github.com/wodeshijieya/bolingcode/config.toml") {
+	if !strings.HasSuffix(got, "github.com/chaohuiyangjia/bolingcode/config.toml") {
 		t.Fatalf("display path = %q, want bolingcode/config.toml suffix", got)
 	}
 	if strings.Contains(got, home) {

@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/ablation"
-	"github.com/wodeshijieya/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/ablation"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
 )
 
 // The arm is only a control if it removes delegation whichever tool reaches it.

@@ -7,11 +7,11 @@ import (
 	"os"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/permission"
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/permission"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
 )
 
 const writeAccessKind = event.ApprovalKindWriteAccess

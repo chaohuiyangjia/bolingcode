@@ -11,9 +11,9 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/browser"
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/servecontract"
+	"github.com/chaohuiyangjia/bolingcode/internal/browser"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/servecontract"
 )
 
 // Capability tokens advertised on the /auth/token handshake reply so a

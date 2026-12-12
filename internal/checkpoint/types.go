@@ -3,7 +3,7 @@ package checkpoint
 import (
 	"time"
 
-	fileenc "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	fileenc "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 // Schema versions for on-disk checkpoint JSON.

@@ -3,7 +3,7 @@ package qq
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/bot"
+	"github.com/chaohuiyangjia/bolingcode/internal/bot"
 )
 
 func qqKeyboardContent(keyboard *bot.InlineKeyboard, chatType bot.ChatType) map[string]any {

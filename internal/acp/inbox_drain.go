@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/wodeshijieya/bolingcode/internal/sessioninbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioninbox"
 )
 
 type acpInboxController interface {

@@ -8,8 +8,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/projectiondb"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/projectiondb"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func appendCompleteMessage(t *testing.T, s *Session, operationID string, message provider.Message) error {

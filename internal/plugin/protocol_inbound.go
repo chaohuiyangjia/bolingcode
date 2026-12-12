@@ -9,7 +9,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // progressTransport is optional so lightweight transports used by embedders and

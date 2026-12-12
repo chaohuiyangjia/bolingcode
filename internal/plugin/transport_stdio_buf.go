@@ -4,7 +4,7 @@ import (
 	"strings"
 	"sync"
 
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 // tailBuffer keeps the last limit bytes written, for truncating a process's

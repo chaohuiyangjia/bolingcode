@@ -2,7 +2,7 @@ package openai
 
 import (
 	"context"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func (c *client) ReasoningReplayCapabilities() provider.ReasoningReplayCapabilities {

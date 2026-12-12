@@ -5,7 +5,7 @@ package notify
 import (
 	"os/exec"
 
-	"github.com/wodeshijieya/bolingcode/internal/secrets"
+	"github.com/chaohuiyangjia/bolingcode/internal/secrets"
 )
 
 // PlatformSender delivers notifications through the host OS.

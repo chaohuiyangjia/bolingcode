@@ -8,7 +8,7 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/wodeshijieya/bolingcode/internal/i18n"
+	"github.com/chaohuiyangjia/bolingcode/internal/i18n"
 )
 
 const (

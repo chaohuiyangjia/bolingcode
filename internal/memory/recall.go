@@ -7,8 +7,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/retrieval"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/retrieval"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 const (

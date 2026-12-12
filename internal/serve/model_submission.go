@@ -3,7 +3,7 @@ package serve
 import (
 	"errors"
 	"net/http"
-	"github.com/wodeshijieya/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
 )
 
 func (s *Server) admitModelSubmissionLocked(w http.ResponseWriter, r *http.Request, choice *control.ModelApplicationChoice, input string, identity control.SubmissionRequest) bool {

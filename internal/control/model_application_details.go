@@ -1,6 +1,6 @@
 package control
 
-import "github.com/wodeshijieya/bolingcode/internal/jobs"
+import "github.com/chaohuiyangjia/bolingcode/internal/jobs"
 
 // ModelApplicationDetails contains only user-facing state; never credentials,
 // request bodies, internal paths, or mutable resolver configuration.

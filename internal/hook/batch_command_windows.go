@@ -6,7 +6,7 @@ import (
 	"context"
 	"os/exec"
 
-	"github.com/wodeshijieya/bolingcode/internal/proc"
+	"github.com/chaohuiyangjia/bolingcode/internal/proc"
 )
 
 func windowsBatchCommand(ctx context.Context, command string) (*exec.Cmd, bool) {

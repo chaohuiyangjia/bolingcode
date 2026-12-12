@@ -3,7 +3,7 @@ package cli
 import (
 	"encoding/json"
 	"path/filepath"
-	"github.com/wodeshijieya/bolingcode/internal/pluginpkg"
+	"github.com/chaohuiyangjia/bolingcode/internal/pluginpkg"
 	"strings"
 	"testing"
 )

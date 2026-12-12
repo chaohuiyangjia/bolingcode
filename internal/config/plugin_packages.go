@@ -7,8 +7,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/command"
-	"github.com/wodeshijieya/bolingcode/internal/pluginpkg"
+	"github.com/chaohuiyangjia/bolingcode/internal/command"
+	"github.com/chaohuiyangjia/bolingcode/internal/pluginpkg"
 )
 
 // mergeInstalledPluginPackages overlays enabled plugin package capabilities onto

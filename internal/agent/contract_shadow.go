@@ -1,8 +1,8 @@
 package agent
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/completion"
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/completion"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // emitTurnShadows records end-of-turn facts without a quality decision.

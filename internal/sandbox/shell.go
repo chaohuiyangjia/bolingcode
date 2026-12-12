@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/proc"
-	"github.com/wodeshijieya/bolingcode/internal/secrets"
+	"github.com/chaohuiyangjia/bolingcode/internal/proc"
+	"github.com/chaohuiyangjia/bolingcode/internal/secrets"
 )
 
 // psUTF8Prologue makes captured output UTF-8 rather than the console code page

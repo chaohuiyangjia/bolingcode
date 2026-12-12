@@ -8,12 +8,12 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/store"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
-	"github.com/wodeshijieya/bolingcode/internal/transcript"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/transcript"
 )
 
 func TestTranscriptFollowSupportsLegacyProjection(t *testing.T) {

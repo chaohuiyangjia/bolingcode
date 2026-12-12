@@ -3,7 +3,7 @@ package evidence
 import (
 	"encoding/json"
 
-	"github.com/wodeshijieya/bolingcode/internal/shellsafe"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellsafe"
 )
 
 // ToolEffects projects shell effects onto policy and evidence boundaries.

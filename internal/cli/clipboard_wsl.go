@@ -11,7 +11,7 @@ import (
 
 	"github.com/atotto/clipboard"
 
-	"github.com/wodeshijieya/bolingcode/internal/proc"
+	"github.com/chaohuiyangjia/bolingcode/internal/proc"
 )
 
 // wslClipboardWriteScript reads stdin as UTF-8 and lets Windows PowerShell

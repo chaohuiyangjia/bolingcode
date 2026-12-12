@@ -8,8 +8,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // ForkBundle freezes the full turn state at a policy's first eligibility so a

@@ -1,6 +1,6 @@
 package agent
 
-import "github.com/wodeshijieya/bolingcode/internal/provider"
+import "github.com/chaohuiyangjia/bolingcode/internal/provider"
 
 // observeSummaryOutcome feeds a cache-aligned summary request's real token
 // count back into prompt calibration. A provider overflow carries the exact

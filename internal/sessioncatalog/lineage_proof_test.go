@@ -6,8 +6,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func saveRecoveryCopies(t *testing.T, dir string, copies int) string {

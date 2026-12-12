@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/sessioninbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioninbox"
 )
 
 const botInboxMessageExtraKey = "bolingcode.bot.inbound.v1"

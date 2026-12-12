@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/diff"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/diff"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // TestWritersImplementPreviewer locks in that every file-writer exposes the

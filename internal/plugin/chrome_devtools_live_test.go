@@ -12,8 +12,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/secrets"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/secrets"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // TestChromeDevtoolsMCPLive is an opt-in release smoke test for the real npm

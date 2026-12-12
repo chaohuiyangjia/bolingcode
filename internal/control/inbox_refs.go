@@ -2,10 +2,10 @@ package control
 
 import (
 	"context"
-	"github.com/wodeshijieya/bolingcode/internal/attachment"
+	"github.com/chaohuiyangjia/bolingcode/internal/attachment"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/sessioninbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioninbox"
 )
 
 func (c *Controller) freezeInboxReferences(ctx context.Context, submit string, explicit []string) (string, []string, []string, []ImageReferenceFailure) {

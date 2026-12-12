@@ -11,8 +11,8 @@ import (
 
 	"golang.org/x/mod/semver"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/installlayout"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/installlayout"
 )
 
 var supersededUpdateBeforeArchive = func(string) {}

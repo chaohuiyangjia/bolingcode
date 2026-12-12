@@ -15,7 +15,7 @@ import (
 	"strings"
 	"time"
 
-	filelock "github.com/wodeshijieya/bolingcode/internal/identitylock"
+	filelock "github.com/chaohuiyangjia/bolingcode/internal/identitylock"
 )
 
 const activationLockName = ".bolingcode-activate.lock"

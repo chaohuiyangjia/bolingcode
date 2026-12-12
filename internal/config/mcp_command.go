@@ -5,7 +5,7 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/wodeshijieya/bolingcode/internal/shellparse"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellparse"
 )
 
 // NormalizePluginCommandLine repairs the common MCP copy/paste mistake where a

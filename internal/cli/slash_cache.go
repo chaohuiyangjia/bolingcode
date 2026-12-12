@@ -3,7 +3,7 @@ package cli
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
 )
 
 // slashCompletionCache memoizes the two expensive completion snapshots: the

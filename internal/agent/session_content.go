@@ -7,8 +7,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // ContentDigest returns the canonical digest used by the session WAL and

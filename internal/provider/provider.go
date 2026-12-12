@@ -20,8 +20,8 @@ import (
 	"syscall"
 	"unicode"
 
-	"github.com/wodeshijieya/bolingcode/internal/attachment"
-	"github.com/wodeshijieya/bolingcode/internal/nilutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/attachment"
+	"github.com/chaohuiyangjia/bolingcode/internal/nilutil"
 )
 
 // Role is the role of a message.

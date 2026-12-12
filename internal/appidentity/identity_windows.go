@@ -14,7 +14,7 @@ import (
 
 	"golang.org/x/sys/windows"
 
-	"github.com/wodeshijieya/bolingcode/internal/installlayout"
+	"github.com/chaohuiyangjia/bolingcode/internal/installlayout"
 )
 
 const (

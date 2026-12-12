@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	filelock "github.com/wodeshijieya/bolingcode/internal/identitylock"
+	filelock "github.com/chaohuiyangjia/bolingcode/internal/identitylock"
 )
 
 func writerProbeFixture(t *testing.T) string {

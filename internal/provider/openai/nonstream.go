@@ -5,7 +5,7 @@ import (
 	"io"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // sseProbe watches the stream's lines so an incomplete stream can say whether

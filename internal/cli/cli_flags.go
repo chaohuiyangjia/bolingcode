@@ -8,7 +8,7 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
 )
 
 const resumePickerSentinel = "__bolingcode_resume_picker__"

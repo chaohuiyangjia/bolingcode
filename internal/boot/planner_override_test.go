@@ -3,8 +3,8 @@ package boot
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/ablation"
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/ablation"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 func TestPlannerOffHasHighestPrecedence(t *testing.T) {

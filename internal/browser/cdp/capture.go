@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/browser"
+	"github.com/chaohuiyangjia/bolingcode/internal/browser"
 )
 
 // downloadPollInterval is how often a waiting browser_download re-reads the

@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
 )
 
 func TestACPBeginRefusesWhileStateChangeIsInFlight(t *testing.T) {

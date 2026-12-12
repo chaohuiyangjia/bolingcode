@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
 )
 
 // Run the Windows byte-stream transport on every host with Bash installed.

@@ -4,8 +4,8 @@ import (
 	"context"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
-	"github.com/wodeshijieya/bolingcode/internal/jobs"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/jobs"
 )
 
 // publishBackgroundEvidence retains host-only workspace context so persisted

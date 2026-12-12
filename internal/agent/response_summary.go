@@ -1,6 +1,6 @@
 package agent
 
-import "github.com/wodeshijieya/bolingcode/internal/event"
+import "github.com/chaohuiyangjia/bolingcode/internal/event"
 
 func (a *Agent) responseSummary(s streamedTurn) *event.ResponseSummary {
 	summary := &event.ResponseSummary{

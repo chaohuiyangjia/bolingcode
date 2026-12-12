@@ -3,8 +3,8 @@ package config
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/provider/openai"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider/openai"
 )
 
 func deepSeekV4EffortOverrides() map[string]ProviderModelOverride {

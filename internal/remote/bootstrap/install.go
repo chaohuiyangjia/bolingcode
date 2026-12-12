@@ -7,7 +7,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/remote/sftpfs"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote/sftpfs"
 )
 
 // ensureBinary resolves a usable bolingcode binary on the remote host per the

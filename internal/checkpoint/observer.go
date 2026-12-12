@@ -7,7 +7,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/diff"
+	"github.com/chaohuiyangjia/bolingcode/internal/diff"
 )
 
 // writerRegistry is shared across parent/child observers so background writer

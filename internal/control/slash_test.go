@@ -7,10 +7,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/instruction"
-	"github.com/wodeshijieya/bolingcode/internal/memory"
-	"github.com/wodeshijieya/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/instruction"
+	"github.com/chaohuiyangjia/bolingcode/internal/memory"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
 )
 
 func labelsOf(items []SlashItem) []string {

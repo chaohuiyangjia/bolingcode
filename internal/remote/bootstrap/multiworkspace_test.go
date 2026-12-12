@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/remote"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote"
 )
 
 func (f *fakeConn) execsContaining(sub string) []string {

@@ -4,9 +4,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/permission"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/permission"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func leaseTestFactory(dir string) *e2eFactory {

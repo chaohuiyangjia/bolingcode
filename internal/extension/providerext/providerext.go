@@ -20,11 +20,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension"
-	"github.com/wodeshijieya/bolingcode/internal/extension/protocol"
-	"github.com/wodeshijieya/bolingcode/internal/extension/providerconv"
-	"github.com/wodeshijieya/bolingcode/internal/extension/sidecar"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/protocol"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/providerconv"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/sidecar"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // ProviderClient is the slice of a live sidecar connection the adapter needs.

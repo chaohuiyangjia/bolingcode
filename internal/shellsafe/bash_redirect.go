@@ -6,7 +6,7 @@ import (
 
 	"mvdan.cc/sh/v3/syntax"
 
-	"github.com/wodeshijieya/bolingcode/internal/shellparse"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellparse"
 )
 
 // NormalizeBashSafeRedirectsForMatch returns a copy of subject with redirect

@@ -12,7 +12,7 @@ import (
 
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/wodeshijieya/bolingcode/internal/gitcmd"
+	"github.com/chaohuiyangjia/bolingcode/internal/gitcmd"
 )
 
 func TestParseGitNumstat(t *testing.T) {

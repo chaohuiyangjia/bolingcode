@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 func TestRecordRecoveryLifecycleAcceptsOnlyRedactedKnownOutcomes(t *testing.T) {

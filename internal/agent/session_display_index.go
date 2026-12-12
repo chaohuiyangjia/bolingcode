@@ -11,9 +11,9 @@ import (
 	"os"
 	"time"
 
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // SessionDisplayIndexSchemaVersion is the on-disk schema of the display index

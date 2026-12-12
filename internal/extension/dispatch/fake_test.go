@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension/protocol"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/protocol"
 )
 
 // recordedCall captures one intercept or event call a fake client received.

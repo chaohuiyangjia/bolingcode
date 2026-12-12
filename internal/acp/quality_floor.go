@@ -1,6 +1,6 @@
 package acp
 
-import "github.com/wodeshijieya/bolingcode/internal/control"
+import "github.com/chaohuiyangjia/bolingcode/internal/control"
 
 // withoutQualityFloorConfig normalizes the retired execution-profile surface
 // even when an older config provider still publishes it.

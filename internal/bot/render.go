@@ -8,7 +8,7 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // messageEditor 是适配器的可选能力：原地编辑已发送的消息。实现它的适配器

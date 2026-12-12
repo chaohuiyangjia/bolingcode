@@ -5,7 +5,7 @@ package builtin
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
 )
 
 // Restricted presets must not demand an OS sandbox on Windows: the platform

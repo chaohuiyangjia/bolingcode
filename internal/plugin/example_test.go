@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // buildExamplePlugin compiles cmd/bolingcode-plugin-example into a temp binary and
@@ -24,7 +24,7 @@ func buildExamplePlugin(t *testing.T) string {
 	if runtime.GOOS == "windows" {
 		bin += ".exe"
 	}
-	out, err := exec.Command("go", "build", "-o", bin, "github.com/wodeshijieya/bolingcode/cmd/bolingcode-plugin-example").CombinedOutput()
+	out, err := exec.Command("go", "build", "-o", bin, "github.com/chaohuiyangjia/bolingcode/cmd/bolingcode-plugin-example").CombinedOutput()
 	if err != nil {
 		t.Fatalf("build example plugin: %v\n%s", err, out)
 	}

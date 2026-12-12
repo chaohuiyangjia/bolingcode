@@ -3,7 +3,7 @@ package config
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension/protocol"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/protocol"
 )
 
 // RemovePluginModelRefs moves every model ref owned by pluginID to the first

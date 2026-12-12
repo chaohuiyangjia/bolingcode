@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/plugin"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/plugin"
 )
 
 func TestMCPServerPolicyDefaultsToParallelExceptKnownStateful(t *testing.T) {

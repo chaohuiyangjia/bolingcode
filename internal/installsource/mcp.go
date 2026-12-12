@@ -7,8 +7,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 // mcpEntryAction assembles the DTO for a single MCP server install. The

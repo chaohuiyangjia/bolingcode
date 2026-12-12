@@ -5,11 +5,11 @@ import (
 	"flag"
 	"os"
 
-	"github.com/wodeshijieya/bolingcode/internal/boot"
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/remote/bootstrap"
-	"github.com/wodeshijieya/bolingcode/internal/serve"
+	"github.com/chaohuiyangjia/bolingcode/internal/boot"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote/bootstrap"
+	"github.com/chaohuiyangjia/bolingcode/internal/serve"
 )
 
 func registerServeCapabilityFlags(fs *flag.FlagSet) {

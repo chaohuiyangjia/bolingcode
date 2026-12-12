@@ -3,8 +3,8 @@ package agent
 import (
 	"context"
 
-	"github.com/wodeshijieya/bolingcode/internal/capability"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/capability"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // contextualEntry overlays live availability on a copy. The cached catalog

@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/remote/sshtest"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote/sshtest"
 )
 
 // managedOnlyPolicy points the host-key policy at an isolated managed file and

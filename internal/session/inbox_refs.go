@@ -1,9 +1,9 @@
 package session
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontent"
-	"github.com/wodeshijieya/bolingcode/internal/sessioninbox"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontent"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioninbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 func collectInboxContentRefs(sessionDir string) []sessioncontent.Ref {

@@ -1,8 +1,8 @@
 package boot
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func runtimeConfigCoreClassification() []configTypeClassification {

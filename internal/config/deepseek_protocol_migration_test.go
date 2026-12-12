@@ -11,7 +11,7 @@ import (
 
 	"github.com/BurntSushi/toml"
 
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 func TestMigrateLegacyDeepSeekProtocolUserConfigPreservesTOMLAndIsIdempotent(t *testing.T) {

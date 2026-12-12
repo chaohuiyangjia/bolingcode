@@ -3,7 +3,7 @@ package agent
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // ask is deliberately absent: a planner that needs a user-owned decision asks

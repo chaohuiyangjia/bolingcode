@@ -10,11 +10,11 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/provider/anthropic"
-	"github.com/wodeshijieya/bolingcode/internal/provider/openai"
-	"github.com/wodeshijieya/bolingcode/internal/provider/responses"
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider/anthropic"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider/openai"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider/responses"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 func TestProviderRequestBytesSurviveSessionV4RoundTrip(t *testing.T) {

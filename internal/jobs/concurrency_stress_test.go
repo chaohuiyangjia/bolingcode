@@ -6,7 +6,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // TestManagerConcurrentAccess hammers every public Manager method from many

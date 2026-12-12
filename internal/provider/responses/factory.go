@@ -1,8 +1,8 @@
 package responses
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/netclient"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/netclient"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func newFromConfig(cfg provider.Config) (provider.Provider, error) {

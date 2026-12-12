@@ -8,8 +8,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/historywork"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/historywork"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // Query is the read model shared by desktop, CLI, Serve, ACP and bots. It uses

@@ -4,9 +4,9 @@ import (
 	"context"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/jobs"
-	"github.com/wodeshijieya/bolingcode/internal/runtimepolicy"
-	"github.com/wodeshijieya/bolingcode/internal/sessiontemp"
+	"github.com/chaohuiyangjia/bolingcode/internal/jobs"
+	"github.com/chaohuiyangjia/bolingcode/internal/runtimepolicy"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessiontemp"
 )
 
 // CodeQL's generic context model propagates the raw input through any Value

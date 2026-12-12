@@ -3,7 +3,7 @@ package control
 import (
 	"context"
 	"log/slog"
-	"github.com/wodeshijieya/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
 )
 
 // CheckpointSession implements agent.SessionCheckpointer. The boundary is

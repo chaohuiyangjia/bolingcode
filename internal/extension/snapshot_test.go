@@ -8,7 +8,7 @@ import (
 	"sort"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // hashTestSnapshot builds a snapshot with two tools, an interceptor, and a

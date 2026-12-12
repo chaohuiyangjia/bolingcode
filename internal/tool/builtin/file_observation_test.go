@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/fileops"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileops"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 func observedContext() context.Context {

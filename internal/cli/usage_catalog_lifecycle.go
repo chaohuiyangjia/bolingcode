@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/stats"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/stats"
 )
 
 func closeCLIUsageCatalogs() {

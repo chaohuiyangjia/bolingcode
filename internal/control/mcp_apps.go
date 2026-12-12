@@ -6,10 +6,10 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/mcpinteraction"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/mcpinteraction"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // MCPAppCallTool executes one App-initiated tools/call. Security model:

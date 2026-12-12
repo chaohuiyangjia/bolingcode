@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontent"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontent"
 )
 
 // historyLogProgress couples coverage to the end of the same validated batch.

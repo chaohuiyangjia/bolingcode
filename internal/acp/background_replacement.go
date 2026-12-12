@@ -2,7 +2,7 @@ package acp
 
 import (
 	"context"
-	"github.com/wodeshijieya/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
 )
 
 func modelOnlyConfigDeltas(deltas []sessionConfigDelta) bool {

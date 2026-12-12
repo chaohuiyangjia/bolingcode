@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // runSamplingAttempt records the exact HTTP-attempt delta for one replay of a

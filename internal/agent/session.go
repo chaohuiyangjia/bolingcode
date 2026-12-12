@@ -8,7 +8,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // Session holds the conversation history for one task. The run loop (one turn at

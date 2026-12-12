@@ -4,7 +4,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // ProviderPreset is a curated, editable provider starter template. Presets are

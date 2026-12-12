@@ -3,8 +3,8 @@ package serve
 import (
 	"errors"
 
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func validateSubmitAction(format, action string) error {

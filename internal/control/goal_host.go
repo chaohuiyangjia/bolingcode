@@ -5,7 +5,7 @@ import (
 	"errors"
 	"strings"
 
-	goaldomain "github.com/wodeshijieya/bolingcode/internal/goal"
+	goaldomain "github.com/chaohuiyangjia/bolingcode/internal/goal"
 )
 
 // EditGoalDurable edits the current v3 Goal without replacing its identity or

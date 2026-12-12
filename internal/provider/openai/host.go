@@ -5,7 +5,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // matchesVendorHost reports whether baseURL points at one of the canonical

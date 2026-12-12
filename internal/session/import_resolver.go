@@ -11,8 +11,8 @@ import (
 	"path/filepath"
 	"reflect"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 var ErrImportConflict = errors.New("legacy transcript and session event source conflict")

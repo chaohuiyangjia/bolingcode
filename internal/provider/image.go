@@ -6,7 +6,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/wodeshijieya/bolingcode/internal/attachment"
+	"github.com/chaohuiyangjia/bolingcode/internal/attachment"
 )
 
 const (

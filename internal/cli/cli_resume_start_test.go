@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
 )
 
 func ambiguousResumeWorkspace(t *testing.T) (string, string) {

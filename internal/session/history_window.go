@@ -10,7 +10,7 @@ import (
 	"path/filepath"
 	"slices"
 
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontent"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontent"
 )
 
 // History window reading (capability history-window-v1) pages a bounded

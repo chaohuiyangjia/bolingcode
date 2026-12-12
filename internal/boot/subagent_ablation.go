@@ -4,9 +4,9 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/wodeshijieya/bolingcode/internal/ablation"
-	"github.com/wodeshijieya/bolingcode/internal/skill"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/ablation"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // gateSubagentArm refuses skills that would spawn a child while the subagent

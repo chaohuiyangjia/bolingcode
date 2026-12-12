@@ -1,7 +1,7 @@
 package sidecar
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/extension/protocol"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/protocol"
 )
 
 // NewProbeClient is a host-test seam: non-process Client with declared

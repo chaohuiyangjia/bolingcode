@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/gitcmd"
+	"github.com/chaohuiyangjia/bolingcode/internal/gitcmd"
 )
 
 // workspaceRepoTimeout bounds the one git call a session open makes.

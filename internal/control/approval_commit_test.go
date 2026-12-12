@@ -4,8 +4,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/permission"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/permission"
 )
 
 type failingPromptAnswerSink struct{ err error }

@@ -3,7 +3,7 @@ package cli
 import (
 	"os"
 	"path/filepath"
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 	"strings"
 	"testing"
 )

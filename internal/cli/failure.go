@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/i18n"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/i18n"
 )
 
 // cliFailure reports err on stderr and yields the process exit code, so a

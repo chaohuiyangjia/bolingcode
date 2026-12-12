@@ -3,7 +3,7 @@ package serve
 import (
 	"context"
 	"fmt"
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 func (s *Server) switchEffortExpected(ctx context.Context, level, expectedPath string) error {

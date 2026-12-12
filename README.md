@@ -46,7 +46,7 @@ It speaks the OpenAI Chat Completions protocol, so it works with:
 ### Option 1 — `go install` (recommended, requires Go 1.26+)
 
 ```bash
-go install github.com/wodeshijieya/bolingcode/cmd/bolingcode@latest
+go install github.com/chaohuiyangjia/bolingcode/cmd/bolingcode@latest
 ```
 
 Make sure `$(go env GOPATH)/bin` is on your `PATH`, then run:
@@ -58,7 +58,7 @@ bolingcode
 ### Option 2 — Build from source
 
 ```bash
-git clone https://github.com/wodeshijieya/bolingcode.git
+git clone https://github.com/chaohuiyangjia/bolingcode.git
 cd bolingcode
 go build -o bolingcode ./cmd/bolingcode
 ./bolingcode

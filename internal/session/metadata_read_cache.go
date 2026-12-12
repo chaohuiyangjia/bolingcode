@@ -13,7 +13,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/historywork"
+	"github.com/chaohuiyangjia/bolingcode/internal/historywork"
 )
 
 type sessionMetadataRead struct {

@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 func TestParseCodexSuperpowersManifest(t *testing.T) {

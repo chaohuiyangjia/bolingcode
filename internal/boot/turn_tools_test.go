@@ -4,7 +4,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 func TestInteractiveAgentToolsEndNaturallyWithoutFinish(t *testing.T) {

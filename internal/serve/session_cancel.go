@@ -3,8 +3,8 @@ package serve
 import (
 	"encoding/json"
 	"net/http"
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
 )
 
 func (s *Server) cancelSession(w http.ResponseWriter, _ *http.Request) {

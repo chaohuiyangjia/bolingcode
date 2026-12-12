@@ -3,7 +3,7 @@ package boot
 import (
 	"context"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension"
 )
 
 func bindRuntimeOwner(ctx context.Context, opts Options) (context.Context, Options, *extension.RuntimeOwner, func(string, bool, []byte)) {

@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension/protocol"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/protocol"
 )
 
 // The SDK types artifact (SDKTypesArtifactPath in generate.go) is produced

@@ -3,7 +3,7 @@ package agent
 import (
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // SetSessionFileLockWaitForTest shortens the bounded cross-process save-lock

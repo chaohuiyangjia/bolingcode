@@ -3,9 +3,9 @@ package control
 import (
 	"context"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/imageinput"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/imageinput"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // prepareVisionTurn shares the same per-session processor as tool results.

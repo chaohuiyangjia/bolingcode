@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider/responses"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider/responses"
 )
 
 // Fixtures exercise the real Responses adapter and Agent without a live model.

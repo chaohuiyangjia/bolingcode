@@ -5,7 +5,7 @@ import (
 	"errors"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/projectiondb"
+	"github.com/chaohuiyangjia/bolingcode/internal/projectiondb"
 )
 
 var ErrCatalogInvalidated = errors.New("catalog generation invalidated")

@@ -3,7 +3,7 @@ package agent
 import (
 	"os"
 
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // SessionPersistEvent is emitted only after the authoritative transcript,

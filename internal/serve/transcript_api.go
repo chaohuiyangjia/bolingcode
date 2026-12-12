@@ -8,11 +8,11 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/session"
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontent"
-	"github.com/wodeshijieya/bolingcode/internal/transcript"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontent"
+	"github.com/chaohuiyangjia/bolingcode/internal/transcript"
 )
 
 func (s *Server) registerTranscriptRoutes(mux *http.ServeMux) {

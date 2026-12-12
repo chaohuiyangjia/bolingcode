@@ -8,8 +8,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	fileenc "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	fileenc "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 func TestWriteIntentDurabilityBeforeMutation(t *testing.T) {

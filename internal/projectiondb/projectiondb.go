@@ -16,8 +16,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	filelock "github.com/wodeshijieya/bolingcode/internal/identitylock"
-	"github.com/wodeshijieya/bolingcode/internal/sqliteuri"
+	filelock "github.com/chaohuiyangjia/bolingcode/internal/identitylock"
+	"github.com/chaohuiyangjia/bolingcode/internal/sqliteuri"
 
 	moderncsqlite "modernc.org/sqlite"
 	sqlite3 "modernc.org/sqlite/lib"

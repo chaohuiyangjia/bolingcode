@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/pluginpkg"
+	"github.com/chaohuiyangjia/bolingcode/internal/pluginpkg"
 )
 
 func TestResolveRuntimeCommandContract(t *testing.T) {

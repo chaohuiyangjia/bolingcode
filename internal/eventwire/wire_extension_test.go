@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // TestToWireExtensionSurfacePayloads covers the stage-8a extension surface

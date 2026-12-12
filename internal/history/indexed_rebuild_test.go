@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/historycatalog"
+	"github.com/chaohuiyangjia/bolingcode/internal/historycatalog"
 )
 
 func TestIndexedCatalogManagerRebuildPreservesRootsAndRestarts(t *testing.T) {

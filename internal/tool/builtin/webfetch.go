@@ -19,8 +19,8 @@ import (
 	nethtml "golang.org/x/net/html"
 	"golang.org/x/net/proxy"
 
-	"github.com/wodeshijieya/bolingcode/internal/netclient"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/netclient"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 func init() { tool.RegisterBuiltin(webFetch{}) }

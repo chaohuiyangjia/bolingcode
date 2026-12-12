@@ -3,8 +3,8 @@ package agent
 import (
 	"context"
 
-	"github.com/wodeshijieya/bolingcode/internal/attachment"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/attachment"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 type rawUserInputKey struct{}

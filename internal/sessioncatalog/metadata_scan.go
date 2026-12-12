@@ -11,9 +11,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/historywork"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/historywork"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // metadataRecord never opens the transcript, display index, or event log.

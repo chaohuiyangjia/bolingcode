@@ -9,7 +9,7 @@ import (
 
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
 )
 
 func (s *Store) Create(name string, scope Scope) (string, error) {

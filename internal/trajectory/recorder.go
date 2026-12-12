@@ -11,9 +11,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/eventwire"
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/eventwire"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
 )
 
 // SchemaVersion identifies the record layout; bump on breaking changes.

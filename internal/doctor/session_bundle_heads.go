@@ -3,7 +3,7 @@ package doctor
 import (
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
 )
 
 // SessionBundleHead is one head of a schema-2 session log as the bundle

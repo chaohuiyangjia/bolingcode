@@ -14,9 +14,9 @@ import (
 	"sync"
 	"time"
 
-	fileenc "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
-	"github.com/wodeshijieya/bolingcode/internal/proc"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	fileenc "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/proc"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // DefaultWaitDelay mirrors the shell tool's child-process wait grace.

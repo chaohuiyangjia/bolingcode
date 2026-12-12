@@ -4,8 +4,8 @@ import (
 	"context"
 	"errors"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 // runSynchronousTurn owns the blocking transport lifecycle. Durable steer

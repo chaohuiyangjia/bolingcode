@@ -3,7 +3,7 @@ package readcoord
 import (
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // Scope identifies the file a read requirement targets.

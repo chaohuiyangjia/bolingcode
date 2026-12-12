@@ -1,8 +1,8 @@
 package boot
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/lsp"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/lsp"
 )
 
 // LSPSpecs returns the language → server map: the built-in defaults overlaid

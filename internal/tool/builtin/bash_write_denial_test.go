@@ -11,7 +11,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
 )
 
 func TestSandboxWriteDenialClassifierRejectsOrdinaryFailures(t *testing.T) {

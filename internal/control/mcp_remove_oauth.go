@@ -3,9 +3,9 @@ package control
 import (
 	"fmt"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/mcpdiag"
-	"github.com/wodeshijieya/bolingcode/internal/plugin"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/mcpdiag"
+	"github.com/chaohuiyangjia/bolingcode/internal/plugin"
 )
 
 type removedMCPState struct {

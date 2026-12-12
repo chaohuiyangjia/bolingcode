@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/bot"
+	"github.com/chaohuiyangjia/bolingcode/internal/bot"
 
 	larkim "github.com/larksuite/oapi-sdk-go/v3/service/im/v1"
 )

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/skill/builtincontent"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill/builtincontent"
 )
 
 var (

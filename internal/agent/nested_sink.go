@@ -1,7 +1,7 @@
 package agent
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // nestedSink is the event view a fleet or parallel_tasks item runs under: tool

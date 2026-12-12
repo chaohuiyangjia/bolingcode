@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 // resumeEntryIndex returns the 1-based /resume index of the row matching the

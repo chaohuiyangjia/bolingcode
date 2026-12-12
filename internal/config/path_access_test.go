@@ -8,7 +8,7 @@ import (
 	"syscall"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/pathidentity"
+	"github.com/chaohuiyangjia/bolingcode/internal/pathidentity"
 )
 
 // refuseCanonicalizingUnder makes every path below mount fail to canonicalize

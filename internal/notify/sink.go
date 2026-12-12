@@ -1,8 +1,8 @@
 package notify
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // Message is the user-visible payload sent to the platform notifier.

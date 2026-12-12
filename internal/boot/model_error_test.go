@@ -8,12 +8,12 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 
-	_ "github.com/wodeshijieya/bolingcode/internal/provider/openai"
-	_ "github.com/wodeshijieya/bolingcode/internal/tool/builtin"
+	_ "github.com/chaohuiyangjia/bolingcode/internal/provider/openai"
+	_ "github.com/chaohuiyangjia/bolingcode/internal/tool/builtin"
 )
 
 // TestBuildUnknownModelErrorIsActionable: a default_model that doesn't resolve

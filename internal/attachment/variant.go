@@ -12,7 +12,7 @@ import (
 	"sync"
 
 	xdraw "golang.org/x/image/draw"
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontent"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontent"
 )
 
 type variantKey struct {

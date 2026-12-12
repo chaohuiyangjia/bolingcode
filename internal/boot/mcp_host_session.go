@@ -3,8 +3,8 @@ package boot
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/plugin"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/plugin"
 )
 
 // capabilityServerInventory adds explicitly supplied host-session servers to

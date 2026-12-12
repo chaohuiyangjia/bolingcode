@@ -6,7 +6,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // TestHostConcurrentAccess hammers the Host's mutable state from many goroutines:

@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/persistentshell"
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/persistentshell"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
 )
 
 func TestPowerShellNeverUsesPersistentSession(t *testing.T) {

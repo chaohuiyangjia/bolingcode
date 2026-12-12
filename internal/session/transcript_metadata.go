@@ -2,7 +2,7 @@ package session
 
 import (
 	"encoding/json"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // Transcript metadata retains only input identities and bounded previews, never

@@ -4,8 +4,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/browser"
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/browser"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 // A dead loopback port: the backend is lazy, so a build that never calls a

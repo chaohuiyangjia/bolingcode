@@ -7,7 +7,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/sessioninbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioninbox"
 )
 
 // InboxQueueRequest is the additive, session-fenced queue editing protocol.

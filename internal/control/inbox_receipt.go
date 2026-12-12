@@ -2,7 +2,7 @@ package control
 
 import (
 	"errors"
-	"github.com/wodeshijieya/bolingcode/internal/sessioninbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioninbox"
 )
 
 var ErrInboxSessionChanged = errors.New("inbox session changed before submission")

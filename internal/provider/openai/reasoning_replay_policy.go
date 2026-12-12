@@ -3,7 +3,7 @@ package openai
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func hasReasoningOrToolCall(m provider.Message) bool {

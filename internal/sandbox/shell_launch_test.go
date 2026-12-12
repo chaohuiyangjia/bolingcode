@@ -7,7 +7,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/secrets"
+	"github.com/chaohuiyangjia/bolingcode/internal/secrets"
 )
 
 func TestWindowsPowerShellCandidatesIncludeStoreAlias(t *testing.T) {

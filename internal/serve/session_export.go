@@ -10,9 +10,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/session"
-	"github.com/wodeshijieya/bolingcode/internal/sessionexport"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessionexport"
 )
 
 // fixedSessionExportSource resolves one explicit export identity without

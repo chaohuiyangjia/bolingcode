@@ -9,9 +9,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
-	filelock "github.com/wodeshijieya/bolingcode/internal/identitylock"
-	"github.com/wodeshijieya/bolingcode/internal/mcplaunch"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
+	filelock "github.com/chaohuiyangjia/bolingcode/internal/identitylock"
+	"github.com/chaohuiyangjia/bolingcode/internal/mcplaunch"
 )
 
 // MCP activation is the durable enable/disable switch for configured servers.

@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
-	"github.com/wodeshijieya/bolingcode/internal/tool/builtin"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool/builtin"
 )
 
 // pathBoundWriter wraps a built-in write tool so each Execute stays inside a

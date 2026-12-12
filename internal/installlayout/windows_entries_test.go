@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/filelock"
+	"github.com/chaohuiyangjia/bolingcode/internal/filelock"
 )
 
 func windowsEntryRequest(t *testing.T, root, version, body string) ActivationRequest {

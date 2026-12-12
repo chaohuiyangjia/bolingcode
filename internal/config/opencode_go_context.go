@@ -4,8 +4,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/billing"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/billing"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 const (

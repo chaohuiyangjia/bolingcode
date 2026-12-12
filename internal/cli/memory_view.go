@@ -3,8 +3,8 @@ package cli
 import (
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/memory"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/memory"
 )
 
 func renderMemory(width int, set *memory.Set) string {

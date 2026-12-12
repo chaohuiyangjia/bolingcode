@@ -6,7 +6,7 @@ package readcoord
 import (
 	"slices"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // Normalize drops empty ranges and merges overlaps and adjacency into the

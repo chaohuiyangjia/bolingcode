@@ -9,10 +9,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/serve"
-	"github.com/wodeshijieya/bolingcode/internal/stats"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/serve"
+	"github.com/chaohuiyangjia/bolingcode/internal/stats"
 )
 
 func TestAuthDisabledServeKeepsLaunchTokenOffTheTerminal(t *testing.T) {

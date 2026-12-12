@@ -9,7 +9,7 @@ import (
 
 	"mvdan.cc/sh/v3/syntax"
 
-	"github.com/wodeshijieya/bolingcode/internal/shellparse"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellparse"
 )
 
 // readOnlyCommands holds single-word commands whose base name alone implies a

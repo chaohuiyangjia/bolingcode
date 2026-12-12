@@ -1,6 +1,6 @@
 package taskcontract
 
-import "github.com/wodeshijieya/bolingcode/internal/evidence"
+import "github.com/chaohuiyangjia/bolingcode/internal/evidence"
 
 // PolicyFloor preserves the retired public type. Historical receipt fields
 // remain readable, but never rebuild execution or acceptance obligations.

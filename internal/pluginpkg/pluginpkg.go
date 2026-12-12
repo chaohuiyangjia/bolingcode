@@ -17,10 +17,10 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/command"
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
-	"github.com/wodeshijieya/bolingcode/internal/frontmatter"
+	"github.com/chaohuiyangjia/bolingcode/internal/command"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/frontmatter"
 )
 
 const (

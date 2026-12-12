@@ -1,6 +1,6 @@
 package responses
 
-import "github.com/wodeshijieya/bolingcode/internal/provider"
+import "github.com/chaohuiyangjia/bolingcode/internal/provider"
 
 func (c *client) canUseStatefulContinuation(messages []provider.Message, previousID, expectedDigest string) bool {
 	if c.mode != "stateful" || previousID == "" || len(messages) == 0 {

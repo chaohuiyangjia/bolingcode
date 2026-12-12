@@ -6,8 +6,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/workspacelease"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/workspacelease"
 )
 
 // SessionBackgroundScope owns resources which outlive a controller generation.

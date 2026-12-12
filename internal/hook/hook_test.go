@@ -12,9 +12,9 @@ import (
 	"testing"
 	"time"
 
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
-	"github.com/wodeshijieya/bolingcode/internal/pluginpkg"
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/pluginpkg"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
 )
 
 func writeSettings(t *testing.T, dir, json string) {

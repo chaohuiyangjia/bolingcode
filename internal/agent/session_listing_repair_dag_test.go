@@ -5,7 +5,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // A listing repair replays the transcript and rewrites the event index; on a

@@ -13,7 +13,7 @@ import (
 	"golang.org/x/crypto/ssh"
 	"golang.org/x/crypto/ssh/agent"
 
-	"github.com/wodeshijieya/bolingcode/internal/remote/sshtest"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote/sshtest"
 )
 
 func TestClientFallsBackFromEmptyAgentToIdentityFile(t *testing.T) {

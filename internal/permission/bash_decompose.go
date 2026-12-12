@@ -1,6 +1,6 @@
 package permission
 
-import "github.com/wodeshijieya/bolingcode/internal/shellparse"
+import "github.com/chaohuiyangjia/bolingcode/internal/shellparse"
 
 // DecomposeBashCommand splits a compound bash command line into its
 // simple-command segments so each segment can be matched against the rule

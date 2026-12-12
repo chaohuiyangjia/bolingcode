@@ -3,7 +3,7 @@ package control
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
 )
 
 func TestSlashArgItemsLazyResolvesOnlyDynamicStructuredCommands(t *testing.T) {

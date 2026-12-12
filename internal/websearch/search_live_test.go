@@ -8,9 +8,9 @@ import (
 	"os"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	_ "github.com/wodeshijieya/bolingcode/internal/provider/anthropic"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	_ "github.com/chaohuiyangjia/bolingcode/internal/provider/anthropic"
 )
 
 // Explicitly opt in: one bounded Flash search on the canonical official search wire.

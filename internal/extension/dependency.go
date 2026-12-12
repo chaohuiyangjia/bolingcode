@@ -6,7 +6,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/extensioncontract"
+	"github.com/chaohuiyangjia/bolingcode/internal/extensioncontract"
 )
 
 // ComponentID is the stable identity of one lifecycle component (initially one

@@ -3,10 +3,10 @@ package session
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/eventwire"
-	"github.com/wodeshijieya/bolingcode/internal/transcript"
-	"github.com/wodeshijieya/bolingcode/internal/turnevent"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/eventwire"
+	"github.com/chaohuiyangjia/bolingcode/internal/transcript"
+	"github.com/chaohuiyangjia/bolingcode/internal/turnevent"
 )
 
 func TestRuntimeTranscriptCoverageIncludesNonVisibleBusinessCommits(t *testing.T) {

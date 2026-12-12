@@ -4,7 +4,7 @@ import (
 	"context"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // responseFormatContextKey carries a per-turn structured-output request through

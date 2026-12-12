@@ -3,8 +3,8 @@ package serve
 import (
 	"net/http"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/eventwire"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/eventwire"
 )
 
 // pendingPrompts returns the controller's current approval/ask frames directly.

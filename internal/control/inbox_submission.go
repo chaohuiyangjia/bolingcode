@@ -4,8 +4,8 @@ import (
 	"context"
 	"errors"
 	"maps"
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/sessioninbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioninbox"
 	"strings"
 )
 

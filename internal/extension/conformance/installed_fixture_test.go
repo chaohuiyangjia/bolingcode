@@ -7,10 +7,10 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension"
-	"github.com/wodeshijieya/bolingcode/internal/extension/protocol"
-	"github.com/wodeshijieya/bolingcode/internal/extension/sidecar"
-	"github.com/wodeshijieya/bolingcode/internal/pluginpkg"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/protocol"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/sidecar"
+	"github.com/chaohuiyangjia/bolingcode/internal/pluginpkg"
 )
 
 func copyFixtureFile(t *testing.T, src, dst string, mode os.FileMode) {

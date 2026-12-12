@@ -3,8 +3,8 @@ package control
 import (
 	"context"
 	"errors"
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 // InitializeReservedSession initializes only an explicitly reserved, still empty

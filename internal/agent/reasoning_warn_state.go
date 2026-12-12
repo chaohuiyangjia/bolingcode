@@ -24,8 +24,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
-	filelock "github.com/wodeshijieya/bolingcode/internal/identitylock"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
+	filelock "github.com/chaohuiyangjia/bolingcode/internal/identitylock"
 )
 
 const missingReasoningWarnStateFilename = "tool-call-reasoning-warning.json"

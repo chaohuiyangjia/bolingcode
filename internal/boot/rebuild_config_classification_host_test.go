@@ -1,6 +1,6 @@
 package boot
 
-import "github.com/wodeshijieya/bolingcode/internal/config"
+import "github.com/chaohuiyangjia/bolingcode/internal/config"
 
 func runtimeConfigHostClassification() []configTypeClassification {
 	return []configTypeClassification{

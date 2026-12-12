@@ -18,8 +18,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/mcpdiag"
-	"github.com/wodeshijieya/bolingcode/internal/secrets"
+	"github.com/chaohuiyangjia/bolingcode/internal/mcpdiag"
+	"github.com/chaohuiyangjia/bolingcode/internal/secrets"
 )
 
 const (

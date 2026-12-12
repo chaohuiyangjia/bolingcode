@@ -3,7 +3,7 @@ package control
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func billedGoalTurn() []provider.Chunk {

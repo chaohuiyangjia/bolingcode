@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // TestLegacyMirrorReclaimRoutesTakeoverByPath proves a reclaim of a legacy

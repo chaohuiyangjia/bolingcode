@@ -3,7 +3,7 @@ package session
 import (
 	"encoding/json"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // StreamCheckpointKind carries the output a still-open stream has produced,

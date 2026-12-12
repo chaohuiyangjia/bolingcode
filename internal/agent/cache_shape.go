@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // PrefixShape hashes the portions of the request prefix that influence

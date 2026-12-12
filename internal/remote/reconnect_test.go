@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/remote/sshtest"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote/sshtest"
 )
 
 func deterministicRand() *rand.Rand { return rand.New(rand.NewSource(1)) }

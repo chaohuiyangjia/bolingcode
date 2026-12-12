@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 type Scope string

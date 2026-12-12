@@ -1,7 +1,7 @@
 package openai
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // ReasoningForConfig is pure: capability discovery never reads credentials or

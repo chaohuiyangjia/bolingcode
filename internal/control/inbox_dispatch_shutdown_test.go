@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/sessioninbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioninbox"
 )
 
 func TestControllerShutdownJoinsInboxScanBeforeReturning(t *testing.T) {

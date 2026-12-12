@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	goaldomain "github.com/wodeshijieya/bolingcode/internal/goal"
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	goaldomain "github.com/chaohuiyangjia/bolingcode/internal/goal"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 type legacyGoalProjection struct {

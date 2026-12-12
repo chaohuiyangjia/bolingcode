@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/historywork"
+	"github.com/chaohuiyangjia/bolingcode/internal/historywork"
 )
 
 func TestMetadataQueueSupersedesInvalidScanBeforeReadingItsRemainder(t *testing.T) {

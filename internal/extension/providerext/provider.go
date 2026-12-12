@@ -7,9 +7,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension/protocol"
-	"github.com/wodeshijieya/bolingcode/internal/extension/providerconv"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/protocol"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/providerconv"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // Provider is the host-side handle for one extension-hosted provider ref.

@@ -6,13 +6,13 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/wodeshijieya/bolingcode/internal/ablation"
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	goaldomain "github.com/wodeshijieya/bolingcode/internal/goal"
-	"github.com/wodeshijieya/bolingcode/internal/memory"
-	"github.com/wodeshijieya/bolingcode/internal/planmode"
-	"github.com/wodeshijieya/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/ablation"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	goaldomain "github.com/chaohuiyangjia/bolingcode/internal/goal"
+	"github.com/chaohuiyangjia/bolingcode/internal/memory"
+	"github.com/chaohuiyangjia/bolingcode/internal/planmode"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
 )
 
 // InvocationRequest is an explicit user-selected Skill or Subagent entity.

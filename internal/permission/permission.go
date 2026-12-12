@@ -11,7 +11,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/shellparse"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellparse"
 )
 
 // Decision is the outcome of evaluating a tool call against a Policy.

@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 const opencodeBaseURL = "https://opencode.ai/zen/go/v1"

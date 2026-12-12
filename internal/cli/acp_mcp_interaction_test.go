@@ -1,8 +1,8 @@
 package cli
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/acp"
-	"github.com/wodeshijieya/bolingcode/internal/plugin"
+	"github.com/chaohuiyangjia/bolingcode/internal/acp"
+	"github.com/chaohuiyangjia/bolingcode/internal/plugin"
 	"testing"
 )
 

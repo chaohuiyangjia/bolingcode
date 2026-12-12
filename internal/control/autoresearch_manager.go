@@ -8,7 +8,7 @@ import (
 	"log/slog"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/autoresearch"
+	"github.com/chaohuiyangjia/bolingcode/internal/autoresearch"
 )
 
 type legacyResearchSetup struct {

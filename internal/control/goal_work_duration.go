@@ -7,8 +7,8 @@ import (
 	"sync"
 	"time"
 
-	goaldomain "github.com/wodeshijieya/bolingcode/internal/goal"
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	goaldomain "github.com/chaohuiyangjia/bolingcode/internal/goal"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 // goalWorkSpan belongs to one foreground Run, not to the lifetime of a goal.

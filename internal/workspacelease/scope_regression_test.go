@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/filelock"
+	"github.com/chaohuiyangjia/bolingcode/internal/filelock"
 )
 
 func TestReversePathBatchesSerializeWithoutDeadlock(t *testing.T) {

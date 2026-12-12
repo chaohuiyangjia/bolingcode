@@ -1,6 +1,6 @@
 package control
 
-import "github.com/wodeshijieya/bolingcode/internal/agent"
+import "github.com/chaohuiyangjia/bolingcode/internal/agent"
 
 // ContextMaintenanceSnapshot exposes current composition and the last durable
 // maintenance receipt without conflating them with cumulative usage cost.

@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/i18n"
+	"github.com/chaohuiyangjia/bolingcode/internal/i18n"
 )
 
 func TestRenameCurrentCanonicalSessionWritesTitleEvent(t *testing.T) {

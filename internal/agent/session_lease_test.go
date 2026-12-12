@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // leaseTestPath returns a session path in "user shape" — mixed case, exactly

@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // maintenanceInstall is one free projection rewrite (no summarizer call): the

@@ -1,6 +1,6 @@
 package agent
 
-import "github.com/wodeshijieya/bolingcode/internal/provider"
+import "github.com/chaohuiyangjia/bolingcode/internal/provider"
 
 // ContextReport is a point-in-time view of context pressure: the declared
 // window, the thresholds derived from it, what the model currently sees, and how

@@ -10,8 +10,8 @@ import (
 
 	"github.com/pkg/sftp"
 
-	"github.com/wodeshijieya/bolingcode/internal/remote"
-	"github.com/wodeshijieya/bolingcode/internal/remote/sftpfs"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote/sftpfs"
 )
 
 type releaseRaceFS struct {

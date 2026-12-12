@@ -15,8 +15,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	textdiff "github.com/wodeshijieya/bolingcode/internal/diff"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	textdiff "github.com/chaohuiyangjia/bolingcode/internal/diff"
 )
 
 const RepairPlanSchemaVersion = 1

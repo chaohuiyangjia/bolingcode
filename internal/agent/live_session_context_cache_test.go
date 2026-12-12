@@ -11,12 +11,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/provider/anthropic"
-	"github.com/wodeshijieya/bolingcode/internal/provider/openai"
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontext"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider/anthropic"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider/openai"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontext"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 type liveSessionContextProvider struct {

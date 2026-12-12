@@ -11,7 +11,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension/protocol"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/protocol"
 )
 
 // readAll pages a content ref through ReadHandler the way an extension would

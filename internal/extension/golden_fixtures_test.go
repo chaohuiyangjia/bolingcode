@@ -7,7 +7,7 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension"
 )
 
 func fixturesDir(t *testing.T) string {

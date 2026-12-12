@@ -7,7 +7,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/hook"
+	"github.com/chaohuiyangjia/bolingcode/internal/hook"
 )
 
 type machineHook struct {

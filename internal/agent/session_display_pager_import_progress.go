@@ -11,8 +11,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/fileops"
-	"github.com/wodeshijieya/bolingcode/internal/historywork"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileops"
+	"github.com/chaohuiyangjia/bolingcode/internal/historywork"
 )
 
 type displayImportCheckpoint struct {

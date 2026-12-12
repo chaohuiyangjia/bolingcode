@@ -3,7 +3,7 @@ package cli
 import (
 	"fmt"
 	"os"
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 func migrateLegacyConfigForCLI() {

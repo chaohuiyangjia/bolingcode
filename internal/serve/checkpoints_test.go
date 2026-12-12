@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/checkpoint"
+	"github.com/chaohuiyangjia/bolingcode/internal/checkpoint"
 )
 
 func TestServeCheckpointMetasExposeRewindCapabilities(t *testing.T) {

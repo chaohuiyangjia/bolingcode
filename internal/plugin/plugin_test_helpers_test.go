@@ -1,6 +1,6 @@
 package plugin
 
-import "github.com/wodeshijieya/bolingcode/internal/tool"
+import "github.com/chaohuiyangjia/bolingcode/internal/tool"
 
 func findToolByName(tools []tool.Tool, name string) tool.Tool {
 	for _, candidate := range tools {

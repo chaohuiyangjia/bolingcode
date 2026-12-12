@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/sessioninbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioninbox"
 )
 
 // Background dispatch holds the same binding gate as foreground dispatch, then

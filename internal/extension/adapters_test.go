@@ -7,15 +7,15 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/command"
-	"github.com/wodeshijieya/bolingcode/internal/hook"
-	"github.com/wodeshijieya/bolingcode/internal/plugin"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/skill"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/command"
+	"github.com/chaohuiyangjia/bolingcode/internal/hook"
+	"github.com/chaohuiyangjia/bolingcode/internal/plugin"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 
 	// Registers the compile-time built-ins the adapter wraps.
-	_ "github.com/wodeshijieya/bolingcode/internal/tool/builtin"
+	_ "github.com/chaohuiyangjia/bolingcode/internal/tool/builtin"
 )
 
 // contribute is a small harness: run one contributor and return its

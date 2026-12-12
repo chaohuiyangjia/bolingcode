@@ -3,7 +3,7 @@ package agent
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 func TestIntersectToolLists(t *testing.T) {

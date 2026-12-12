@@ -9,8 +9,8 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/wodeshijieya/bolingcode/internal/nilutil"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/nilutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 const (

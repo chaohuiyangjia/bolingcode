@@ -19,7 +19,7 @@ import (
 	"runtime"
 	"syscall"
 
-	filelock "github.com/wodeshijieya/bolingcode/internal/identitylock"
+	filelock "github.com/chaohuiyangjia/bolingcode/internal/identitylock"
 )
 
 const (

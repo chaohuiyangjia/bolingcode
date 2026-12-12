@@ -11,7 +11,7 @@ import (
 	"time"
 
 	bolt "go.etcd.io/bbolt"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func TestRecoveryCheckpointRestoresTailAndIdempotencyWithoutPrefixReplay(t *testing.T) {

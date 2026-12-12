@@ -3,8 +3,8 @@ package provider
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/attachment"
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontent"
+	"github.com/chaohuiyangjia/bolingcode/internal/attachment"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontent"
 )
 
 func TestMessageRejectsCombinedImageFields(t *testing.T) {

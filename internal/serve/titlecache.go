@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"sync"
 
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 // titleCache persists generated session titles to <dir>/.session-titles.json.

@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // Message ids are 128 bits in Crockford base32 (26 chars, ULID layout for new

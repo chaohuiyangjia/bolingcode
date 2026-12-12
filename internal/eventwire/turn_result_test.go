@@ -2,8 +2,8 @@ package eventwire
 
 import (
 	"encoding/json"
-	"github.com/wodeshijieya/bolingcode/internal/checkpoint"
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/checkpoint"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 	"testing"
 )
 

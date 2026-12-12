@@ -3,7 +3,7 @@ package openai
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // A third-party endpoint can serve a DeepSeek model under its own effort scale.

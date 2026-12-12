@@ -7,7 +7,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
 )
 
 // SessionLeaseKeeper owns at most one session lease on behalf of a frontend

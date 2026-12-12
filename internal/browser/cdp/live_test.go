@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/browser"
+	"github.com/chaohuiyangjia/bolingcode/internal/browser"
 )
 
 // livePage exercises the snapshot walker and every input path the executor

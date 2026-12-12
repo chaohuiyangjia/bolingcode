@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/wodeshijieya/bolingcode/internal/pathidentity"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/pathidentity"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // SessionRemovalGuard holds a session's save lock and lease lock for the

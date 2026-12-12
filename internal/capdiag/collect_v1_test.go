@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/capdiag"
-	"github.com/wodeshijieya/bolingcode/internal/pluginpkg"
+	"github.com/chaohuiyangjia/bolingcode/internal/capdiag"
+	"github.com/chaohuiyangjia/bolingcode/internal/pluginpkg"
 )
 
 // TestPluginPackageV2FieldsAreReported pins the Manifest v2 additions to the

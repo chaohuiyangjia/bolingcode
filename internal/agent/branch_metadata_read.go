@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"io"
 	"os"
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
-	"github.com/wodeshijieya/bolingcode/internal/historywork"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/historywork"
 )
 
 // LoadBranchMetaBounded is the content-free catalog reader. An oversized or

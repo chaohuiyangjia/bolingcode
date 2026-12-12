@@ -5,12 +5,12 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/command"
-	"github.com/wodeshijieya/bolingcode/internal/hook"
-	"github.com/wodeshijieya/bolingcode/internal/memory"
-	"github.com/wodeshijieya/bolingcode/internal/outputstyle"
-	"github.com/wodeshijieya/bolingcode/internal/plugin"
-	"github.com/wodeshijieya/bolingcode/internal/skill"
+	"github.com/chaohuiyangjia/bolingcode/internal/command"
+	"github.com/chaohuiyangjia/bolingcode/internal/hook"
+	"github.com/chaohuiyangjia/bolingcode/internal/memory"
+	"github.com/chaohuiyangjia/bolingcode/internal/outputstyle"
+	"github.com/chaohuiyangjia/bolingcode/internal/plugin"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill"
 )
 
 func TestRenderSkillListUsesSharedVisualLanguage(t *testing.T) {

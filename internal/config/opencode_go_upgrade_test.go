@@ -13,8 +13,8 @@ import (
 	"testing"
 
 	"github.com/BurntSushi/toml"
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 const openCodeGoUpgradeFixture = `# keep the user's introduction

@@ -1,7 +1,7 @@
 package bot
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
 )
 
 func bindBotSessionWriteAuthority(state *sessionState) error {

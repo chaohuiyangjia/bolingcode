@@ -7,7 +7,7 @@ package memory
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/retrieval"
+	"github.com/chaohuiyangjia/bolingcode/internal/retrieval"
 )
 
 // RecallIndex is the prebuilt retrieval state for one immutable Set snapshot.

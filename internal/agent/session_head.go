@@ -6,7 +6,7 @@ import (
 	"slices"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // sessionHeadState is what a Session knows about its schema-2 log position;

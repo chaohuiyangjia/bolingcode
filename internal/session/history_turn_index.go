@@ -3,7 +3,7 @@ package session
 import (
 	"context"
 	"encoding/json"
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontent"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontent"
 )
 
 func indexTurnEvent(ctx context.Context, content *sessioncontent.Store, state *historyBuildState, event Event) error {

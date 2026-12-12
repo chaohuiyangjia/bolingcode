@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider/responses"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider/responses"
 )
 
 // TestLiveDeepSeekResponsesAgentToolLoops verifies the official stateless

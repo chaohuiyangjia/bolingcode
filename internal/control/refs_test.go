@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/memory"
+	"github.com/chaohuiyangjia/bolingcode/internal/memory"
 )
 
 func TestResolveRefsInjectsOnlyNewNestedInstructionsOnce(t *testing.T) {

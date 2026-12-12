@@ -9,9 +9,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/bot"
-	"github.com/wodeshijieya/bolingcode/internal/botruntime"
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/bot"
+	"github.com/chaohuiyangjia/bolingcode/internal/botruntime"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 func TestRememberBotRemoteStoresIncomingChatID(t *testing.T) {

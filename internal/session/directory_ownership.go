@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	filelock "github.com/wodeshijieya/bolingcode/internal/identitylock"
+	filelock "github.com/chaohuiyangjia/bolingcode/internal/identitylock"
 )
 
 func directoryOwnershipPath(dir string) string {

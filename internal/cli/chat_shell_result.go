@@ -3,7 +3,7 @@ package cli
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 func (m *chatTUI) collapseFinalToolOutput(tool event.Tool) {

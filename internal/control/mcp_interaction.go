@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"strconv"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/mcpinteraction"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/mcpinteraction"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // pendingMCPInteraction is one server-initiated elicitation awaiting the user's

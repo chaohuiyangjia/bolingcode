@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/extensioncontract"
+	"github.com/chaohuiyangjia/bolingcode/internal/extensioncontract"
 )
 
 func TestRuntimePlanNoOp(t *testing.T) {

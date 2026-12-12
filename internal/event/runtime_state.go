@@ -1,8 +1,8 @@
 package event
 
 import (
-	goaldomain "github.com/wodeshijieya/bolingcode/internal/goal"
-	"github.com/wodeshijieya/bolingcode/internal/nilutil"
+	goaldomain "github.com/chaohuiyangjia/bolingcode/internal/goal"
+	"github.com/chaohuiyangjia/bolingcode/internal/nilutil"
 )
 
 // Todo is the v2 execution protocol's complete current-turn todo item. It is

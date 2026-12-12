@@ -15,7 +15,7 @@ import (
 
 	"golang.org/x/net/http/httpproxy"
 
-	"github.com/wodeshijieya/bolingcode/internal/sysproxy"
+	"github.com/chaohuiyangjia/bolingcode/internal/sysproxy"
 )
 
 const (

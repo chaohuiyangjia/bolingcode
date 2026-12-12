@@ -4,8 +4,8 @@ import (
 	"context"
 	"errors"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 // admissionResult classifies what runGuarded did with a turn body.

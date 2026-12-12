@@ -12,9 +12,9 @@ import (
 	"strings"
 	"time"
 
-	goaldomain "github.com/wodeshijieya/bolingcode/internal/goal"
-	"github.com/wodeshijieya/bolingcode/internal/secrets"
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	goaldomain "github.com/chaohuiyangjia/bolingcode/internal/goal"
+	"github.com/chaohuiyangjia/bolingcode/internal/secrets"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 // GoalDiagnosticMetadata is supplied by the host so a user-exported artifact

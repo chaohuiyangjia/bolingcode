@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/diff"
+	"github.com/chaohuiyangjia/bolingcode/internal/diff"
 )
 
 func TestOptionsOverrideRetentionDefaults(t *testing.T) {

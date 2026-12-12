@@ -16,8 +16,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/bot"
-	"github.com/wodeshijieya/bolingcode/internal/textutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/bot"
+	"github.com/chaohuiyangjia/bolingcode/internal/textutil"
 
 	"golang.org/x/net/websocket"
 )

@@ -8,10 +8,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/permission"
-	"github.com/wodeshijieya/bolingcode/internal/permissionpreset"
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/permission"
+	"github.com/chaohuiyangjia/bolingcode/internal/permissionpreset"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
 )
 
 func TestPermissionPresetChangeWaitsForApprovalCommit(t *testing.T) {

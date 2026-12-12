@@ -3,7 +3,7 @@ package anthropic
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // resolveEndpoints returns the API root and the URL requests POST to. The root

@@ -1,8 +1,8 @@
 package control
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // CancelReceipt acknowledges a session-scoped Stop request. Accepted means the

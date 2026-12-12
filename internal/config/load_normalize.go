@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/permissionpreset"
+	"github.com/chaohuiyangjia/bolingcode/internal/permissionpreset"
 )
 
 // normalizeLoadedConfig applies post-merge compatibility repairs and validates

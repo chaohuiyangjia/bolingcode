@@ -4,7 +4,7 @@ package notify
 
 import (
 	"os/exec"
-	"github.com/wodeshijieya/bolingcode/internal/secrets"
+	"github.com/chaohuiyangjia/bolingcode/internal/secrets"
 	"strings"
 )
 

@@ -3,7 +3,7 @@ package responses
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // resolveEndpoints returns the trimmed base URL and the URL requests POST to.

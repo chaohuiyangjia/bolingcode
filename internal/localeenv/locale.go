@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/proc"
+	"github.com/chaohuiyangjia/bolingcode/internal/proc"
 )
 
 var hostDefault = sync.OnceValue(discoverUTF8)

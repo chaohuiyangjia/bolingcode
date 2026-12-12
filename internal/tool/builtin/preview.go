@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/wodeshijieya/bolingcode/internal/diff"
+	"github.com/chaohuiyangjia/bolingcode/internal/diff"
 )
 
 // preview.go gives the file-writing built-ins the optional tool.Previewer

@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/instruction"
+	"github.com/chaohuiyangjia/bolingcode/internal/instruction"
 )
 
 // Set is everything memory loaded for one session: hierarchical standing docs,

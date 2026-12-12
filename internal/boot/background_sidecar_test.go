@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/extension/protocol"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/protocol"
 )
 
 func TestModelCandidateDiscardPreservesLiveExtensionManager(t *testing.T) {

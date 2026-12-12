@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/installlayout"
+	"github.com/chaohuiyangjia/bolingcode/internal/installlayout"
 )
 
 type supersededUpdateFixture struct {

@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool/builtin"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool/builtin"
 )
 
 // requester is the slice of Conn that clientIO drives: agent → client requests.

@@ -3,8 +3,8 @@ package acp
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension/providerext"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/providerext"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // enrichStateWithExtensionModels folds a live controller's merged provider

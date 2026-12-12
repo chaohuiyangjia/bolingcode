@@ -7,7 +7,7 @@ import (
 	"errors"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/eventwire"
+	"github.com/chaohuiyangjia/bolingcode/internal/eventwire"
 )
 
 const FollowProtocolVersion = 2

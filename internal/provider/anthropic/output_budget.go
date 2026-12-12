@@ -1,6 +1,6 @@
 package anthropic
 
-import "github.com/wodeshijieya/bolingcode/internal/provider"
+import "github.com/chaohuiyangjia/bolingcode/internal/provider"
 
 // OutputBudget reports the mandatory max_tokens default used by this client.
 func (c *client) OutputBudget() int { return c.defaultMaxTokens }

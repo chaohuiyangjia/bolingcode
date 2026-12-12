@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/attachment"
+	"github.com/chaohuiyangjia/bolingcode/internal/attachment"
 )
 
 // ResolveRefs resolves the @references in a line into a single tagged context

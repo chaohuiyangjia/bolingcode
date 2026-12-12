@@ -11,8 +11,8 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/wodeshijieya/bolingcode/internal/diff"
-	fileenc "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/diff"
+	fileenc "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 func write(t *testing.T, p, s string) {

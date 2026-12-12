@@ -9,8 +9,8 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
-	fileenc "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
+	fileenc "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 // Fingerprint is the identity of a path as observed on disk.

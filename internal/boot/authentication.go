@@ -3,9 +3,9 @@ package boot
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func authenticationStateForModelEntry(entry *config.ProviderEntry, modelRef string) control.AuthenticationState {

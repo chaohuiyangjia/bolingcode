@@ -5,7 +5,7 @@ import (
 	"io"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/skill/skillwatch"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill/skillwatch"
 )
 
 // A package test binary must never spawn a watcher helper: one per test would

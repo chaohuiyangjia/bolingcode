@@ -4,7 +4,7 @@ import (
 	"context"
 	"encoding/json"
 	"os/exec"
-	"github.com/wodeshijieya/bolingcode/internal/proc"
+	"github.com/chaohuiyangjia/bolingcode/internal/proc"
 	"strings"
 	"sync"
 	"testing"

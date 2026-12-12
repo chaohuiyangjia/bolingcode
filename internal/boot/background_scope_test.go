@@ -3,7 +3,7 @@ package boot
 import (
 	"context"
 	"io"
-	"github.com/wodeshijieya/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
 	"testing"
 )
 

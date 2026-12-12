@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/permission"
+	"github.com/chaohuiyangjia/bolingcode/internal/permission"
 )
 
 // TestManagedConfigWriteApprovalIsFreshHuman pins the security contract of the

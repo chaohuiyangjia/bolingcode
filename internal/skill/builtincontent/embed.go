@@ -10,7 +10,7 @@ import (
 	"path"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/frontmatter"
+	"github.com/chaohuiyangjia/bolingcode/internal/frontmatter"
 )
 
 //go:embed bolingcode-guide

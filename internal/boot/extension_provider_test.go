@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/extension/providerext"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/providerext"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // Stage 7 end-to-end coverage: a fake sidecar declares and streams an

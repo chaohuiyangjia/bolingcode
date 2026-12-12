@@ -3,8 +3,8 @@ package skill
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/skill/skillwatch"
-	"github.com/wodeshijieya/bolingcode/internal/testenv"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill/skillwatch"
+	"github.com/chaohuiyangjia/bolingcode/internal/testenv"
 )
 
 func TestMain(m *testing.M) {

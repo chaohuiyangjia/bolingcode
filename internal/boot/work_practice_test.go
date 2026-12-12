@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent/testutil"
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent/testutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 func TestBuildAppendsWorkPracticePolicyToCustomSystemPrompt(t *testing.T) {

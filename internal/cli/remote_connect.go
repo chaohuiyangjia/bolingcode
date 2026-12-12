@@ -17,13 +17,13 @@ import (
 
 	"golang.org/x/term"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/i18n"
-	"github.com/wodeshijieya/bolingcode/internal/netclient"
-	"github.com/wodeshijieya/bolingcode/internal/releaseasset"
-	"github.com/wodeshijieya/bolingcode/internal/remote"
-	"github.com/wodeshijieya/bolingcode/internal/remote/bootstrap"
-	"github.com/wodeshijieya/bolingcode/internal/remote/forward"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/i18n"
+	"github.com/chaohuiyangjia/bolingcode/internal/netclient"
+	"github.com/chaohuiyangjia/bolingcode/internal/releaseasset"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote/bootstrap"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote/forward"
 )
 
 func newFlagSet(name string) *flag.FlagSet {

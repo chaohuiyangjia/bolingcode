@@ -2,9 +2,9 @@ package agent
 
 import (
 	"encoding/json"
-	"github.com/wodeshijieya/bolingcode/internal/completion"
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
-	"github.com/wodeshijieya/bolingcode/internal/plancontract"
+	"github.com/chaohuiyangjia/bolingcode/internal/completion"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/plancontract"
 	"testing"
 )
 

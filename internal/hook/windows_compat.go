@@ -10,8 +10,8 @@ import (
 	"strings"
 	"sync"
 
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
 )
 
 var windowsHookBash struct {

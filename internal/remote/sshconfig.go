@@ -15,7 +15,7 @@ import (
 
 	ssh_config "github.com/kevinburke/ssh_config"
 
-	"github.com/wodeshijieya/bolingcode/internal/proc"
+	"github.com/chaohuiyangjia/bolingcode/internal/proc"
 )
 
 // SSHConfigSource discovers aliases from a parsed OpenSSH client config and

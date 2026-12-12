@@ -9,7 +9,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 // A checkout's hooks run on the first event of the first session, so they wait

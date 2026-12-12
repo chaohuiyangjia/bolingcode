@@ -9,7 +9,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // ErrMigratedModelUnavailable marks a saved selection whose migrated OpenCode

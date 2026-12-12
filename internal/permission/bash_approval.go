@@ -3,7 +3,7 @@ package permission
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/shellparse"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellparse"
 )
 
 type bashApprovalClass uint8

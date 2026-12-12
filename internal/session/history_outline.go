@@ -6,7 +6,7 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/textutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/textutil"
 )
 
 func ensureHistoryOutlineIndexes(ctx context.Context, db *sql.DB) error {

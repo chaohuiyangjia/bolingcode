@@ -15,9 +15,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension/protocol"
-	"github.com/wodeshijieya/bolingcode/internal/extension/rpcwire"
-	"github.com/wodeshijieya/bolingcode/internal/pluginpkg"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/protocol"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/rpcwire"
+	"github.com/chaohuiyangjia/bolingcode/internal/pluginpkg"
 )
 
 // Re-exec fake sidecar (the standard Go helper-process pattern): the test

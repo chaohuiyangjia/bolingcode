@@ -12,7 +12,7 @@ import (
 
 	"github.com/BurntSushi/toml"
 
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
 )
 
 func TestDeepSeekCatalogUpgradePreservesSelectionsAndDeletion(t *testing.T) {

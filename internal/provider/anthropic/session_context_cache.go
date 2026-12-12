@@ -3,7 +3,7 @@ package anthropic
 import (
 	"slices"
 
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontext"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontext"
 )
 
 func sessionContextTextBlocks(content string) []contentBlock {

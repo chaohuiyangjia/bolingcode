@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/history"
-	"github.com/wodeshijieya/bolingcode/internal/historycatalog"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/history"
+	"github.com/chaohuiyangjia/bolingcode/internal/historycatalog"
 )
 
 // isolateConfigHome redirects user config and cache paths to a per-test temp

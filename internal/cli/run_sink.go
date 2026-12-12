@@ -6,11 +6,11 @@ import (
 
 	"golang.org/x/term"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/telemetry"
-	"github.com/wodeshijieya/bolingcode/internal/trajectory"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/telemetry"
+	"github.com/chaohuiyangjia/bolingcode/internal/trajectory"
 )
 
 // runSinkChain is the assembled event pipeline for one `run` invocation, with

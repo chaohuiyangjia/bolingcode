@@ -5,8 +5,8 @@ import (
 	"errors"
 	"os"
 
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 func existingTranscript(path string) bool {

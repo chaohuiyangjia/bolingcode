@@ -2,7 +2,7 @@ package agent
 
 import (
 	"context"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func (a *Agent) withProviderCacheSession(ctx context.Context) context.Context {

@@ -6,9 +6,9 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/mcpinteraction"
-	"github.com/wodeshijieya/bolingcode/internal/turnevent"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/mcpinteraction"
+	"github.com/chaohuiyangjia/bolingcode/internal/turnevent"
 )
 
 func blockPromptTestLedger(t *testing.T, c *Controller, root string) {

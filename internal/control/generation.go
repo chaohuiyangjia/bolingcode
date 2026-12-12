@@ -1,8 +1,8 @@
 package control
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/extension"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension"
 )
 
 // RuntimePhase is the observable publish/drain phase for this controller.

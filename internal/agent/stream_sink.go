@@ -3,7 +3,7 @@ package agent
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // deferredStreamSink keeps selected stream events local until the caller

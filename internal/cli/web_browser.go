@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/serve"
+	"github.com/chaohuiyangjia/bolingcode/internal/serve"
 )
 
 // runServeListenerAfterReady opens the browser only after HTTP responds.

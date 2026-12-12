@@ -4,7 +4,7 @@ import (
 	"io"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/shellrun"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellrun"
 )
 
 // maxIncompleteEscape bounds the escape-sequence fragment carried between PTY

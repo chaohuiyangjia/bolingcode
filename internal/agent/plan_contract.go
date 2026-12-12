@@ -1,6 +1,6 @@
 package agent
 
-import "github.com/wodeshijieya/bolingcode/internal/plancontract"
+import "github.com/chaohuiyangjia/bolingcode/internal/plancontract"
 
 // SetPlanContract records the approved plan this turn executes, or clears it
 // when the turn runs without one. The coordinator sets it before every executor

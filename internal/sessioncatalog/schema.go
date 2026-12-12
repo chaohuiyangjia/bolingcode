@@ -4,7 +4,7 @@ import (
 	"context"
 	"database/sql"
 
-	"github.com/wodeshijieya/bolingcode/internal/projectiondb"
+	"github.com/chaohuiyangjia/bolingcode/internal/projectiondb"
 )
 
 const migrationV1 = `

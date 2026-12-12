@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/remote"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote"
 )
 
 func credProxyOpts(baseURL string) *CredentialProxyOptions {

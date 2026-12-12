@@ -3,7 +3,7 @@ package cli
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/command"
+	"github.com/chaohuiyangjia/bolingcode/internal/command"
 )
 
 func TestChatCommandNames(t *testing.T) {

@@ -15,12 +15,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
-	filelock "github.com/wodeshijieya/bolingcode/internal/identitylock"
-	"github.com/wodeshijieya/bolingcode/internal/recovery"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
+	filelock "github.com/chaohuiyangjia/bolingcode/internal/identitylock"
+	"github.com/chaohuiyangjia/bolingcode/internal/recovery"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 const (

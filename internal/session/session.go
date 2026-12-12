@@ -11,9 +11,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontent"
-	"github.com/wodeshijieya/bolingcode/internal/transcript"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontent"
+	"github.com/chaohuiyangjia/bolingcode/internal/transcript"
 )
 
 // Session owns the live business state for one session identity: sequence

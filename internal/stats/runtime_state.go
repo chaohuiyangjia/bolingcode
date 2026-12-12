@@ -1,6 +1,6 @@
 package stats
 
-import "github.com/wodeshijieya/bolingcode/internal/event"
+import "github.com/chaohuiyangjia/bolingcode/internal/event"
 
 func (r *Recorder) RuntimeStateChanged(snapshot event.RuntimeStateSnapshot) {
 	if r != nil {

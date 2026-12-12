@@ -12,9 +12,9 @@ import (
 	"time"
 
 	mcpsdk "github.com/modelcontextprotocol/go-sdk/mcp"
-	"github.com/wodeshijieya/bolingcode/internal/mcpdiag"
-	"github.com/wodeshijieya/bolingcode/internal/mcpinteraction"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/mcpdiag"
+	"github.com/chaohuiyangjia/bolingcode/internal/mcpinteraction"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // SessionState is the transport lifecycle state exposed to local diagnostics.

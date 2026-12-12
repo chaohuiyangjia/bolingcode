@@ -5,7 +5,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // This test is also copied unchanged into the v1.39.8 and v1.39.9 source

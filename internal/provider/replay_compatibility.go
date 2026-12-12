@@ -1,6 +1,6 @@
 package provider
 
-import "github.com/wodeshijieya/bolingcode/internal/nilutil"
+import "github.com/chaohuiyangjia/bolingcode/internal/nilutil"
 
 // ReasoningReplayConverter is an adapter-owned, loss-aware request-view
 // conversion. It must not mutate the input or fabricate provider proof. A true

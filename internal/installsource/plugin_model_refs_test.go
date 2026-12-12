@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/pluginpkg"
+	"github.com/chaohuiyangjia/bolingcode/internal/pluginpkg"
 )
 
 const testPluginConfig = `default_model = "plugin/commandcode/commandcode/deepseek-v4-flash"

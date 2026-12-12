@@ -4,7 +4,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/nilutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/nilutil"
 )
 
 // ReasoningState distinguishes observed empty output from absent and unsafe output.

@@ -3,7 +3,7 @@ package plugin
 import (
 	"fmt"
 
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
 )
 
 // wrapConfinedCommand applies the OS command sandbox for a confined MCP

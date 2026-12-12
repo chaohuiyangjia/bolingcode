@@ -9,12 +9,12 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/extension"
-	"github.com/wodeshijieya/bolingcode/internal/extension/dispatch"
-	"github.com/wodeshijieya/bolingcode/internal/extension/providerconv"
-	"github.com/wodeshijieya/bolingcode/internal/i18n"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/dispatch"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/providerconv"
+	"github.com/chaohuiyangjia/bolingcode/internal/i18n"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // Extension Protocol v2 agent-side wiring. The agent consults the

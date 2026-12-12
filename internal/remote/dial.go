@@ -9,7 +9,7 @@ import (
 
 	"golang.org/x/crypto/ssh"
 
-	"github.com/wodeshijieya/bolingcode/internal/netclient"
+	"github.com/chaohuiyangjia/bolingcode/internal/netclient"
 )
 
 // dialConfig carries everything a single dial (or one hop of a jump chain)

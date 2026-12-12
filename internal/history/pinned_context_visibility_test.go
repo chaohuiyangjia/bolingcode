@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/historycatalog"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/historycatalog"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func TestHistorySurfacesExcludePinnedContextRevisions(t *testing.T) {

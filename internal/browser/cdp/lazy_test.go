@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/browser"
+	"github.com/chaohuiyangjia/bolingcode/internal/browser"
 )
 
 func TestLazyAttachesOnFirstUseOnly(t *testing.T) {

@@ -1,6 +1,6 @@
 package control
 
-import "github.com/wodeshijieya/bolingcode/internal/session"
+import "github.com/chaohuiyangjia/bolingcode/internal/session"
 
 // turnFinishingBoundary exposes exact execution and TurnDone fan-out
 // transitions without making observers poll scheduler-dependent state.

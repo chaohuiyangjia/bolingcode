@@ -5,7 +5,7 @@ package openai
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // configuredThinkingType reads the optional explicit `thinking` config field —

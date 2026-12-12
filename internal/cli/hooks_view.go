@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/hook"
+	"github.com/chaohuiyangjia/bolingcode/internal/hook"
 )
 
 func renderHooks(width int, hooks []hook.ResolvedHook) string {

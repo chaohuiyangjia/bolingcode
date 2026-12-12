@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 func TestAssociateExpandsOnlyMissingCoverageWithoutResettingBudget(t *testing.T) {

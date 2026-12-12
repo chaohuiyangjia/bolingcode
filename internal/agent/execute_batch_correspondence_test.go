@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func TestBatchToolResultCorrespondencePreservesOrderAndCallIDs(t *testing.T) {

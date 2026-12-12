@@ -1,6 +1,6 @@
 package attachment
 
-import "github.com/wodeshijieya/bolingcode/internal/sessioncontent"
+import "github.com/chaohuiyangjia/bolingcode/internal/sessioncontent"
 
 const (
 	RefVersion = 1

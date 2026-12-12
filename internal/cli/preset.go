@@ -5,8 +5,8 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/wodeshijieya/bolingcode/internal/agentpreset"
-	"github.com/wodeshijieya/bolingcode/internal/i18n"
+	"github.com/chaohuiyangjia/bolingcode/internal/agentpreset"
+	"github.com/chaohuiyangjia/bolingcode/internal/i18n"
 )
 
 // /preset, /work-mode, and /profile remain as hidden compatibility commands.

@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	filelock "github.com/wodeshijieya/bolingcode/internal/identitylock"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	filelock "github.com/chaohuiyangjia/bolingcode/internal/identitylock"
 )
 
 // StartupState is the legacy startup-state.json shape written by v1.18-v1.19.

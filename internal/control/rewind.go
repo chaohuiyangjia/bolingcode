@@ -7,11 +7,11 @@ import (
 	"log/slog"
 	"sync/atomic"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/checkpoint"
-	"github.com/wodeshijieya/bolingcode/internal/diff"
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/checkpoint"
+	"github.com/chaohuiyangjia/bolingcode/internal/diff"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // ErrRewindCoverageConfirmationRequired is returned by the compatibility

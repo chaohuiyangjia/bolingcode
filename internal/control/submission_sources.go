@@ -3,7 +3,7 @@ package control
 import (
 	"context"
 	"path/filepath"
-	"github.com/wodeshijieya/bolingcode/internal/attachment"
+	"github.com/chaohuiyangjia/bolingcode/internal/attachment"
 	"slices"
 	"strings"
 )

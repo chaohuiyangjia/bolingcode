@@ -3,7 +3,7 @@ package sessioncatalog
 import (
 	"context"
 
-	"github.com/wodeshijieya/bolingcode/internal/projectiondb"
+	"github.com/chaohuiyangjia/bolingcode/internal/projectiondb"
 )
 
 func (c *Catalog) Close(ctx context.Context) error {

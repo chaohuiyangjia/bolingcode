@@ -9,8 +9,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/historywork"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/historywork"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // Each committed point is either a complete record or a complete element of

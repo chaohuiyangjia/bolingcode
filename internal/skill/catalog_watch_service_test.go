@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/skill/skillwatch"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill/skillwatch"
 )
 
 func catalogNames(snapshot CatalogSnapshot) []string {

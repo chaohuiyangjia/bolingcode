@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	goaldomain "github.com/wodeshijieya/bolingcode/internal/goal"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	goaldomain "github.com/chaohuiyangjia/bolingcode/internal/goal"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 func TestUpdateGoalLifecycleActionsAcceptInactiveFields(t *testing.T) {

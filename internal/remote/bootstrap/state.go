@@ -5,7 +5,7 @@ import (
 	"path"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // ServeState is the JSON record a bootstrapped serve leaves on the remote host

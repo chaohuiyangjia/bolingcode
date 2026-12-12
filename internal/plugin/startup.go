@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/secrets"
+	"github.com/chaohuiyangjia/bolingcode/internal/secrets"
 )
 
 // defaultStartupTimeout bounds the real initialize + tools/list handshake.

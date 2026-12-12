@@ -8,7 +8,7 @@ import (
 	"io"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 func init() { tool.RegisterBuiltin(todoWrite{}) }

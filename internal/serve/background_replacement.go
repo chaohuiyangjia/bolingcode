@@ -2,8 +2,8 @@ package serve
 
 import (
 	"context"
-	"github.com/wodeshijieya/bolingcode/internal/boot"
-	"github.com/wodeshijieya/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/boot"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
 )
 
 func (s *Server) buildModelCandidate(ctx context.Context, ref string, opts boot.Options, inherit bool) (*control.Controller, error) {

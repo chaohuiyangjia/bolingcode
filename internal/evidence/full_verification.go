@@ -4,8 +4,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/shellparse"
-	"github.com/wodeshijieya/bolingcode/internal/shellsafe"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellparse"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellsafe"
 )
 
 // IsFullVerificationCommand reports whether a recognized verifier clearly

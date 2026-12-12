@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 	"io"
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/nilutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/nilutil"
 	"strings"
 )
 

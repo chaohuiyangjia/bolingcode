@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/historywork"
+	"github.com/chaohuiyangjia/bolingcode/internal/historywork"
 )
 
 // Registry input is already a complete caller-owned observation. Applying it

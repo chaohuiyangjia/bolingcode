@@ -27,10 +27,10 @@ import (
 
 	"github.com/fsnotify/fsnotify"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
-	"github.com/wodeshijieya/bolingcode/internal/frontmatter"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/frontmatter"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // ErrInvocationUnavailable marks a profile/dependency gate that can become

@@ -11,8 +11,8 @@ import (
 	"maps"
 	"slices"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 var ErrProtocolRecoveryUnavailable = errors.New("protocol recovery is unavailable or stale")

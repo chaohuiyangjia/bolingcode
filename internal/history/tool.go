@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/historycatalog"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/historycatalog"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 type historyTool struct {

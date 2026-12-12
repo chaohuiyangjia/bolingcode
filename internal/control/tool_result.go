@@ -3,8 +3,8 @@ package control
 import (
 	"slices"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // Bind stable local message IDs before publishing a result. Provider call IDs

@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/control"
-	"github.com/wodeshijieya/bolingcode/internal/extension"
+	"github.com/chaohuiyangjia/bolingcode/internal/control"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension"
 )
 
 func TestIndependentBuildRuntimeOwnersRemainActive(t *testing.T) {

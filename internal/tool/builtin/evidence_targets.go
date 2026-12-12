@@ -8,9 +8,9 @@ import (
 	"strings"
 
 	udiff "github.com/aymanbagabas/go-udiff"
-	"github.com/wodeshijieya/bolingcode/internal/diff"
-	"github.com/wodeshijieya/bolingcode/internal/readcoord"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/diff"
+	"github.com/chaohuiyangjia/bolingcode/internal/readcoord"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // Evidence is resolved by the same preview implementation that validates the

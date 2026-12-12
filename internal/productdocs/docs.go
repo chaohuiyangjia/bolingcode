@@ -26,10 +26,10 @@ import (
 	"github.com/yuin/goldmark/parser"
 	goldmarktext "github.com/yuin/goldmark/text"
 
-	productcontent "github.com/wodeshijieya/bolingcode/docs"
-	"github.com/wodeshijieya/bolingcode/internal/retrieval"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
-	releasenotes "github.com/wodeshijieya/bolingcode/release-notes"
+	productcontent "github.com/chaohuiyangjia/bolingcode/docs"
+	"github.com/chaohuiyangjia/bolingcode/internal/retrieval"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
+	releasenotes "github.com/chaohuiyangjia/bolingcode/release-notes"
 )
 
 const (

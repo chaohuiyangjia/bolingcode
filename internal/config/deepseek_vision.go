@@ -3,8 +3,8 @@ package config
 import (
 	"slices"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
-	"github.com/wodeshijieya/bolingcode/internal/provider/openai"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider/openai"
 )
 
 // OfficialDeepSeekPinnedVisionModels returns the official vision SKU when it is

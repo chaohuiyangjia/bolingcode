@@ -3,7 +3,7 @@ package skill
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/textutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/textutil"
 )
 
 // IndexMaxChars caps the session-context skills catalog; bodies never enter it.

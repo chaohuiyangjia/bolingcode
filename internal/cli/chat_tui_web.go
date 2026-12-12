@@ -3,7 +3,7 @@ package cli
 import (
 	"os"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
 
 	tea "charm.land/bubbletea/v2"
 )

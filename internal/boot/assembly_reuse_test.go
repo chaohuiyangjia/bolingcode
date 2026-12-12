@@ -3,7 +3,7 @@ package boot
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension"
 )
 
 func TestShouldReuseDiscoveryKinds(t *testing.T) {

@@ -1,8 +1,8 @@
 package agent
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/completion"
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/completion"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // completionReceipt projects the report onto the delivery shape. Runs with

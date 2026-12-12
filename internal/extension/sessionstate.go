@@ -9,7 +9,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/fileutil"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileutil"
 )
 
 // SessionExtensionsVersion is the on-disk version of the sidecar state file.

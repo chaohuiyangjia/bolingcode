@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/extensioncontract"
+	"github.com/chaohuiyangjia/bolingcode/internal/extensioncontract"
 )
 
 func cap(ns, kind, id, ver, hash string) extensioncontract.Capability {

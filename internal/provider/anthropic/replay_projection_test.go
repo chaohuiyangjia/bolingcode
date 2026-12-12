@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func TestBuildRequestDeepSeekDropsUnreplayableToolActivity(t *testing.T) {

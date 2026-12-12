@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension/rpcwire"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/rpcwire"
 )
 
 func TestErrorTableCoversRequiredReasons(t *testing.T) {

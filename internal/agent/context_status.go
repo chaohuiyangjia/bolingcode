@@ -4,7 +4,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // ContextMaintenanceSnapshot is a read-only view of the current provider-bound

@@ -1,8 +1,8 @@
 package agent
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/completion"
-	"github.com/wodeshijieya/bolingcode/internal/runtimepolicy"
+	"github.com/chaohuiyangjia/bolingcode/internal/completion"
+	"github.com/chaohuiyangjia/bolingcode/internal/runtimepolicy"
 )
 
 // turnRuntime is the host state for exactly one Agent.Run. beginRunTurn builds

@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/capdiag"
+	"github.com/chaohuiyangjia/bolingcode/internal/capdiag"
 )
 
 func doctorCapabilitiesCommand(args []string) int {

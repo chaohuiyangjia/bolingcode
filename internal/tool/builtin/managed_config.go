@@ -7,7 +7,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // ManagedConfigPaths is the set of BolingCode-owned configuration FILES a file

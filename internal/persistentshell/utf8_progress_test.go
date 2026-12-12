@@ -2,7 +2,7 @@ package persistentshell
 
 import (
 	"encoding/json"
-	"github.com/wodeshijieya/bolingcode/internal/shellrun"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellrun"
 	"strings"
 	"testing"
 	"unicode/utf8"

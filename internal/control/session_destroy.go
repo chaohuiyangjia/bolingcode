@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/jobs"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/jobs"
 )
 
 // SessionDestroyHandle separates cancelled-job waiting from ending the destroy

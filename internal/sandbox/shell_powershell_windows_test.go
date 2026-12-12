@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/proc"
+	"github.com/chaohuiyangjia/bolingcode/internal/proc"
 )
 
 // installedPowerShells returns every real PowerShell on this host, 5.1 first.

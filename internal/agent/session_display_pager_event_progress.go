@@ -10,8 +10,8 @@ import (
 	"hash"
 	"os"
 
-	"github.com/wodeshijieya/bolingcode/internal/fileops"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileops"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 func restoreEventPagerScan(ctx context.Context, db *sql.DB, sourceKey string, size int64) (eventPagerScanProgress, error) {

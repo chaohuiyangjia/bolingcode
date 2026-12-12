@@ -6,7 +6,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/historywork"
+	"github.com/chaohuiyangjia/bolingcode/internal/historywork"
 )
 
 type metadataQueueJob struct {

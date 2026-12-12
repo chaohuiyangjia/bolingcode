@@ -4,7 +4,7 @@ import (
 	"context"
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/historywork"
+	"github.com/chaohuiyangjia/bolingcode/internal/historywork"
 )
 
 type queryReadScope struct {

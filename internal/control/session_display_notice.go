@@ -2,9 +2,9 @@ package control
 
 import (
 	"encoding/json"
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/session"
-	"github.com/wodeshijieya/bolingcode/internal/transcript"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/transcript"
 )
 
 func displayNoticeEvents(e event.Event) ([]session.Event, error) {

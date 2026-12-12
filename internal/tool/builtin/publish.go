@@ -8,8 +8,8 @@ import (
 	"io"
 	"os"
 
-	"github.com/wodeshijieya/bolingcode/internal/fileops"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileops"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // ErrFileChanged is returned when a structured write tool re-reads the target

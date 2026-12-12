@@ -1,8 +1,8 @@
 package eventwire
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/checkpoint"
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/checkpoint"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // CompletionReceipt is the JSON form of event.CompletionReceipt: what the host

@@ -7,10 +7,10 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension"
-	"github.com/wodeshijieya/bolingcode/internal/extension/protocol"
-	"github.com/wodeshijieya/bolingcode/internal/extension/providerconv"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/protocol"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension/providerconv"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // Host payload DTOs: one struct per intercept point. These are the host-side

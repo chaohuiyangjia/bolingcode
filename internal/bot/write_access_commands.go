@@ -4,7 +4,7 @@ import (
 	"context"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
 )
 
 func (gw *BotGateway) normalizeApprovalShortcut(key, text string) (string, bool) {

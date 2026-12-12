@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/retrieval"
+	"github.com/chaohuiyangjia/bolingcode/internal/retrieval"
 )
 
 func (c *Catalog) Search(ctx context.Context, req SearchRequest) (SearchResult, error) {

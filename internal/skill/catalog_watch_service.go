@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"sort"
 
-	"github.com/wodeshijieya/bolingcode/internal/skill/skillwatch"
+	"github.com/chaohuiyangjia/bolingcode/internal/skill/skillwatch"
 )
 
 // WatchService is the host-lifetime shared physical watcher.

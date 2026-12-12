@@ -9,7 +9,7 @@ import (
 	"maps"
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/sessioncontent"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncontent"
 )
 
 // Service validates images and publishes originals into a session content store.

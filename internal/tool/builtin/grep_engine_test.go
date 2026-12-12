@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	fileenc "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
-	"github.com/wodeshijieya/bolingcode/internal/sandbox"
+	fileenc "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/sandbox"
 )
 
 func TestGrepTimeoutClamp(t *testing.T) {

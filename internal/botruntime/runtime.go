@@ -8,13 +8,13 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/bot"
-	"github.com/wodeshijieya/bolingcode/internal/bot/dingtalk"
-	"github.com/wodeshijieya/bolingcode/internal/bot/feishu"
-	"github.com/wodeshijieya/bolingcode/internal/bot/qq"
-	"github.com/wodeshijieya/bolingcode/internal/bot/weixin"
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/permissionpreset"
+	"github.com/chaohuiyangjia/bolingcode/internal/bot"
+	"github.com/chaohuiyangjia/bolingcode/internal/bot/dingtalk"
+	"github.com/chaohuiyangjia/bolingcode/internal/bot/feishu"
+	"github.com/chaohuiyangjia/bolingcode/internal/bot/qq"
+	"github.com/chaohuiyangjia/bolingcode/internal/bot/weixin"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/permissionpreset"
 )
 
 // EnabledPlatforms resolves the requested channel list against the saved config.

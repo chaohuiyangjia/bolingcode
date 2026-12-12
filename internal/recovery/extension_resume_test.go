@@ -3,7 +3,7 @@ package recovery
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension"
 )
 
 func TestAssessRuntimeResumeIrreversible(t *testing.T) {

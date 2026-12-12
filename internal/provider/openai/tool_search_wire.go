@@ -1,6 +1,6 @@
 package openai
 
-import "github.com/wodeshijieya/bolingcode/internal/provider"
+import "github.com/chaohuiyangjia/bolingcode/internal/provider"
 
 func encodeChatTools(req provider.Request, mimo bool) []chatTool {
 	var tools []chatTool

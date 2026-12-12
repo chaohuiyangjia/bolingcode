@@ -7,8 +7,8 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/wodeshijieya/bolingcode/internal/localeenv"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/localeenv"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 var (

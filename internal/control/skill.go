@@ -1,6 +1,6 @@
 package control
 
-import "github.com/wodeshijieya/bolingcode/internal/skill"
+import "github.com/chaohuiyangjia/bolingcode/internal/skill"
 
 // skillSet owns the session's discovered skills: the enabled subset surfaced to
 // the model, the full set (including config-disabled ones) for management

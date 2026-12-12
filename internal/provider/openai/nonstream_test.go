@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // TestStreamHTMLResponseDiagnostic reproduces #8781: a gateway that answers a

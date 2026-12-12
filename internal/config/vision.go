@@ -5,7 +5,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider/openai"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider/openai"
 )
 
 var mimoVisionModels = map[string]bool{

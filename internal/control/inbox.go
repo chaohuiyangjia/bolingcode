@@ -11,10 +11,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/sessioninbox"
-	"github.com/wodeshijieya/bolingcode/internal/sessiontemp"
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioninbox"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessiontemp"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 )
 
 // TurnAdmission is the exported classification of TrySubmitInboxItem /

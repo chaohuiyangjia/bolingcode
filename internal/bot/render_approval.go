@@ -1,6 +1,6 @@
 package bot
 
-import "github.com/wodeshijieya/bolingcode/internal/event"
+import "github.com/chaohuiyangjia/bolingcode/internal/event"
 
 func (s *renderSink) emitApproval(approval event.Approval) {
 	if s.onApproval != nil {

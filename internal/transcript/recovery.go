@@ -3,8 +3,8 @@ package transcript
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/turnevent"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/turnevent"
 )
 
 // PendingDisplayMessages is the legacy migration path. Modern recovery uses

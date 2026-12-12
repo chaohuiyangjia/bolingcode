@@ -3,7 +3,7 @@ package openai
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func TestExplicitKimiK3GatewayRequestContract(t *testing.T) {

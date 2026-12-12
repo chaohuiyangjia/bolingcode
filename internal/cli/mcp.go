@@ -11,8 +11,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/mcpregistry"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/mcpregistry"
 )
 
 // mcp.go holds the MCP server-management surface shared by the `bolingcode mcp`

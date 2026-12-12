@@ -3,7 +3,7 @@ package agent
 import (
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // missingReasoningWatch is this conversation's live view of one incident. Only

@@ -3,7 +3,7 @@ package sidecar
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/extension"
+	"github.com/chaohuiyangjia/bolingcode/internal/extension"
 )
 
 func TestPluginComponentIDRoundTrip(t *testing.T) {

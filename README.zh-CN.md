@@ -38,7 +38,7 @@ BolingCode 是一个终端原生的 AI 编程 Agent：读写代码、执行 Shel
 ### 方式一 —— `go install`（推荐，需 Go 1.26+）
 
 ```bash
-go install github.com/wodeshijieya/bolingcode/cmd/bolingcode@latest
+go install github.com/chaohuiyangjia/bolingcode/cmd/bolingcode@latest
 ```
 
 确保 `$(go env GOPATH)/bin` 在 `PATH` 中，然后运行：
@@ -50,7 +50,7 @@ bolingcode
 ### 方式二 —— 源码编译
 
 ```bash
-git clone https://github.com/wodeshijieya/bolingcode.git
+git clone https://github.com/chaohuiyangjia/bolingcode.git
 cd bolingcode
 go build -o bolingcode ./cmd/bolingcode
 ./bolingcode

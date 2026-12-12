@@ -9,7 +9,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/filelock"
+	"github.com/chaohuiyangjia/bolingcode/internal/filelock"
 )
 
 type rootLockDomain struct {

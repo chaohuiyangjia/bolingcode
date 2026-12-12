@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/filelock"
+	"github.com/chaohuiyangjia/bolingcode/internal/filelock"
 )
 
 func TestTryFreshSnapshotReloadsAnotherStoreCommit(t *testing.T) {

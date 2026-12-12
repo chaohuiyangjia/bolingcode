@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func TestRepairSessionListingProjectionDoesNotWaitForMetaLock(t *testing.T) {

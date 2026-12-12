@@ -3,7 +3,7 @@ package boot
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 // approveWorkspace approves what dir's configuration names, standing in for a

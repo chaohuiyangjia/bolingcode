@@ -3,7 +3,7 @@ package skill
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // ToolBindingsForSkill applies the same ownership boundary to invocation and

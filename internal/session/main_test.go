@@ -3,7 +3,7 @@ package session
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/testenv"
+	"github.com/chaohuiyangjia/bolingcode/internal/testenv"
 )
 
 // A Service holds its writer lease until CloseAll or its idle TTL, so a test

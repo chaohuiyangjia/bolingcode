@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/remote/bootstrap"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote/bootstrap"
 )
 
 func TestServeCapabilityHelpAdvertisesBootstrapProbeToken(t *testing.T) {

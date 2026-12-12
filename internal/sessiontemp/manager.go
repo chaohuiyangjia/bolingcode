@@ -21,7 +21,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	filelock "github.com/wodeshijieya/bolingcode/internal/identitylock"
+	filelock "github.com/chaohuiyangjia/bolingcode/internal/identitylock"
 )
 
 const (

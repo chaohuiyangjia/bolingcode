@@ -25,7 +25,7 @@ func TestCapturePanicWritesBoundedSanitizedReport(t *testing.T) {
 	secret := "private prompt contents"
 	apiKey := "sk-proj-abcdefghijklmnopqrstuvwxyz1234567890"
 	stack := "goroutine 7 [running]:\n" +
-		"github.com/wodeshijieya/bolingcode/internal/agent.run(" + secret + ")\n" +
+		"github.com/chaohuiyangjia/bolingcode/internal/agent.run(" + secret + ")\n" +
 		"\t/Users/alice/private-project/internal/agent/run.go:42 +0x123\n" +
 		"Authorization: Bearer abcdefghijklmnopqrstuvwxyz1234567890\n" +
 		"api_key=" + apiKey
@@ -44,10 +44,10 @@ func TestCapturePanicWritesBoundedSanitizedReport(t *testing.T) {
 	if len(report.EventID) != 32 || len(report.DedupKey) != 64 {
 		t.Fatalf("report identity = event %q dedup %q", report.EventID, report.DedupKey)
 	}
-	if !strings.Contains(report.Stack, "github.com/wodeshijieya/bolingcode/internal/agent.run(...)") || !strings.Contains(report.Stack, "<path>/run.go:42") {
+	if !strings.Contains(report.Stack, "github.com/chaohuiyangjia/bolingcode/internal/agent.run(...)") || !strings.Contains(report.Stack, "<path>/run.go:42") {
 		t.Fatalf("sanitized stack = %q", report.Stack)
 	}
-	if report.TopFrame != "github.com/wodeshijieya/bolingcode/internal/agent.run <path>/run.go:42" {
+	if report.TopFrame != "github.com/chaohuiyangjia/bolingcode/internal/agent.run <path>/run.go:42" {
 		t.Fatalf("top frame = %q", report.TopFrame)
 	}
 	preview, err := Preview(report)

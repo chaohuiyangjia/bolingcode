@@ -16,8 +16,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/identitylock"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/identitylock"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func TestTryExportColdRetainsSourceAndDoesNotWaitForOwner(t *testing.T) {

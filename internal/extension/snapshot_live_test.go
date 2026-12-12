@@ -3,7 +3,7 @@ package extension
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func TestWithLiveContributionsPreservesCacheHash(t *testing.T) {

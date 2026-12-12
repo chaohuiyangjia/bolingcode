@@ -1,6 +1,6 @@
 package responses
 
-import "github.com/wodeshijieya/bolingcode/internal/provider"
+import "github.com/chaohuiyangjia/bolingcode/internal/provider"
 
 func ReasoningForConfig(cfg provider.Config) provider.ReasoningCapability {
 	cfg = provider.ApplyOpenCodeGoContract("responses", cfg)

@@ -1,7 +1,7 @@
 package boot
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 func handleConfigLoadWarnings(opts Options, cfg *config.Config) bool {

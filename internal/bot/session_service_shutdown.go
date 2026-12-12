@@ -3,7 +3,7 @@ package bot
 import (
 	"context"
 
-	"github.com/wodeshijieya/bolingcode/internal/session"
+	"github.com/chaohuiyangjia/bolingcode/internal/session"
 )
 
 // finishSessionTeardown retires the last sessions and then releases the

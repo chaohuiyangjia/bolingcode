@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
-	"github.com/wodeshijieya/bolingcode/internal/winaclresidue"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/winaclresidue"
 )
 
 // Test seams for the writer-side recovery ladder.

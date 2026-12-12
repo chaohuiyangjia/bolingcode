@@ -5,8 +5,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/diff"
-	fileenc "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	"github.com/chaohuiyangjia/bolingcode/internal/diff"
+	fileenc "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 // TurnChangesBudget bounds retained patches and the content processed per turn.

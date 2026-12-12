@@ -2,10 +2,10 @@ package control
 
 import (
 	"errors"
-	"github.com/wodeshijieya/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
 
-	"github.com/wodeshijieya/bolingcode/internal/transcript"
-	"github.com/wodeshijieya/bolingcode/internal/turnevent"
+	"github.com/chaohuiyangjia/bolingcode/internal/transcript"
+	"github.com/chaohuiyangjia/bolingcode/internal/turnevent"
 )
 
 func (c *Controller) captureTranscriptCheckpoint(ledger *turnevent.Ledger, digest string) {

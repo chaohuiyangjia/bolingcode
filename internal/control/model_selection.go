@@ -1,6 +1,6 @@
 package control
 
-import "github.com/wodeshijieya/bolingcode/internal/agent"
+import "github.com/chaohuiyangjia/bolingcode/internal/agent"
 
 // modelSelection is the connection this controller runs as one value: the ref
 // and the identity of the connection it was resolved against always change

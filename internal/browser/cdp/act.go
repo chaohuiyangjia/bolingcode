@@ -10,7 +10,7 @@ import (
 	"maps"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/browser"
+	"github.com/chaohuiyangjia/bolingcode/internal/browser"
 )
 
 // agentInputWindow is how long after a marker trusted input still counts as

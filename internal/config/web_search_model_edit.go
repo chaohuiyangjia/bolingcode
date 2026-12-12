@@ -3,7 +3,7 @@ package config
 import (
 	"fmt"
 	"os"
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 // SaveWebSearchModelTo preserves comments and unknown fields in an existing user

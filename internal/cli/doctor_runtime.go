@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/wodeshijieya/bolingcode/internal/boot"
+	"github.com/chaohuiyangjia/bolingcode/internal/boot"
 )
 
 func doctorRuntimeCommand(args []string) int {

@@ -3,7 +3,7 @@ package event
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
 )
 
 // capabilityRecorder accepts every optional sink capability and names the ones

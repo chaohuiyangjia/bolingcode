@@ -3,9 +3,9 @@ package skill
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
-	_ "github.com/wodeshijieya/bolingcode/internal/tool/builtin"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
+	_ "github.com/chaohuiyangjia/bolingcode/internal/tool/builtin"
 )
 
 func TestToolReferenceDiagnostics(t *testing.T) {

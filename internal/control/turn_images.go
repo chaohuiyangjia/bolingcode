@@ -4,7 +4,7 @@ import (
 	"context"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
 )
 
 // resolveTurnImages resolves each user attachment once. Text-only parents keep

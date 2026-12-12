@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/hook"
+	"github.com/chaohuiyangjia/bolingcode/internal/hook"
 )
 
 func TestHookRuntimeIssueIsActionableAndScoped(t *testing.T) {

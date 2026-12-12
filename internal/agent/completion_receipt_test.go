@@ -3,8 +3,8 @@ package agent
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/completion"
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/completion"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
 )
 
 func TestReceiptCarriesWhatProseDoesNot(t *testing.T) {

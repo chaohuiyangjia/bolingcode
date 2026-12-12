@@ -8,11 +8,11 @@ import (
 	"os"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/config"
-	"github.com/wodeshijieya/bolingcode/internal/doctor"
-	"github.com/wodeshijieya/bolingcode/internal/repair"
-	"github.com/wodeshijieya/bolingcode/internal/sessioncatalog"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/doctor"
+	"github.com/chaohuiyangjia/bolingcode/internal/repair"
+	"github.com/chaohuiyangjia/bolingcode/internal/sessioncatalog"
 )
 
 func doctorBillingCommand(args []string) int {

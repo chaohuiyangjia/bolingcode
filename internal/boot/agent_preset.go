@@ -1,8 +1,8 @@
 package boot
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/agentpreset"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/agentpreset"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // Role vocabulary re-exported for old frontends. Runtime constraints live in

@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/historycatalog"
+	"github.com/chaohuiyangjia/bolingcode/internal/historycatalog"
 )
 
 // RebuildSharedCatalog closes the process-local reader, atomically replaces the

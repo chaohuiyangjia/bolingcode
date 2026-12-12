@@ -3,10 +3,10 @@ package planmode_test
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/planmode"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/planmode"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 
-	_ "github.com/wodeshijieya/bolingcode/internal/tool/builtin"
+	_ "github.com/chaohuiyangjia/bolingcode/internal/tool/builtin"
 )
 
 func TestBuiltinPhaseClassifiersMatchPolicy(t *testing.T) {

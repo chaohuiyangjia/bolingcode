@@ -6,7 +6,7 @@ import (
 	"errors"
 	"os"
 
-	"github.com/wodeshijieya/bolingcode/internal/store"
+	"github.com/chaohuiyangjia/bolingcode/internal/store"
 
 	"golang.org/x/sys/unix"
 )

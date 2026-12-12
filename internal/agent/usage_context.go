@@ -1,6 +1,6 @@
 package agent
 
-import "github.com/wodeshijieya/bolingcode/internal/provider"
+import "github.com/chaohuiyangjia/bolingcode/internal/provider"
 
 // applyLatestContextShape copies the latest single-request shape into Context*
 // fields for gauges and Desktop rebind telemetry.

@@ -7,7 +7,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
 )
 
 func TestNewerRemovalGenerationSurvivesOlderRecreation(t *testing.T) {

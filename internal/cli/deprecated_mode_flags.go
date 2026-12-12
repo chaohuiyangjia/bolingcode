@@ -6,7 +6,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/agentpreset"
+	"github.com/chaohuiyangjia/bolingcode/internal/agentpreset"
 )
 
 var deprecatedModeNoticeOnce sync.Once

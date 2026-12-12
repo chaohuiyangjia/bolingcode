@@ -8,7 +8,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/wodeshijieya/bolingcode/internal/i18n"
+	"github.com/chaohuiyangjia/bolingcode/internal/i18n"
 
 	"github.com/spf13/pflag"
 )

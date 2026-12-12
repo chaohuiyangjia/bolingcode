@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 // An older client does not know completion_uncertain and ignores the additive

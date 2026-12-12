@@ -10,7 +10,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/wodeshijieya/bolingcode/internal/command"
+	"github.com/chaohuiyangjia/bolingcode/internal/command"
 )
 
 var (

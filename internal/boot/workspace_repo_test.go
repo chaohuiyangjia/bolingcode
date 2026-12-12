@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/gitcmd"
+	"github.com/chaohuiyangjia/bolingcode/internal/gitcmd"
 )
 
 // A session resolves its workspace's repository when it opens; a rebuild of

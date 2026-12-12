@@ -5,7 +5,7 @@ import (
 	"testing"
 	"unicode"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // TestNoBuiltinToolNameHasWhitespace pins the invariant that lets

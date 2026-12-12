@@ -1,6 +1,6 @@
 package config
 
-import "github.com/wodeshijieya/bolingcode/internal/provider/openai"
+import "github.com/chaohuiyangjia/bolingcode/internal/provider/openai"
 
 // migrateStoredDeepSeekEffort preserves the wire value of saved pre-contract
 // aliases. New user selections still go through strict NormalizeEffort validation.

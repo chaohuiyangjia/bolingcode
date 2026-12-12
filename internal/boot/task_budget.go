@@ -3,8 +3,8 @@ package boot
 import (
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
-	"github.com/wodeshijieya/bolingcode/internal/config"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/config"
 )
 
 // taskBudgetFromConfig maps the configured spend gate onto the agent budget.

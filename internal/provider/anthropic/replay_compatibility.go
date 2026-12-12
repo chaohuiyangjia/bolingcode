@@ -3,7 +3,7 @@ package anthropic
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func (c *client) requiresReceivedReasoning(m provider.Message) bool {

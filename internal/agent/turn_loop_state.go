@@ -4,7 +4,7 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // turnLoopState groups per-turn loop-guard maps so parallel tool goroutines

@@ -1,6 +1,6 @@
 package agent
 
-import "github.com/wodeshijieya/bolingcode/internal/fileops"
+import "github.com/chaohuiyangjia/bolingcode/internal/fileops"
 
 // InheritFileObservationsFrom is for an idle, same-session runtime rebuild.
 // Resume, fork and rewind intentionally use SetSession without this transfer.

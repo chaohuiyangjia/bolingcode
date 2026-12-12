@@ -13,7 +13,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/bot"
+	"github.com/chaohuiyangjia/bolingcode/internal/bot"
 )
 
 // newIdempotencyKey returns a random key for the Feishu create/reply `uuid`

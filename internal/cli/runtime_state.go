@@ -1,6 +1,6 @@
 package cli
 
-import "github.com/wodeshijieya/bolingcode/internal/event"
+import "github.com/chaohuiyangjia/bolingcode/internal/event"
 
 func (s *metricsSink) RuntimeStateChanged(snapshot event.RuntimeStateSnapshot) {
 	if s != nil {

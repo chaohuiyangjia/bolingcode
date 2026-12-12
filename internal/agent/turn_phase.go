@@ -3,7 +3,7 @@ package agent
 import (
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 type phaseClock struct {

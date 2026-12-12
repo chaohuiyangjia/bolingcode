@@ -3,7 +3,7 @@ package agent
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 // rollbackPlannerTurn restores the snapshot unless compaction rewrote it.

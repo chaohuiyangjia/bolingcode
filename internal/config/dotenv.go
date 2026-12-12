@@ -8,7 +8,7 @@ import (
 
 	"github.com/joho/godotenv"
 
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 type dotEnvFile struct {

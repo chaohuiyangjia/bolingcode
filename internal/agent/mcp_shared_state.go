@@ -3,7 +3,7 @@ package agent
 import (
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/plugin"
+	"github.com/chaohuiyangjia/bolingcode/internal/plugin"
 )
 
 // The live-connection view every frontend on one session observes. It is

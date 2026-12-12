@@ -3,7 +3,7 @@ package tool
 import (
 	"context"
 
-	"github.com/wodeshijieya/bolingcode/internal/goal"
+	"github.com/chaohuiyangjia/bolingcode/internal/goal"
 )
 
 type GoalSource string

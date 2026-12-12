@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/memory"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/memory"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 func TestUseCapabilityMemoryDescriptionNamesRoutableTools(t *testing.T) {

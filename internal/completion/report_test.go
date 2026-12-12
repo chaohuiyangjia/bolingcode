@@ -2,7 +2,7 @@ package completion
 
 import (
 	"path/filepath"
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
 	"reflect"
 	"runtime"
 	"strings"

@@ -11,7 +11,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/jobs"
+	"github.com/chaohuiyangjia/bolingcode/internal/jobs"
 )
 
 // TaskRecorder bridges jobs.Manager lifecycle events into the Task Store. It

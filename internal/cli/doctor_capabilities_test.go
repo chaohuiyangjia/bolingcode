@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/capdiag"
+	"github.com/chaohuiyangjia/bolingcode/internal/capdiag"
 )
 
 func TestDoctorCapabilitiesStaticJSON(t *testing.T) {

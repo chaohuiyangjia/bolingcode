@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 func newTestClient(t *testing.T, model string, extra map[string]any) *client {

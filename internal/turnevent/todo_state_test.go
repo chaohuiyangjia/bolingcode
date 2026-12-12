@@ -5,7 +5,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 func TestTodoStateIsCommittedWithToolResultAndClearedByCommittedStart(t *testing.T) {

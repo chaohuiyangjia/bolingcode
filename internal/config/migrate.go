@@ -13,7 +13,7 @@ import (
 	"sort"
 	"strings"
 
-	fileencoding "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+	fileencoding "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 )
 
 // legacyConfig is the subset of the v0.x (~/.bolingcode/config.json) schema this

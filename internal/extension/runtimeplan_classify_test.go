@@ -3,7 +3,7 @@ package extension
 import (
 	"testing"
 
-	"github.com/wodeshijieya/bolingcode/internal/extensioncontract"
+	"github.com/chaohuiyangjia/bolingcode/internal/extensioncontract"
 )
 
 func TestClassifySubgraphNone(t *testing.T) {

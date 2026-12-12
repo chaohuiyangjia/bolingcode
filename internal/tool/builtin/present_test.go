@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	toolpkg "github.com/wodeshijieya/bolingcode/internal/tool"
+	toolpkg "github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 func TestPresentValidatesAllFilesBeforePublishing(t *testing.T) {

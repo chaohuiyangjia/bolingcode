@@ -9,7 +9,7 @@ import (
 	"image/png"
 	"os"
 	"path/filepath"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 	"strings"
 	"testing"
 )

@@ -2,8 +2,8 @@ package agent
 
 import (
 	"context"
-	"github.com/wodeshijieya/bolingcode/internal/checkpoint"
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/checkpoint"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 )
 
 func fleetCallContext(ctx context.Context) (string, event.Sink) {

@@ -4,7 +4,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/mcplaunch"
+	"github.com/chaohuiyangjia/bolingcode/internal/mcplaunch"
 )
 
 // PluginSpecOptions carries host runtime policy into plugin specifications.

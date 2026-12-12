@@ -3,7 +3,7 @@ package control
 import (
 	"errors"
 
-	"github.com/wodeshijieya/bolingcode/internal/agent"
+	"github.com/chaohuiyangjia/bolingcode/internal/agent"
 )
 
 // persistSessionSnapshot writes path with snapshot semantics, escalating to an

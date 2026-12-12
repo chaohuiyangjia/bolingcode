@@ -1,7 +1,7 @@
 package completion
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/evidence"
+	"github.com/chaohuiyangjia/bolingcode/internal/evidence"
 	"testing"
 )
 

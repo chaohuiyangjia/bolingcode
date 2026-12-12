@@ -8,9 +8,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/wodeshijieya/bolingcode/internal/event"
-	"github.com/wodeshijieya/bolingcode/internal/shellrun"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/shellrun"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // connector is the Claude-style "⎿" gutter that ties a continuation block (tool

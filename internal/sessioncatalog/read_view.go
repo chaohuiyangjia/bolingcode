@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/sqliteuri"
+	"github.com/chaohuiyangjia/bolingcode/internal/sqliteuri"
 )
 
 type readViewKey struct{}

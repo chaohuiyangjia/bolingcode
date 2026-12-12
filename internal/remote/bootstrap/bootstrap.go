@@ -18,8 +18,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/remote"
-	"github.com/wodeshijieya/bolingcode/internal/remote/sftpfs"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote"
+	"github.com/chaohuiyangjia/bolingcode/internal/remote/sftpfs"
 )
 
 // Conn is the subset of *remote.Client bootstrap needs. *remote.Client

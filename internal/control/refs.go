@@ -17,10 +17,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/fileref"
-	"github.com/wodeshijieya/bolingcode/internal/instruction"
-	"github.com/wodeshijieya/bolingcode/internal/proc"
-	"github.com/wodeshijieya/bolingcode/internal/secrets"
+	"github.com/chaohuiyangjia/bolingcode/internal/fileref"
+	"github.com/chaohuiyangjia/bolingcode/internal/instruction"
+	"github.com/chaohuiyangjia/bolingcode/internal/proc"
+	"github.com/chaohuiyangjia/bolingcode/internal/secrets"
 )
 
 // maxFileRefBytes caps how much of an @-referenced file is injected into a

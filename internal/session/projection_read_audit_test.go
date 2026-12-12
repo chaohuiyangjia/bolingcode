@@ -12,7 +12,7 @@ import (
 	"testing"
 
 	"modernc.org/sqlite"
-	"github.com/wodeshijieya/bolingcode/internal/provider"
+	"github.com/chaohuiyangjia/bolingcode/internal/provider"
 )
 
 var sessionAuditProbes sync.Map

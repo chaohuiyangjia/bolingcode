@@ -1,6 +1,6 @@
 package checkpoint
 
-import fileenc "github.com/wodeshijieya/bolingcode/internal/fileutil/encoding"
+import fileenc "github.com/chaohuiyangjia/bolingcode/internal/fileutil/encoding"
 
 // encodeRevisionContent re-encodes a v1 text capture for restore, in the
 // encoding it was captured in or else the one the file holds now.

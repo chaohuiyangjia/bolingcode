@@ -6,8 +6,8 @@ package capdiag
 import (
 	"time"
 
-	"github.com/wodeshijieya/bolingcode/internal/plugin"
-	"github.com/wodeshijieya/bolingcode/internal/tool"
+	"github.com/chaohuiyangjia/bolingcode/internal/plugin"
+	"github.com/chaohuiyangjia/bolingcode/internal/tool"
 )
 
 // SchemaVersion is the JSON report version. Bump only on breaking shape changes.

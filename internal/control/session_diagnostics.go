@@ -1,7 +1,7 @@
 package control
 
 import (
-	"github.com/wodeshijieya/bolingcode/internal/event"
+	"github.com/chaohuiyangjia/bolingcode/internal/event"
 	"sync"
 	"time"
 )
