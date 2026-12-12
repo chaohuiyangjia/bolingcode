@@ -1,0 +1,9 @@
+package cli
+
+import "github.com/wodeshijieya/bolingcode/internal/event"
+
+func (s *metricsSink) RuntimeStateChanged(snapshot event.RuntimeStateSnapshot) {
+	if s != nil {
+		event.PublishRuntimeState(s.inner, snapshot)
+	}
+}
