@@ -1,0 +1,4 @@
+# Extra local model ports to scan (one port or URL per line).
+# Common ports are already scanned automatically. Add your own below, e.g.:
+#   7007
+#   http://127.0.0.1:9999/v1

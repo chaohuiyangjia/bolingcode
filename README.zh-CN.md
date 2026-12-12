@@ -58,6 +58,22 @@ go build -o bolingcode ./cmd/bolingcode
 
 Windows 下产物为 `bolingcode.exe`。
 
+## 零配置使用本地模型（`--endpoint`）
+
+把 BolingCode 指向任意运行中的 OpenAI 兼容服务（llama.cpp、Ollama、vLLM、LM Studio），
+无需编辑任何配置文件：
+
+```bash
+bolingcode --endpoint http://127.0.0.1:8080/v1 --model-id qwen2.5:7b
+```
+
+`--endpoint` 是服务的基础地址（以 `/v1` 结尾），`--model-id` 是服务提供的模型 id。
+省略 `--model-id` 则使用服务默认模型。print 模式同样可用：
+`bolingcode --endpoint ... -p "你的任务"`。
+
+`examples/windows/` 里的 Windows 启动器会自动扫描常见本地端口，
+列出你机器上**真实在运行**的模型供选择——端口不再写死。
+
 ## 配置提供方（本地模型无需密钥）
 
 BolingCode 从项目目录读取 `bolingcode.toml`（也可通过 `BOLINGCODE_HOME` 指定）。

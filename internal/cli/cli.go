@@ -213,7 +213,7 @@ func isDoctorRepairCommand(args []string) bool {
 
 func isDefaultInteractiveFlag(arg string) bool {
 	switch arg {
-	case "--model", "--max-steps", "--continue", "-c", "--resume", "-r", "--copy", "--dangerously-skip-permissions", "--yolo", "--permission-mode", "--effort", "--dir", "--add-dir", "--allowed-tools", "--allowedTools", "--profile", "--preset":
+	case "--model", "--endpoint", "--model-id", "--max-steps", "--continue", "-c", "--resume", "-r", "--copy", "--dangerously-skip-permissions", "--yolo", "--permission-mode", "--effort", "--dir", "--add-dir", "--allowed-tools", "--allowedTools", "--profile", "--preset":
 		return true
 	}
 	if name, _, ok := strings.Cut(arg, "="); ok && isDefaultInteractiveFlag(name) {
@@ -267,6 +267,9 @@ func setupProfile(ctx context.Context, modelName string, maxStepsOverride int, r
 }
 
 type cliBuildOverrides struct {
+	// ConfigSnapshot is injected by --endpoint/--model-id so a detected local
+	// model endpoint can be used without editing any config file.
+	ConfigSnapshot       *config.Config
 	Preset               string
 	Effort               *string
 	EffortModel          string
@@ -301,6 +304,46 @@ func sessionTempFromCLIController(ctrl control.SessionAPI) *sessiontemp.Manager 
 	return prev.SessionTemp()
 }
 
+// endpointProviderName is the synthetic provider identity used by --endpoint.
+const endpointProviderName = "local-endpoint"
+
+// applyEndpointOverride injects a throwaway OpenAI-compatible provider that
+// points at an arbitrary local model server (llama.cpp, Ollama, vLLM, ...).
+// It mutates cfg in memory only; nothing is persisted to disk. The returned
+// model name must be passed as the --model value / Options.Model so boot
+// resolves this provider instead of a configured one.
+func applyEndpointOverride(cfg *config.Config, endpoint, modelID string) (string, error) {
+	endpoint = strings.TrimSpace(endpoint)
+	if endpoint == "" {
+		return "", fmt.Errorf("--endpoint is empty")
+	}
+	if !strings.HasPrefix(endpoint, "http://") && !strings.HasPrefix(endpoint, "https://") {
+		return "", fmt.Errorf("--endpoint must start with http:// or https://")
+	}
+	base := strings.TrimRight(endpoint, "/")
+	modelID = strings.TrimSpace(modelID)
+	entry := config.ProviderEntry{
+		Name:          endpointProviderName,
+		DisplayName:   "Local endpoint",
+		Kind:          "openai",
+		BaseURL:       base,
+		ChatURL:       base,
+		RequestURL:    base,
+		Models:        []string{modelID},
+		Default:       modelID,
+		ContextWindow: 131072,
+	}
+	if modelID == "" {
+		entry.Models = nil
+		entry.Default = ""
+	}
+	// Prepend so the synthetic provider wins any name collision and never
+	// displaces the user's configured providers.
+	cfg.Providers = append([]config.ProviderEntry{entry}, cfg.Providers...)
+	cfg.DefaultModel = endpointProviderName
+	return endpointProviderName, nil
+}
+
 func setupProfileWithOverrides(ctx context.Context, modelName string, maxStepsOverride int, requireKey bool, sink event.Sink, overrides cliBuildOverrides) (*control.Controller, error) {
 	migrateMCPConfigForCLIWorkspace()
 	return boot.Build(ctx, cliProfileBuildOptions(modelName, maxStepsOverride, requireKey, sink, overrides))
@@ -309,6 +352,7 @@ func setupProfileWithOverrides(ctx context.Context, modelName string, maxStepsOv
 func cliProfileBuildOptions(modelName string, maxStepsOverride int, requireKey bool, sink event.Sink, overrides cliBuildOverrides) boot.Options {
 	sessionDir := resolveCLISessionDir()
 	opts := boot.Options{
+		ConfigSnapshot:       overrides.ConfigSnapshot,
 		Model:                modelName,
 		MaxSteps:             maxStepsOverride,
 		MaxStepsKey:          "--max-steps",
@@ -489,6 +533,8 @@ func runAgent(args []string, version string) int {
 	fs := pflag.NewFlagSet("run", pflag.ContinueOnError)
 	fs.SetInterspersed(true)
 	model := fs.String("model", "", "provider name (default: config default_model)")
+	endpoint := fs.String("endpoint", "", "OpenAI-compatible base URL of a local model server (e.g. http://127.0.0.1:8080/v1)")
+	modelID := fs.String("model-id", "", "model id served by --endpoint (auto-detected from /v1/models when omitted)")
 	maxSteps := fs.Int("max-steps", 0, "one-off max tool-call rounds (0 = automatic)")
 	showThinking := fs.Bool("show-thinking", false, "show thinking text instead of the collapsed thinking marker")
 	metricsPath := fs.String("metrics", "", "write a JSON token/cache/cost summary of the run to this path")
@@ -565,6 +611,19 @@ func runAgent(args []string, version string) int {
 		return 1
 	}
 	cfg, _ := config.Load()
+	if cfg == nil {
+		cfg = config.Default()
+	}
+	var endpointSnapshot *config.Config
+	if strings.TrimSpace(*endpoint) != "" {
+		resolvedModel, err := applyEndpointOverride(cfg, *endpoint, *modelID)
+		if err != nil {
+			fmt.Fprintln(os.Stderr, i18n.M.ErrorPrefix, err)
+			return 2
+		}
+		*model = resolvedModel
+		endpointSnapshot = cfg
+	}
 	configureCLIThemeFromConfigForTTYOutput()
 
 	prompt := strings.TrimSpace(strings.Join(fs.Args(), " "))
@@ -681,6 +740,7 @@ func runAgent(args []string, version string) int {
 	// UI can answer; unattended writes require explicit --auto/-y,
 	// legacy permission aliases.
 	overrides := cliBuildOverrides{
+		ConfigSnapshot:       endpointSnapshot,
 		Preset:               deprecatedMode,
 		Effort:               effortOverride,
 		PermissionAllow:      allowedTools,
@@ -969,6 +1029,8 @@ func chatREPL(args []string, version string) int {
 	fs := pflag.NewFlagSet("bolingcode", pflag.ContinueOnError)
 	fs.SetInterspersed(true)
 	model := fs.String("model", "", "provider name (default: config default_model)")
+	endpoint := fs.String("endpoint", "", "OpenAI-compatible base URL of a local model server (e.g. http://127.0.0.1:8080/v1)")
+	modelID := fs.String("model-id", "", "model id served by --endpoint (auto-detected from /v1/models when omitted)")
 	maxSteps := fs.Int("max-steps", 0, "one-off max tool-call rounds (0 = automatic)")
 	cont := registerContinueFlag(fs)
 	resume := fs.StringP("resume", "r", "", "resume by session ID/query, or open the picker when no value is given")
@@ -1019,9 +1081,20 @@ func chatREPL(args []string, version string) int {
 	defer diagnostics.Close()
 	diagnostics.Milestone("config_load_begin")
 	cfg, err := config.Load()
-	if err == nil {
-		configureCLIThemeWithStyle(cfg.UITheme(), cfg.UIThemeStyle())
-		cliCursorShape = cfg.UICursorShape()
+	if err != nil || cfg == nil {
+		cfg = config.Default()
+	}
+	configureCLIThemeWithStyle(cfg.UITheme(), cfg.UIThemeStyle())
+	cliCursorShape = cfg.UICursorShape()
+	var endpointSnapshot *config.Config
+	if strings.TrimSpace(*endpoint) != "" {
+		resolvedModel, epErr := applyEndpointOverride(cfg, *endpoint, *modelID)
+		if epErr != nil {
+			fmt.Fprintln(os.Stderr, i18n.M.ErrorPrefix, epErr)
+			return 2
+		}
+		*model = resolvedModel
+		endpointSnapshot = cfg
 	}
 	diagnostics.Milestone("config_load_done")
 
@@ -1108,6 +1181,7 @@ func chatREPL(args []string, version string) int {
 		effortOverride = effort
 	}
 	overrides := cliBuildOverrides{
+		ConfigSnapshot:      endpointSnapshot,
 		Preset:              deprecatedMode,
 		Effort:              effortOverride,
 		PermissionAllow:     allowedTools,

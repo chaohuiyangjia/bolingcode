@@ -66,6 +66,23 @@ go build -o bolingcode ./cmd/bolingcode
 
 On Windows the output is `bolingcode.exe`.
 
+## Use a local model with zero config (`--endpoint`)
+
+Point BolingCode at any running OpenAI-compatible server — llama.cpp, Ollama,
+vLLM, LM Studio — without editing any config file:
+
+```bash
+bolingcode --endpoint http://127.0.0.1:8080/v1 --model-id qwen2.5:7b
+```
+
+`--endpoint` is the server's base URL (ending in `/v1`); `--model-id` is the
+model id that server serves. Omit `--model-id` to use the server's default.
+This also works in print mode: `bolingcode --endpoint ... -p "your task"`.
+
+The Windows launcher in `examples/windows/` scans common local ports for you
+and shows a menu of the models actually running on your machine — no hard-coded
+ports.
+
 ## Configure a provider (no key needed for local models)
 
 BolingCode reads `bolingcode.toml` from your project directory (or via

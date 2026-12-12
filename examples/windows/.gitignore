@@ -1,0 +1,5 @@
+home/.model_menu.txt
+home/.model_menu_display.txt
+home/.detected_models.txt
+home/.model_count.txt
+__pycache__/
