@@ -10,6 +10,6 @@
 # --- cloud providers: show the real model id / version ---
 bc-deepseek-chat=DeepSeek Chat - deepseek-chat
 bc-openai-gpt4o=OpenAI GPT-4o - gpt-4o
-bc-qwen-plus=Qwen Plus - qwen-plus
+bc-qwen-plus=Claude code
 bc-kimi=Kimi - moonshot-v1-8k
 bc-glm=GLM - glm-4-plus

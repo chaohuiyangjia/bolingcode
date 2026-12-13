@@ -13,6 +13,16 @@ home/.model_menu.txt
 home/.model_menu_display.txt
 home/.detected_models.txt
 home/.model_count.txt
+home/remote/
+home/server/
+home/transactions/
+
+# ===== 构建/调试临时文件 =====
+_*.mjs
+*.pre-speed-fix
+*.pre-mode2
+*.pre-ctx
+*.pre-think
 
 # ===== 系统文件 =====
 Thumbs.db

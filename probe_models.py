@@ -31,7 +31,7 @@ DEFAULT_PORTS = [
 API_ENTRIES = [
     ("DeepSeek Chat - deepseek-chat", "bc-deepseek-chat", "DEEPSEEK"),
     ("OpenAI GPT-4o - gpt-4o", "bc-openai-gpt4o", "OPENAI"),
-    ("Qwen Plus - qwen-plus", "bc-qwen-plus", "DASHSCOPE"),
+    ("Claude code", "bc-qwen-plus", "DASHSCOPE"),
     ("Kimi - moonshot-v1-8k", "bc-kimi", "MOONSHOT"),
     ("GLM - glm-4-plus", "bc-glm", "ZHIPU"),
 ]

@@ -166,7 +166,7 @@ echo %ESC%[92m  █%ESC%[92m         █████ █   █  ██   ██ 
 echo %ESC%[92m  █%ESC%[92m         █   █ █   █  ██   ██  █  █   ████       █  ██  █   █  █¯██ █  █  ██              %ESC%[92m█%ESC%[0m
 echo %ESC%[92m  █%ESC%[92m         █████  ███   ████ ██  █  █ ████          ███ █  ███   ████ █  █  █████           %ESC%[92m█%ESC%[0m
 echo %ESC%[92m  █%ESC%[0m                                                                                          %ESC%[92m█%ESC%[0m
-echo %ESC%[92m  █%ESC%[97m                           BolingCode 1.1@Boling Quant                                    %ESC%[92m█%ESC%[0m
+echo %ESC%[92m  █%ESC%[93m                                                          BolingCode 1.1@Boling Quant     %ESC%[92m█%ESC%[0m
 echo %ESC%[92m  █%ESC%[0m                                                                                          %ESC%[92m█%ESC%[0m
 echo %ESC%[92m  ████████████████████████████████████████████████████████████████████████████████████████████%ESC%[0m
 goto :eof
